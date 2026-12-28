@@ -5,7 +5,7 @@
 <script>
 (r=>{r.classList.add('js');let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
 window.LG=/^(ar|de|es|fr|it|ja|ms|nl|no|pt|ru|sv|tr|zh)$/.test(l)?l:'en';
-if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500);window.LP=fetch('i18n/'+LG+'.json?w1228a1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
+if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500);window.LP=fetch('i18n/'+LG+'.json?w1228b1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="title">Wisam Asim | Brand manager, motion designer and developer</title>
@@ -14,7 +14,7 @@ if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0d0d'/%3E%3Cpath d='M12 18h8l5 22 6-22h6l6 22 5-22h8l-9 30h-8l-5-19-5 19h-8z' fill='%23d4ff3f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="img/me-cut.webp" fetchpriority="high">
-<script src="app.js?w1228a1" defer></script>
+<script src="app.js?w1228b1" defer></script>
 <link rel="alternate" hreflang="en" href="https://wisam-apps.github.io/portfolio/">
 <link rel="alternate" hreflang="ar" href="https://wisam-apps.github.io/portfolio/?lang=ar">
 <link rel="alternate" hreflang="de" href="https://wisam-apps.github.io/portfolio/?lang=de">
@@ -199,39 +199,29 @@ html[lang=ar] .statement{font-family:var(--ar-head);font-weight:600;line-height:
 .apps{background:var(--violet);color:#fff}
 .apps-pin{padding-block:clamp(80px,10vw,120px)}
 .apps-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(26px,4vw,44px)}
-.filters{display:flex;gap:8px;flex-wrap:wrap}
-.filters button{background:rgba(255,255,255,.12);border:0;border-radius:99px;padding:10px 18px;font-weight:700;cursor:pointer;color:#fff;transition:background .3s,color .3s}
-.filters button[aria-pressed=true]{background:var(--lime);color:var(--ink)}
-.filters button span{opacity:.7;font-weight:600;margin-inline-start:6px}
 .track{display:flex;gap:clamp(18px,2.6vw,34px);overflow-x:auto;scroll-snap-type:x mandatory;padding-inline:var(--g);padding-bottom:20px;scrollbar-width:thin}
 .track::after{content:"";flex:0 0 1px}
 .apps.pinned .apps-pin{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding-block:96px 40px}
 .apps.pinned .track{overflow:visible;will-change:transform}
+.apps.pinned .big{max-width:none;font-size:clamp(2rem,min(4.6vw,8.4svh),4.8rem)}.apps.pinned .apps-sub{max-width:none}
 .card{flex:0 0 min(620px,86vw);scroll-snap-align:center;display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,2.6vw,32px);align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:30px;padding:clamp(18px,2.2vw,26px);transition:transform .5s var(--ease),background .4s}
 .card:hover{background:rgba(255,255,255,.12)}
-.card[hidden]{display:none}
 .card.site{flex-basis:min(760px,90vw);grid-template-columns:1.15fr 1fr}
 .phone{width:clamp(160px,15vw,210px);aspect-ratio:9/19;border-radius:32px;border:8px solid #0b0b0b;background:#0b0b0b;overflow:hidden;position:relative;box-shadow:0 30px 60px -18px rgba(0,0,0,.6)}
 .phone::before{content:"";position:absolute;top:6px;left:50%; /* rtl-ok: centred notch */ width:34%;height:15px;border-radius:99px;background:#0b0b0b;transform:translateX(-50%);z-index:3}
-.screens img,.screens .splash{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
+.screens img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
 .browser{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -18px rgba(0,0,0,.55)}
 .browser i{display:flex;gap:6px;padding:10px 12px;background:#ececec}
 .browser i b{width:9px;height:9px;border-radius:50%;background:#c9c9c9}
 .browser img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
-.browser .ph{aspect-ratio:16/10;display:grid;place-items:center;background:#fff}
-.browser .ph img{width:58%;aspect-ratio:auto;object-fit:contain}
 @media (prefers-reduced-motion:no-preference){
   .js .screens:not(.one) > *{opacity:0;animation:cyc 12s infinite}
   .js .screens > *:nth-child(2){animation-delay:3s}
   .js .screens > *:nth-child(3){animation-delay:6s}
   .js .screens > *:nth-child(4){animation-delay:9s}
-  .js .screens.two > *{animation:cyc2 6s infinite}
-  .js .screens.two > *:nth-child(2){animation-delay:3s}
 }
 @keyframes cyc{0%{opacity:0}5%{opacity:1}25%{opacity:1}30%{opacity:0}100%{opacity:0}}
 @keyframes cyc2{0%{opacity:0}8%{opacity:1}50%{opacity:1}58%{opacity:0}100%{opacity:0}}
-.splash{display:grid;place-items:center;background:var(--rose)}
-.splash img{position:static!important;width:70%!important;height:auto!important;border-radius:50%}
 .icon{width:54px;height:54px;border-radius:14px;overflow:hidden;margin-bottom:14px;background:#fff}
 .kind{display:inline-block;font-size:.8rem;font-weight:800;padding:4px 10px;border-radius:99px;background:var(--lime);color:var(--ink);margin-bottom:10px}
 .card h3{font-size:clamp(1.6rem,2.4vw,2.2rem)}
@@ -276,7 +266,13 @@ html[lang=ar] .statement{font-family:var(--ar-head);font-weight:600;line-height:
 .case figure{margin:0;border-radius:24px;overflow:hidden;background:rgba(255,255,255,.1);cursor:zoom-in}
 .case figure img{width:100%;aspect-ratio:4/3.4;object-fit:cover;transition:transform 1.2s var(--ease)}
 .case:hover figure img{transform:scale(1.05)}
-.case figure.logo img{object-fit:contain;background:#fff;padding:12%}
+.case .viz{position:relative;display:flex;align-items:end;justify-content:center;gap:9%;aspect-ratio:4/3.4;padding:0 12%;cursor:default;background:linear-gradient(rgba(255,255,255,.2),rgba(255,255,255,.05))}
+.case .viz img{position:absolute;top:22px;inset-inline-start:22px;width:92px;height:92px;aspect-ratio:auto;object-fit:contain;padding:12px;background:#fff;border-radius:24px;transform:none}
+.viz i{position:relative;flex:0 1 150px;height:calc(var(--a)*.72%);border-radius:18px 18px 0 0;background:rgba(255,255,255,.34);transform-origin:bottom}
+.viz i.up{height:72%;background:var(--lime)}
+.viz b{position:absolute;bottom:calc(100% + 10px);inset-inline:-30px;text-align:center;font-style:normal;font-weight:900;font-size:clamp(1.3rem,2.6vw,2.5rem);letter-spacing:-.03em;color:#fff}
+.viz .up b{color:var(--lime)}
+@media (prefers-reduced-motion:no-preference){.js .viz i{height:0;transition:height 1.5s var(--ease) .15s}.js .viz.in i{height:calc(var(--a)*.72%)}.js .viz.in i.up{height:72%;transition-delay:.55s}.js .viz b{opacity:0;transition:opacity .5s .9s}.js .viz.in b{opacity:1}}
 .c-kun{background:#0e7470;--i:0}.c-focus{background:#c8123d;--i:1}.c-almasa{background:#1d4f8f;--i:2}.c-noir{background:#161616;--i:3}
 
 /* gallery */
@@ -284,7 +280,6 @@ html[lang=ar] .statement{font-family:var(--ar-head);font-weight:600;line-height:
 .gal figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;cursor:zoom-in;text-align:center}
 .gal .ic{width:clamp(66px,18vw,84px);aspect-ratio:1;border-radius:24%;overflow:hidden;background:var(--b,#222);display:grid;place-items:center;transition:transform .45s var(--ease),box-shadow .45s;box-shadow:0 16px 30px -16px #000}
 .gal .ic img{width:100%;height:100%;object-fit:cover}
-.gal .brand .ic img{width:70%;height:70%;object-fit:contain}
 .gal figure:is(:hover,:focus-visible) .ic{transform:translateY(-8px) scale(1.18) rotate(-4deg)}
 .gal figure:has(+ :hover) .ic,.gal figure:hover + figure .ic{transform:translateY(-3px) scale(1.07)}
 .gal figcaption{font-size:.8rem;overflow-wrap:anywhere;font-weight:600;line-height:1.3;color:var(--muted-ink)}
@@ -457,85 +452,78 @@ html[lang=ar] .sh .wd{padding-block:.18em;margin-block:-.18em}
 .curtain b{font-size:clamp(3rem,10vw,9rem);font-weight:900;font-stretch:118%;letter-spacing:-.04em}
 .case{transform-origin:50% 0}
 
-/* brand scene: one sticky stage, five states driven by data-step */
-.build{background:#171310;color:#fff3e4;--sand:#ffe3bd;--bao:#b5482a;--leaf:#1f7a5a;--sun:#ffb52e}
-.build-pin{padding-block:clamp(70px,9vw,120px)}
-.build-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,5vw,80px);align-items:center;width:min(1320px,100% - 2*var(--g))}
-.build h2{font-size:clamp(2.2rem,4.6vw,4.2rem);margin:16px 0 28px}
+/* brand studio: one pinned 3D stage, and the visitor's name on everything */
+.build{background:var(--bg,#2a0f04);color:#fff3e4;--b1:#ff6a2b;--sun:#ffd24a}
+.bpin{position:relative;overflow:hidden;isolation:isolate;min-height:100vh;min-height:100svh}
+.bpin canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.b-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(340px,.62fr) 1fr;min-height:inherit;padding-inline-start:max(var(--g),calc((100% - 1320px)/2))}
+.b-text{align-self:center;padding-block:86px 34px}
+.b-view{position:relative;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.b-view:active{cursor:grabbing}
+.b-view span{position:absolute;inset-inline:0;bottom:26px;margin-inline:auto;width:max-content;max-width:80%;padding:9px 18px;border-radius:99px;background:rgba(0,0,0,.42);font-weight:700;font-size:.92rem;opacity:0;transition:opacity .5s}
+.play .b-view.on span{opacity:1}
+.build h2{font-size:clamp(2.1rem,min(4.2vw,7.4svh),4.2rem);margin:14px 0 22px;text-wrap:balance}
 .build ol{list-style:none;margin:0;padding:0;display:grid;gap:18px}
-.build ol h3{font-size:clamp(1.4rem,2.2vw,2rem);color:var(--sun)}
-.build ol p{margin-top:8px;max-width:40ch;color:#e8d8c4}
-.build .dots{display:none}
-.bnote{margin-top:26px;font-size:.92rem;color:#b9a892}
+.build ol h3{font-size:clamp(1.35rem,2vw,1.9rem);color:var(--sun)}
+.build ol p{margin-top:8px;max-width:38ch;color:#fff;opacity:.86}
+.b-out{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.b-out .btn{padding:13px 22px}
+.b-go{background:var(--sun);color:#0d0d0d}.b-go:hover{background:#fff}
+.bmk{display:grid;grid-template-columns:minmax(0,1fr);gap:12px;max-width:440px;margin-top:22px}
+.bmk label{font-weight:700}
+.bmk-n{display:flex;gap:8px}
+.bmk input[type=text]{flex:1;min-width:0;font:inherit;font-weight:900;font-size:1.45rem;padding:12px 18px;border-radius:18px;border:2px solid rgba(255,255,255,.42);background:rgba(0,0,0,.28);color:#fff;transition:border-color .3s}
+.bmk input[type=text]::placeholder{color:rgba(255,255,255,.5)}
+.bmk input[type=text]:focus{outline:none;border-color:var(--sun)}
+.bmk button{font:inherit;font-size:.95rem;font-weight:700;color:inherit;border:0;cursor:pointer;background:rgba(255,255,255,.14);transition:background .3s,color .3s}
+.bmk button:hover{background:rgba(255,255,255,.28)}
+.bmk-n button{display:flex;align-items:center;gap:8px;padding:0 16px;border-radius:18px}
+.bmk-n svg{width:22px;flex:none;transition:transform .6s var(--ease)}.bmk-n button:active svg{transform:scale(.7) rotate(-90deg)}
+.bmk-f{display:flex;flex-wrap:wrap;gap:8px}
+.bmk-f button{padding:10px 17px;border-radius:99px}
+.bmk-f button[aria-pressed=true]{background:var(--sun);color:#0d0d0d}
+.bmk input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:34px;margin:0;background:none;cursor:pointer}
+.bmk input[type=range]::-webkit-slider-runnable-track{height:14px;border-radius:9px;background:var(--hues)}
+.bmk input[type=range]::-moz-range-track{height:14px;border-radius:9px;background:var(--hues)}
+.bmk input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:30px;height:30px;margin-top:-8px;border-radius:50%;background:var(--b1);border:4px solid #fff;box-shadow:0 3px 12px rgba(0,0,0,.5)}
+.bmk input[type=range]::-moz-range-thumb{width:22px;height:22px;border-radius:50%;background:var(--b1);border:4px solid #fff}
+.bmk{--hues:linear-gradient(90deg,oklch(.66 .22 0),oklch(.66 .22 45),oklch(.76 .18 90),oklch(.7 .22 140),oklch(.7 .14 190),oklch(.62 .2 260),oklch(.58 .26 300),oklch(.66 .22 359))}
+.bnote{margin-top:18px;font-size:.9rem;opacity:.72}
 .bnote a{border-bottom:1.5px solid var(--sun);margin-inline-start:8px}
-.stage{position:relative;aspect-ratio:1/1;max-height:78vh;width:100%;border-radius:36px;overflow:hidden;background:var(--sand);color:var(--bao);transition:background .9s var(--ease);container-type:inline-size}
-.stage > *{position:absolute;transition:transform 1s var(--ease),opacity .6s,top 1s var(--ease),left 1s var(--ease),width 1s var(--ease)} /* rtl-ok: the stage is a fixed LTR picture */
-.stage b{font-weight:900;font-stretch:112%;letter-spacing:-.03em;line-height:1.05}
-.stage [lang=ar]{font-family:var(--ar-head);letter-spacing:0;font-weight:800;line-height:1.4}
-.stage svg{display:block}
-.paper{inset:0;background:repeating-linear-gradient(0deg,transparent 0 calc(5cqw - 1px),rgba(90,80,70,.13) calc(5cqw - 1px) 5cqw),repeating-linear-gradient(90deg,#f6f2ea 0 calc(5cqw - 1px),rgba(90,80,70,.13) calc(5cqw - 1px) 5cqw);opacity:0}
-.paper em{position:absolute;border:2px dashed rgba(60,50,45,.35);border-radius:50%}
-.paper em:nth-child(1){inset:18%}.paper em:nth-child(2){inset:30% 8% 30% 46%}.paper em:nth-child(3){inset:8% 50% 56% 12%}
-.lock{display:flex;align-items:center;gap:3cqw;left:50%;top:50%;transform:translate(-50%,-50%)}
-.mk{width:38cqw;transition:width 1s var(--ease)}
-.mk path,.mi path,.mh path{stroke-dasharray:1;stroke-dashoffset:0}
-.mk path{transition:stroke-dashoffset 1.6s var(--ease)}
-.wm{display:grid;font-size:9cqw;overflow:hidden;white-space:nowrap}
-.sw{display:flex;gap:2cqw;left:50%;bottom:9%;transform:translateX(-50%)}
-.sw i{width:12cqw;height:12cqw;border-radius:50%;transition:transform .8s var(--ease)}
-.sw i:nth-child(1){background:var(--bao)}.sw i:nth-child(2){background:var(--sun)}.sw i:nth-child(3){background:var(--leaf)}.sw i:nth-child(4){background:#2a1710}
-.web{left:7%;top:13%;width:86%;background:#fffaf2;border-radius:2.4cqw;overflow:hidden;box-shadow:0 5cqw 9cqw -4cqw rgba(70,25,10,.5);color:#2a1710}
-.web u{display:flex;gap:1cqw;padding:1.6cqw 2cqw;background:#eadfce}
-.web u i{width:1.6cqw;height:1.6cqw;border-radius:50%;background:#bfae97}
-.wh{display:flex;align-items:center;gap:1.6cqw;padding:2cqw 3cqw;font-size:2.8cqw}
-.mi{width:5cqw;color:var(--bao)}
-.stage s{display:block;height:1.1cqw;width:8cqw;border-radius:9px;background:#dccbb3}
-.wh s:first-of-type{margin-left:auto} /* rtl-ok */
-.wh span,.wx span,.ps span{background:var(--bao);color:#fff;border-radius:99px;font-weight:700;padding:1cqw 2.4cqw;font-size:2.1cqw}
-.wx{display:grid;grid-template-columns:1fr 30cqw;align-items:center;gap:3cqw;background:var(--sun);padding:4cqw 3cqw}
-.wx b{font-size:5cqw;display:block}.wx s{margin-top:1.4cqw;width:24cqw;background:rgba(42,23,16,.28)}.wx span{display:inline-block;margin-top:2.4cqw}
-.mh{width:100%;color:var(--bao)}
-.wc{display:grid;grid-template-columns:repeat(3,1fr);gap:2cqw;padding:3cqw}
-.wc i{height:11cqw;border-radius:1.6cqw;background:var(--leaf)}.wc i:nth-child(2){background:var(--bao)}.wc i:nth-child(3){background:#2a1710}
-.pho{width:30%;aspect-ratio:9/18.5;right:7%;top:20%;border-radius:4.6cqw;border:1.1cqw solid #140c08;background:#fffaf2;box-shadow:0 5cqw 9cqw -3cqw rgba(40,15,5,.65);color:#2a1710} /* rtl-ok */
-.ps{display:grid;justify-items:center;gap:1.4cqw;padding:5cqw 2.4cqw 2cqw;font-size:4cqw;height:100%;align-content:start}
-.ps .mi{width:11cqw}
-.ps i{width:100%;height:7cqw;border-radius:1.6cqw;background:var(--sand)}.ps i:nth-of-type(2){background:#ffd27d}
-.noti{position:absolute;left:-58%;top:52%;background:#fff;color:#2a1710;border-radius:2cqw;padding:1.4cqw 2.4cqw;font-size:2.6cqw;white-space:nowrap;box-shadow:0 2cqw 4cqw -1cqw rgba(0,0,0,.4);transition:transform .7s var(--ease) .5s,opacity .5s .5s} /* rtl-ok */
-.pos{width:25%;aspect-ratio:3/4;border-radius:1.6cqw;display:grid;place-content:center;justify-items:center;gap:1.4cqw;text-align:center;box-shadow:0 3cqw 6cqw -2cqw rgba(0,0,0,.5)}
-.p-a{background:var(--bao);color:#fff;left:5%;top:6%;font-size:4.4cqw;transform:rotate(-8deg)}.p-a .mi{color:var(--sun);width:12cqw}
-.p-b{background:var(--leaf);color:var(--sand);left:10%;bottom:5%;font-size:5cqw;transform:rotate(6deg)}
-.livebadge{right:6%;top:6%;background:#0d0d0d;color:var(--lime);font-weight:900;font-size:4.4cqw;padding:1.2cqw 3.4cqw;border-radius:99px;transform:rotate(5deg)} /* rtl-ok */
-/* what each step hides or moves */
-[data-step="0"] .paper{opacity:1}
-[data-step="0"] .stage{color:#3a322d}
-[data-step="0"] .mk{width:58cqw}
-[data-step="0"] .wm{width:0}[data-step="0"] .lock{gap:0}
-[data-step="1"] .mk{width:30cqw}
-[data-step="0"] .sw i,[data-step="2"] .sw i,[data-step="3"] .sw i,[data-step="4"] .sw i{transform:translateY(30cqw)}
-.sw i:nth-child(2){transition-delay:.07s}.sw i:nth-child(3){transition-delay:.14s}.sw i:nth-child(4){transition-delay:.21s}
-:is([data-step="2"],[data-step="3"],[data-step="4"]) .lock{opacity:0;transform:translate(-50%,-50%) scale(.3)}
-:is([data-step="0"],[data-step="1"]) .web{transform:translateY(170%) rotate(6deg)}
-[data-step="2"] .stage{background:#ffcf6b}
-[data-step="3"] .stage{background:#e8794f}[data-step="4"] .stage{background:var(--sun)}
-[data-step="3"] .web{transform:translate(-12%,4%) scale(.84) rotate(-3deg)}
-[data-step="4"] .web{transform:translate(4%,8%) scale(.6) rotate(-2deg)}
-:is([data-step="0"],[data-step="1"],[data-step="2"]) .pho{transform:translateY(160%) rotate(14deg)}
-[data-step="3"] .pho{transform:rotate(4deg)}[data-step="4"] .pho{transform:translate(8%,12%) rotate(7deg)}
-.build:not([data-step="3"]):not([data-step="4"]) .noti{transform:translateX(-20px);opacity:0}
-.build:not([data-step="4"]) .p-a{transform:translate(-160%,-40%) rotate(-40deg)}
-.build:not([data-step="4"]) .p-b{transform:translate(-190%,40%) rotate(40deg)}
-.build:not([data-step="4"]) .livebadge{transform:scale(0) rotate(-40deg)}
+.mine .bnote span{display:none}.mine .bnote a{margin:0}
+.build .dots{display:none}
+@media (min-width:1001px){.build:not(.play) .b-view{align-self:center;height:min(100%,100svh)}}
 .build.play{height:520vh}
-.build.play .build-pin{position:sticky;top:0;height:100vh;height:100svh;display:flex;align-items:center;padding-block:78px 20px;overflow:hidden}
-.build.play ol{display:block;position:relative;min-height:9.5rem}
-.build.play li{position:absolute;inset:0;opacity:0;transform:translateY(26px);visibility:hidden;transition:opacity .45s,transform .7s var(--ease),visibility .45s}
-.build.play li.on{opacity:1;transform:none;visibility:visible}
-.build.play li.was{transform:translateY(-26px)}
-.build.play .dots{display:flex;gap:8px;margin-top:10px}
-.dots i{height:5px;flex:0 0 22px;border-radius:9px;background:rgba(255,243,228,.25);transition:flex-basis .6s var(--ease),background .4s}
-.dots i.on{flex-basis:56px;background:var(--sun)}
-.build.play.fresh .mk path{stroke-dashoffset:1}
+.play .bpin{position:sticky;top:0;height:100vh;height:100svh}
+.play ol{display:block;position:relative;min-height:8.6rem}
+.play li{position:absolute;inset:0;opacity:0;transform:translateY(26px);visibility:hidden;transition:opacity .45s,transform .7s var(--ease),visibility .45s}
+.play li.on{opacity:1;transform:none;visibility:visible}
+.play li.was{transform:translateY(-26px)}
+.play li:last-child p{display:none}
+.play .dots{position:absolute;z-index:2;inset-block:0;inset-inline-end:22px;display:grid;align-content:center;gap:8px}
+.dots i{width:5px;height:22px;border-radius:9px;background:rgba(255,255,255,.28);transition:height .6s var(--ease),background .4s}
+.dots i.on{height:56px;background:var(--sun)}
+.build.nogl{background:#140702 url(img/brand.webp) 100% 50%/min(62%,1000px) auto no-repeat}html[dir=rtl] .build.nogl{background-position:0 50%}
+.nogl :is(canvas,.bmk,#bSave){display:none}
+@media (max-width:1000px) and (orientation:portrait){
+  .b-grid{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(300px,48svh) auto;padding-inline:0}
+  .play .b-grid{grid-template-rows:minmax(0,1fr) auto;height:100%}
+  .build.nogl,html[dir=rtl] .build.nogl{background-position:50% 50px;background-size:auto 46svh}
+  .b-view{order:-1;margin-top:58px}.b-view span{bottom:8px}
+  .b-text{padding:20px var(--g) 16px;background:linear-gradient(transparent,rgba(0,0,0,.6) 60px)}
+  .build h2{font-size:clamp(1.45rem,6.2vw,2.6rem);margin:0 0 10px}
+  .play .b-text > .tag,.play .bmk label{position:absolute;clip-path:inset(50%)}
+  .play ol{min-height:6.1rem}.build ol h3{font-size:1.2rem}.build ol p{margin-top:4px;font-size:.95rem;line-height:1.45}
+  .b-out{flex-wrap:nowrap;gap:8px;margin-top:9px}.b-out .btn{padding:10px 12px;font-size:.92rem;line-height:1.2;min-height:48px;flex:1;justify-content:center;text-align:center}
+  .bmk{max-width:none;gap:8px;margin-top:8px}.bmk input[type=text]{font-size:1.2rem;padding:10px 16px}
+  .bmk-n span{position:absolute;clip-path:inset(50%)}
+  .bmk-f{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}.bmk-f button{padding:9px 2px;font-size:.84rem}
+  .bnote{margin-top:2px;font-size:.8rem}
+  .play .dots{inset:auto 0 auto;top:66px;display:flex;justify-content:center;gap:6px}.dots i{width:14px;height:4px;transition:width .6s var(--ease),background .4s}.dots i.on{width:38px;height:4px}
+}
+@media (max-height:800px) and (min-width:1001px){.play .b-text{padding-block:70px 12px}.build h2{font-size:clamp(1.9rem,min(3.4vw,6svh),3rem);margin:10px 0 12px}.play ol{min-height:7.8rem}.bmk{gap:9px;margin-top:10px}.bnote{margin-top:8px}}
+@media (max-height:640px){.play .b-text{padding-block:64px 10px}.play .bnote,.play .b-text > .tag{display:none}.build h2{margin:0 0 8px}.bmk{margin-top:8px;gap:7px}.play ol{min-height:6.9rem}}
+@media (max-height:460px){.play .b-text{padding-block:52px 6px}.play .bmk label,.play .bmk-n span{position:absolute;clip-path:inset(50%)}.play h2{font-size:1.25rem}.play ol{min-height:4.9rem}.play ol h3{font-size:1.05rem}.play ol p{margin-top:2px;font-size:.86rem;line-height:1.4}.play .bmk{margin-top:4px;gap:5px}.play .bmk input[type=text]{font-size:1.1rem;padding:7px 14px}.play .bmk-f button{padding:7px 12px;font-size:.82rem}.play .b-out{margin-top:6px}.play .b-out .btn{padding:9px 14px;font-size:.88rem}}
 
 /* service picker */
 .pks{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:clamp(30px,4vw,50px)}
@@ -594,30 +582,6 @@ html[lang=ar] .idcard :is(.face,b,span){letter-spacing:0}
 .sketch :is(img,canvas){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .sketch img{mix-blend-mode:multiply}
 .sketch figcaption{margin-top:20px;text-align:center;font-weight:700;color:var(--muted-cream)}
-
-/* pendulum: the rope wipes one word away and leaves the next */
-.pend{display:none}
-.js .pend{display:block;height:min(100svh,860px);background:var(--ink);overflow:hidden;touch-action:pan-y}
-.pend .side{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;padding-bottom:14svh;font-weight:900;font-stretch:108%;font-size:clamp(2.9rem,min(12.4vw,21svh),12rem);line-height:.88;letter-spacing:-.045em;color:var(--on-ink);white-space:nowrap}
-.pend .side.talk{color:var(--lime)}
-html[lang=ar] .pend .side{font-family:var(--ar-head);font-weight:800;line-height:1.25;font-size:clamp(2.7rem,min(12vw,17svh),9.5rem)}
-.pend .side span{display:block}
-.rope{position:absolute;left:50%;top:0;width:6px;margin-left:-3px;background:var(--on-ink);transform-origin:50% 0;will-change:transform} /* rtl-ok: hangs from the centre */
-.bob{position:absolute;left:0;top:0;width:var(--b);height:var(--b);--b:clamp(112px,min(17vw,21svh),190px);margin:calc(var(--b)/-2) 0 0 calc(var(--b)/-2);border-radius:50%;background:var(--violet);border:5px solid var(--on-ink);outline:7px solid var(--ink);outline-offset:-12px;box-shadow:0 26px 50px -10px rgba(0,0,0,.8);cursor:grab;touch-action:pan-y;will-change:transform;user-select:none;-webkit-user-select:none} /* rtl-ok: physics uses screen coordinates */
-.bob i{position:absolute;inset:0;border-radius:50%;overflow:hidden}
-.bob img{position:absolute;width:150%;max-width:none;left:-25%;top:7%;-webkit-user-drag:none}
-.bob:focus-visible{outline:3px solid var(--lime);outline-offset:6px}
-
-/* the film made of dots */
-.reel{height:100svh;min-height:560px;background:#0b0b0d;color:#fff;overflow:hidden;cursor:pointer;touch-action:pan-y;user-select:none;-webkit-user-select:none}
-.reel canvas{position:absolute;inset:0;width:100%;height:100%}
-.reel-w{position:absolute;inset-inline:var(--g);bottom:clamp(64px,10vh,110px);text-align:center}
-.reel-w p{position:absolute;inset-inline:0;bottom:0;font-size:clamp(1.9rem,5.4vw,4.6rem);font-weight:900;letter-spacing:-.03em;line-height:1.02;opacity:0;transform:translateY(60%) scale(.9);filter:blur(12px);transition:opacity .5s,transform .8s var(--ease),filter .6s}
-html[lang=ar] .reel-w p{letter-spacing:0;line-height:1.3;font-family:var(--ar-head)}
-.reel-w p.on{opacity:1;transform:none;filter:none;transition-delay:.45s}
-.reel-d{position:absolute;bottom:30px;inset-inline:0;display:flex;justify-content:center;gap:8px}
-.reel-d i{width:8px;height:8px;border-radius:8px;background:rgba(255,255,255,.3);transition:width .5s var(--ease),background .4s}
-.reel-d i.on{width:38px;background:var(--lime)}
 
 /* the world: a canvas over the code that draws it */
 .world{background:#050505;color:var(--cream);height:760vh}
@@ -775,12 +739,6 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   .logos ul{grid-template-columns:repeat(5,1fr);gap:8px}
   .logos li{border-radius:15px}
   .f-stack{max-width:560px}
-  .build-grid{grid-template-columns:1fr;gap:16px}
-  .build h2{font-size:clamp(1.8rem,7.4vw,3rem);margin:10px 0 14px}
-  .stage{max-height:none;width:min(100%,50svh);margin-inline:auto;border-radius:26px}
-  .build.play ol{min-height:7.6rem}
-  .build.play .build-pin{padding-block:70px 12px}
-  .build.play .bnote{margin-top:10px}
   .pks{grid-template-columns:1fr}
 }
 @media (max-width:620px){
@@ -847,7 +805,7 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
       <div>
         <p class="lead" data-i18n="heroLede"><span class="l">I take an idea from the first sketch to its first real customers</span><span class="l">I founded Wamory, built the Yabqa app and lead marketing at KUN Academy</span><span class="l">I travel a lot, so I can work with you from anywhere or move to where you are</span></p>
         <div class="cta">
-          <a class="btn lime mag" href="#products" data-i18n="seeWork">See what I built</a>
+          <a class="btn lime mag" href="#wamory" data-i18n="seeWork">See what I built</a>
           <button class="btn line mag" type="button" id="stGo" data-i18n="stBtn">My story in 30 seconds</button>
           <a class="wa " href="https://wa.me/971508835020" aria-label="WhatsApp" data-i18n-aria="wa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.5.1.3.6 1 1.3 1.6.9.8 1.6 1 1.9 1.2.2.1.4.1.5-.1l.7-.9c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.1.1.6-.1 1.2z"/></svg><b aria-hidden="true"><i></i><i></i><i></i></b></a>
         </div>
@@ -862,10 +820,32 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   <span data-i18n="mq"><span>Brand identity</span><span>Motion graphics</span><span>Apps</span><span>Code</span><span>Websites</span><span>Campaigns</span><span>Photography</span></span>
 </div></div>
 
-<section class="reel" id="reel" aria-label="Motion graphics">
-  <canvas id="dots" aria-hidden="true"></canvas>
-  <div class="reel-w" id="reelW"><p data-i18n="rl1">It starts as an idea</p><p data-i18n="rl2">It becomes a brand</p><p data-i18n="rl3">It moves into an app</p><p data-i18n="rl4">It brings the numbers</p><p data-i18n="rl5">It goes around the world</p><p data-i18n="rl6">And I do it all</p></div>
-  <div class="reel-d" id="reelD" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<section class="build" id="build">
+  <div class="bpin">
+    <canvas id="brandC" aria-hidden="true"></canvas>
+    <div class="b-grid">
+      <div class="b-text">
+        <span class="tag" data-i18n="bTag">How I work</span>
+        <h2 data-i18n="bH">Watch a brand come to life</h2>
+        <ol>
+          <li><h3 data-i18n="b0h">It starts as a sketch</h3><p data-i18n="b0t"><span class="l">First I ask about your customers</span><span class="l">Then I draw until one idea refuses to leave</span></p></li>
+          <li><h3 data-i18n="b1h">It gets a face</h3><p data-i18n="b1t"><span class="l">A logo, colours and a name in two languages</span><span class="l">With a few rules that keep it all together</span></p></li>
+          <li><h3 data-i18n="b2h">It opens a website</h3><p data-i18n="b2t"><span class="l">Fast, and in your customers’ language</span><span class="l">The order button goes straight to WhatsApp</span></p></li>
+          <li><h3 data-i18n="b3h">It moves into your pocket</h3><p data-i18n="b3t">The same brand as an app, with orders and notifications</p></li>
+          <li><h3 data-i18n="b4h">It goes live</h3><p data-i18n="b4t"><span class="l">Posters, ads and a launch day</span><span class="l">Then I sit with the numbers</span></p><div class="b-out"><a class="btn b-go" id="bGo" href="https://wa.me/971508835020" data-i18n="bGo">Build it for real</a><button type="button" class="btn line" id="bSave" data-i18n="bSave">Save the picture</button></div></li>
+        </ol>
+        <form class="bmk" id="bmk">
+          <label for="bName" data-i18n="bL">Type your brand name and watch</label>
+          <div class="bmk-n"><input id="bName" name="brand" type="text" maxlength="14" placeholder="Tabaldi" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="go"><button type="button" id="bNew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h3.5c5 0 5.500 10 10.500 10H21M3 17h3.500c1.700 0 2.900-1.100 3.900-2.700M13.500 9.700C14.500 8.100 15.500 7 17 7h4M18.500 4 21.500 7l-3 3M18.500 14l3 3-3 3"/></svg><span data-i18n="bNew">Another idea</span></button></div>
+          <div class="bmk-f"><button type="button" data-f="can" aria-pressed="true" data-i18n="bF1">Drinks</button><button type="button" data-f="cup" aria-pressed="false" data-i18n="bF2">Coffee</button><button type="button" data-f="bottle" aria-pressed="false" data-i18n="bF3">Perfume</button><button type="button" data-f="bag" aria-pressed="false" data-i18n="bF4">Fashion</button></div>
+          <input id="bHue" type="range" min="0" max="359" value="45" dir="ltr" aria-label="Brand colour" data-i18n-aria="bC">
+        </form>
+        <p class="bnote"><span data-i18n="bN">Tabaldi is an imaginary brand I drew for this page</span> <a href="#about" data-i18n="bSkip">Skip the scene</a></p>
+      </div>
+      <div class="b-view"><span data-i18n="bD">Drag to look around</span></div>
+    </div>
+    <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
 </section>
 
 <section class="cream pad" id="about">
@@ -876,10 +856,10 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
       <figure class="sketch rv" id="sketch"><div class="pp"><img src="img/me-old-sketch.webp" width="720" height="725" loading="lazy" decoding="async" alt="Wisam Asim" data-i18n-alt="altMe"><canvas width="720" height="725" aria-hidden="true"></canvas></div><figcaption data-i18n="skT">Rub the sketch to bring it to life</figcaption></figure>
     </div>
     <div class="nums">
-      <div class="rv"><b><bdi dir="ltr" data-count="10" data-suf="+">10+</bdi></b><span data-i18n="u1">years in design and marketing</span></div>
-      <div class="rv"><b><bdi dir="ltr" data-count="69">69</bdi></b><span data-i18n="u2">apps and websites I built or worked on in the last year</span></div>
-      <div class="rv"><b><bdi dir="ltr" data-count="396" data-suf="+">396+</bdi></b><span data-i18n="u3">freelance projects, rated 4.9 out of 5</span></div>
-      <div class="rv"><b><bdi dir="ltr" data-count="3">3</bdi></b><span data-i18n="u4">countries I have worked in so far</span></div>
+      <div class="rv"><b><bdi dir="ltr" data-count>10+</bdi></b><span data-i18n="u1">years in design and marketing</span></div>
+      <div class="rv"><b><bdi dir="ltr" data-count>69</bdi></b><span data-i18n="u2">apps and websites I built or worked on in the last year</span></div>
+      <div class="rv"><b><bdi dir="ltr" data-count>396+</bdi></b><span data-i18n="u3">freelance projects, rated 4.9 out of 5</span></div>
+      <div class="rv"><b><bdi dir="ltr" data-count>3</bdi></b><span data-i18n="u4">countries I have worked in so far</span></div>
     </div>
     <div class="logos">
       <p class="rv" data-i18n="lgK">A few of the brands I worked with</p>
@@ -934,39 +914,22 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
 <section class="apps cv" id="products">
   <div class="apps-pin">
     <div class="wrap apps-head">
-      <div><span class="tag" style="color:var(--lime)" data-i18n="aTag">Apps and websites</span><h2 class="big" style="margin-top:14px" data-i18n="aH">A few I built and launched</h2><p class="apps-sub" data-i18n="aSub">Seven picks from the 69 apps and websites I built or worked on in the last year</p></div>
-      <div class="filters" role="group" aria-label="Filter" data-aria-ar="تصفية">
-        <button type="button" data-f="all" aria-pressed="true"><bdi data-i18n="fAll">All</bdi><span>7</span></button>
-        <button type="button" data-f="app" aria-pressed="false"><bdi data-i18n="fApp">Apps</bdi><span>4</span></button>
-        <button type="button" data-f="site" aria-pressed="false"><bdi data-i18n="fSite">Websites</bdi><span>3</span></button>
-      </div>
+      <div><span class="tag" style="color:var(--lime)" data-i18n="aTag">Apps and websites</span><h2 class="big" style="margin-top:14px" data-i18n="aH">A few I built and launched</h2><p class="apps-sub" data-i18n="aSub">Three picks from the 69 apps and websites I built or worked on in the last year</p></div>
     </div>
     <div class="track" id="track">
-      <article class="card tilt" data-type="app">
-        <div class="phone"><div class="screens one"><img src="img/yabqa-home.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Yabqa app home screen" data-i18n-alt="altYb"></div></div>
-        <div>
-          <div class="icon"><img src="img/yabqa-icon.webp" width="200" height="200" loading="lazy" decoding="async" alt=""></div>
-          <span class="kind" data-i18n="kApp">App</span>
-          <h3 data-i18n="ybN">Yabqa</h3>
-          <div class="role" data-i18n="ybR">Designed and coded by me</div>
-          <p data-i18n="ybP"><span class="l">A free Quran and prayer app for Android</span><span class="l">I made it as ongoing charity</span><span class="l">The voices are Sudanese readers</span></p>
-          <div class="meta"><span class="chip" data-i18n="ybC1">Android</span><span class="chip" data-i18n="ybC2">Works offline</span></div>
-          <a class="go" href="https://wisam-apps.github.io/yabqa/" data-i18n="goSite">Visit the page</a>
-        </div>
-      </article>
-      <article class="card tilt" data-type="app">
+      <article class="card tilt">
         <div class="phone"><div class="screens"><img src="img/apps-kun-1.webp" width="600" height="1066" loading="lazy" decoding="async" alt="KUN Academy app screen"><img src="img/apps-kun-2.webp" width="600" height="1066" loading="lazy" decoding="async" alt=""><img src="img/apps-kun-3.webp" width="600" height="1066" loading="lazy" decoding="async" alt=""><img src="img/apps-kun-4.webp" width="600" height="1066" loading="lazy" decoding="async" alt=""></div></div>
         <div>
           <div class="icon"><img src="img/apps-kun-icon.webp" width="200" height="200" loading="lazy" decoding="async" alt=""></div>
           <span class="kind" data-i18n="kApp">App</span>
           <h3>KUN Academy</h3>
           <div class="role" data-i18n="kunR">Marketing lead</div>
-          <p data-i18n="kunP"><span class="l">A learning app in Arabic and English, with classes from well-known experts</span><span class="l">I ran its marketing and built the dashboard that follows every install and sign-up</span></p>
+          <p data-i18n="kunP">A learning app in Arabic and English, with classes from well-known experts</p>
           <div class="meta"><span class="chip" data-i18n="kunC1">Rated 4.8 on the App Store</span></div>
           <a class="go" href="https://apps.apple.com/app/id1482771056" data-i18n="store">Open in the App Store</a>
         </div>
       </article>
-      <article class="card tilt" data-type="app">
+      <article class="card tilt">
         <div class="phone"><div class="screens"><img src="img/apps-focus-1.webp" width="444" height="960" loading="lazy" decoding="async" alt="Focus Behaviour app screen"><img src="img/apps-focus-3.webp" width="444" height="960" loading="lazy" decoding="async" alt=""><img src="img/apps-focus-2.webp" width="444" height="960" loading="lazy" decoding="async" alt=""><img src="img/apps-focus-4.webp" width="444" height="960" loading="lazy" decoding="async" alt=""></div></div>
         <div>
           <div class="icon"><img src="img/apps-focus-icon.webp" width="200" height="200" loading="lazy" decoding="async" alt=""></div>
@@ -978,18 +941,7 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
           <a class="go" href="https://apps.apple.com/app/id6752777098" data-i18n="store">Open in the App Store</a>
         </div>
       </article>
-      <article class="card tilt" data-type="app">
-        <div class="phone"><div class="screens two"><div class="splash"><img src="img/apps-wamory-logo.webp" width="360" height="360" loading="lazy" decoding="async" alt=""></div><img src="img/apps-wamory-app.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Wamory app" style="object-position:30% 50%"></div></div>
-        <div>
-          <div class="icon"><img src="img/apps-wamory-logo.webp" width="360" height="360" loading="lazy" decoding="async" alt=""></div>
-          <span class="kind" data-i18n="kApp">App</span>
-          <h3 data-i18n="wN">Wamory</h3>
-          <div class="role" data-i18n="wR">Founder and product lead</div>
-          <p data-i18n="wP"><span class="l">The store, your favourites and your baby’s stages in one place</span><span class="l">I am taking it from idea to launch</span></p>
-          <div class="meta"><span class="chip" data-i18n="wC1">Coming soon</span></div>
-        </div>
-      </article>
-      <article class="card site tilt" data-type="site">
+      <article class="card site tilt">
         <div class="browser"><i><b></b><b></b><b></b></i><img src="img/apps-focus-site.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Focus Behaviour website" data-i18n-alt="altFbs"></div>
         <div>
           <span class="kind" data-i18n="kSite">Website</span>
@@ -997,25 +949,6 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
           <div class="role" data-i18n="fbsR">Website and ticket campaigns</div>
           <p data-i18n="fbsP"><span class="l">This is where people find a course and buy a ticket, in Arabic or English</span><span class="l">I worked on the site and on the ads that sell the seats</span></p>
           <a class="go" href="https://focusbehaviorevent.com" data-i18n="goSite2">Visit the website</a>
-        </div>
-      </article>
-      <article class="card site tilt" data-type="site">
-        <div class="browser"><i><b></b><b></b><b></b></i><div class="ph"><img src="img/logos-clean-focus-academy.webp" width="420" height="226" loading="lazy" decoding="async" alt="Focus Academy logo"></div></div>
-        <div>
-          <span class="kind" data-i18n="kSite">Website</span>
-          <h3>Focus Academy</h3>
-          <div class="role" data-i18n="faR">Website and social media</div>
-          <p data-i18n="faP"><span class="l">A training and media consulting academy in the UAE</span><span class="l">I run its content and the social media that brings people to the courses</span></p>
-        </div>
-      </article>
-      <article class="card site tilt" data-type="site">
-        <div class="browser"><i><b></b><b></b><b></b></i><img src="img/apps-wamory-deals.webp" width="836" height="471" loading="lazy" decoding="async" alt="Wamory online store" data-i18n-alt="altWs"></div>
-        <div>
-          <span class="kind" data-i18n="kSite">Website</span>
-          <h3 data-i18n="wN">Wamory</h3>
-          <div class="role" data-i18n="wsR">Founder and maker</div>
-          <p data-i18n="wsP"><span class="l">My own online store for mothers and babies</span><span class="l">Daily deals, shopping by stage and a loyalty programme</span></p>
-          <a class="go" href="https://wamory.com" data-i18n="goSite2">Visit the website</a>
         </div>
       </article>
     </div>
@@ -1058,9 +991,9 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
           <h3>KUN Academy</h3>
           <div class="role" data-i18n="c1r">Marketing lead, in charge of all marketing</div>
           <p class="what" data-i18n="c1d"><span class="l">The strategy, the budget and every channel are mine</span><span class="l">I built a dashboard that joins GA4 with ad and CRM data, and management opens it every week</span><span class="l">I also rebuilt the path from the ad to the app to the sign-up</span></p>
-          <div class="kpi"><div><b><bdi dir="ltr">4.4%</bdi></b><span data-i18n="k11">site conversion, up from 2.1%</span></div><div><b><bdi dir="ltr">+42%</bdi></b><span data-i18n="k12">app installs</span></div><div><b><bdi dir="ltr">-28%</bdi></b><span data-i18n="k14">cost per lead</span></div></div>
+          <div class="kpi rv"><div><b><bdi dir="ltr" data-count>4.4%</bdi></b><span data-i18n="k11">site conversion, up from 2.1%</span></div><div><b><bdi dir="ltr" data-count>+42%</bdi></b><span data-i18n="k12">app installs</span></div><div><b><bdi dir="ltr" data-count>-28%</bdi></b><span data-i18n="k14">cost per lead</span></div></div>
         </div>
-        <figure class="logo"><img src="img/kun-logo.webp" width="420" height="420" loading="lazy" decoding="async" alt="KUN Academy logo"></figure>
+        <figure class="viz rv" aria-hidden="true"><img src="img/kun-logo.webp" width="420" height="420" loading="lazy" decoding="async" alt=""><i style="--a:48"><b dir="ltr">2.1%</b></i><i class="up" style="--a:48"><b dir="ltr">4.4%</b></i></figure>
       </article>
       <article class="case c-focus">
         <div>
@@ -1068,9 +1001,9 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
           <h3>Focus Academy</h3>
           <div class="role" data-i18n="c2r">Digital marketing manager</div>
           <p class="what" data-i18n="c2d"><span class="l">I designed and ran the campaigns for every course launch</span><span class="l">I set up lead forms on LinkedIn and sharpened the targeting on Meta and Google</span></p>
-          <div class="kpi"><div><b><bdi dir="ltr">-35%</bdi></b><span data-i18n="k21">cost per click</span></div><div><b><bdi dir="ltr">+190%</bdi></b><span data-i18n="k23">engagement in 6 months</span></div><div><b><bdi dir="ltr">1.8M+</bdi></b><span data-i18n="k24">impressions a month</span></div></div>
+          <div class="kpi rv"><div><b><bdi dir="ltr" data-count>-35%</bdi></b><span data-i18n="k21">cost per click</span></div><div><b><bdi dir="ltr" data-count>+190%</bdi></b><span data-i18n="k23">engagement in 6 months</span></div><div><b><bdi dir="ltr" data-count>1.8M+</bdi></b><span data-i18n="k24">impressions a month</span></div></div>
         </div>
-        <figure><img src="img/linkedin-leads-public.webp" width="797" height="292" loading="lazy" decoding="async" alt="Focus Academy LinkedIn lead forms" data-i18n-alt="altFa" style="object-fit:contain;background:#fff"></figure>
+        <figure class="viz rv" aria-hidden="true"><img src="img/logos-clean-focus-academy.webp" width="420" height="226" loading="lazy" decoding="async" alt=""><i style="--a:34"></i><i class="up" style="--a:34"><b dir="ltr">+190%</b></i></figure>
       </article>
       <article class="case c-almasa">
         <div>
@@ -1078,7 +1011,7 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
           <h3 data-i18n="c3n">Almasa Environmental</h3>
           <div class="role" data-i18n="c3r">Senior digital marketing and sales manager</div>
           <p class="what" data-i18n="c3d"><span class="l">Marketing and sales were both on my desk</span><span class="l">I built a steady flow of good leads, then followed them myself until the contract was signed</span></p>
-          <div class="kpi"><div><b><bdi dir="ltr">AED 1.2M+</bdi></b><span data-i18n="k31">in deals closed</span></div><div><b><bdi dir="ltr">+70%</bdi></b><span data-i18n="k32">qualified leads</span></div><div><b><bdi dir="ltr">+130%</bdi></b><span data-i18n="k33">website traffic</span></div></div>
+          <div class="kpi rv"><div><b><bdi dir="ltr" data-count>AED 1.2M+</bdi></b><span data-i18n="k31">in deals closed</span></div><div><b><bdi dir="ltr" data-count>+70%</bdi></b><span data-i18n="k32">qualified leads</span></div><div><b><bdi dir="ltr" data-count>+130%</bdi></b><span data-i18n="k33">website traffic</span></div></div>
         </div>
         <figure><img src="img/almasa.webp" width="465" height="800" loading="lazy" decoding="async" alt="Wisam at Almasa" data-i18n-alt="altAlmasa" style="object-position:50% 25%"></figure>
       </article>
@@ -1088,7 +1021,7 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
           <h3>Noir</h3>
           <div class="role" data-i18n="c4r">Marketing executive</div>
           <p class="what" data-i18n="c4d"><span class="l">Brand campaigns, events in the branches and product photography</span><span class="l">All of it to bring more people through the door</span></p>
-          <div class="kpi"><div><b data-i18n="k41">4 years</b><span data-i18n="k41s">of brand campaigns</span></div><div><b data-i18n="k42">Thank-you letter</b><span data-i18n="k42s">from Noir head office</span></div></div>
+          <div class="kpi rv"><div><b data-i18n="k41">4 years</b><span data-i18n="k41s">of brand campaigns</span></div><div><b data-i18n="k42">Thank-you letter</b><span data-i18n="k42s">from Noir head office</span></div></div>
         </div>
         <figure><img src="img/noir-team.webp" width="799" height="800" loading="lazy" decoding="async" alt="The Noir team" data-i18n-alt="altNoir"></figure>
       </article>
@@ -1105,12 +1038,8 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
       <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-yabqa-poster.webp" data-full="img/yabqa-poster.webp" width="200" height="200" loading="lazy" decoding="async" alt="Yabqa launch poster" data-i18n-alt="g0"></span><figcaption data-i18n="g0">Yabqa launch poster</figcaption></figure>
       <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-fantastic.webp" data-full="img/fantastic.webp" width="200" height="200" loading="lazy" decoding="async" alt="Fantastic fashion content" data-i18n-alt="g1"></span><figcaption data-i18n="g1">Fantastic fashion brand</figcaption></figure>
       <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-noir-cup.webp" data-full="img/noir-cup.webp" width="200" height="200" loading="lazy" decoding="async" alt="Noir product photography" data-i18n-alt="g2"></span><figcaption data-i18n="g2">Noir product photography</figcaption></figure>
-      <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-apps-wamory-care.webp" data-full="img/apps-wamory-care.webp" width="200" height="200" loading="lazy" decoding="async" alt="Wamory campaign" data-i18n-alt="g3"></span><figcaption data-i18n="g3">Wamory campaign visuals</figcaption></figure>
-      <figure class="rv brand" tabindex="0"><span class="ic" style="background:#fff"><img src="img/logos-clean-kun.webp" width="300" height="233" loading="lazy" decoding="async" alt="KUN Academy logo" data-i18n-alt="g12"></span><figcaption data-i18n="g12">KUN Academy app campaigns</figcaption></figure>
       <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-po-copy.webp" data-full="img/po-copy.webp" width="200" height="200" loading="lazy" decoding="async" alt="PO Multiple awareness campaign" data-i18n-alt="g4"></span><figcaption data-i18n="g4">PO Multiple awareness campaign</figcaption></figure>
       <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-whz.webp" data-full="img/whz.webp" width="200" height="200" loading="lazy" decoding="async" alt="WHZ Industry" data-i18n-alt="g5"></span><figcaption data-i18n="g5">WHZ Industry</figcaption></figure>
-      <figure class="rv brand" tabindex="0"><span class="ic" style="background:#fff"><img src="img/logos-clean-focus-academy.webp" width="420" height="226" loading="lazy" decoding="async" alt="Focus Academy logo" data-i18n-alt="g13"></span><figcaption data-i18n="g13">Focus Academy course campaigns</figcaption></figure>
-      <figure class="rv brand" tabindex="0"><span class="ic" style="background:#fff"><img src="img/logos-clean-almasa.webp" width="271" height="210" loading="lazy" decoding="async" alt="Almasa Environmental logo" data-i18n-alt="g14"></span><figcaption data-i18n="g14">Almasa Environmental marketing and sales</figcaption></figure>
       <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-calendar.webp" data-full="img/calendar.webp" width="200" height="200" loading="lazy" decoding="async" alt="Content calendar" data-i18n-alt="g7"></span><figcaption data-i18n="g7">A content calendar system</figcaption></figure>
       <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-focus-app.webp" data-full="img/focus-app.webp" width="200" height="200" loading="lazy" decoding="async" alt="Focus Behaviour app visuals" data-i18n-alt="g8"></span><figcaption data-i18n="g8">Focus Behaviour app visuals</figcaption></figure>
     </div>
@@ -1127,33 +1056,6 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
     <p class="w-t w-made" data-i18n="moC">This is what the world is made of</p>
     <div class="w-t w-end"><h3 data-i18n="moF">Everything you just saw is code</h3><p><bdi dir="ltr" id="worldKB"></bdi><span data-i18n="moK">No video and no images</span></p></div>
   </div>
-</section>
-
-<section class="build" id="build" data-step="4">
-  <div class="build-pin"><div class="wrap build-grid">
-    <div class="build-text">
-      <span class="tag" data-i18n="bTag">How I work</span>
-      <h2 data-i18n="bH">Watch a brand come to life</h2>
-      <ol>
-        <li><h3 data-i18n="b0h">It starts as a sketch</h3><p data-i18n="b0t"><span class="l">First I ask about your customers</span><span class="l">Then I draw until one idea refuses to leave</span></p></li>
-        <li><h3 data-i18n="b1h">It gets a face</h3><p data-i18n="b1t"><span class="l">A logo, colours and a name in two languages</span><span class="l">With a few rules that keep it all together</span></p></li>
-        <li><h3 data-i18n="b2h">It opens a website</h3><p data-i18n="b2t"><span class="l">Fast, and in your customers’ language</span><span class="l">The order button goes straight to WhatsApp</span></p></li>
-        <li><h3 data-i18n="b3h">It moves into your pocket</h3><p data-i18n="b3t">The same brand as an app, with orders and notifications</p></li>
-        <li><h3 data-i18n="b4h">It goes live</h3><p data-i18n="b4t"><span class="l">Posters, ads and a launch day</span><span class="l">Then I sit with the numbers</span></p></li>
-      </ol>
-      <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-      <p class="bnote"><span data-i18n="bN">Tabaldi is an imaginary brand I drew for this page</span> <a href="#services" data-i18n="bSkip">Skip the scene</a></p>
-    </div>
-    <div class="stage" aria-hidden="true" dir="ltr">
-      <div class="paper"><em></em><em></em><em></em></div>
-      <div class="lock"><svg class="mk" viewBox="4 -18 112 136" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M60 112V70M60 78C60 60 34 64 26 44M60 74c0-18 26-14 34-34M60 70V26M46 112c6-8 6-22 4-34M74 112c-6-8-6-22-4-34"/><path pathLength="1" d="M26 44a15 15 0 1 1 10-26 18 18 0 0 1 46-2 15 15 0 0 1 12 26"/></svg><div class="wm"><b>Tabaldi</b><b lang="ar">تبلدي</b></div></div>
-      <div class="sw"><i></i><i></i><i></i><i></i></div>
-      <div class="web"><u><i></i><i></i><i></i></u><div class="wb"><div class="wh"><svg class="mi" viewBox="4 -18 112 136" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M60 112V70M60 78C60 60 34 64 26 44M60 74c0-18 26-14 34-34M60 70V26M46 112c6-8 6-22 4-34M74 112c-6-8-6-22-4-34"/><path pathLength="1" d="M26 44a15 15 0 1 1 10-26 18 18 0 0 1 46-2 15 15 0 0 1 12 26"/></svg><b>Tabaldi</b><s></s><s></s><span>Order</span></div><div class="wx"><div><b lang="ar" dir="rtl">عصير التبلدي كما تعرفه</b><s></s><s></s><span lang="ar">اطلب الآن</span></div><svg class="mh" viewBox="4 -18 112 136" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M60 112V70M60 78C60 60 34 64 26 44M60 74c0-18 26-14 34-34M60 70V26M46 112c6-8 6-22 4-34M74 112c-6-8-6-22-4-34"/><path pathLength="1" d="M26 44a15 15 0 1 1 10-26 18 18 0 0 1 46-2 15 15 0 0 1 12 26"/></svg></div><div class="wc"><i></i><i></i><i></i></div></div></div>
-      <div class="pho"><div class="ps"><svg class="mi" viewBox="4 -18 112 136" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M60 112V70M60 78C60 60 34 64 26 44M60 74c0-18 26-14 34-34M60 70V26M46 112c6-8 6-22 4-34M74 112c-6-8-6-22-4-34"/><path pathLength="1" d="M26 44a15 15 0 1 1 10-26 18 18 0 0 1 46-2 15 15 0 0 1 12 26"/></svg><b lang="ar">تبلدي</b><i></i><i></i><i></i><span lang="ar">أضف إلى السلة</span></div><div class="noti"><b lang="ar" dir="rtl">طلبك في الطريق</b></div></div>
-      <div class="pos p-a"><svg class="mi" viewBox="4 -18 112 136" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path pathLength="1" d="M60 112V70M60 78C60 60 34 64 26 44M60 74c0-18 26-14 34-34M60 70V26M46 112c6-8 6-22 4-34M74 112c-6-8-6-22-4-34"/><path pathLength="1" d="M26 44a15 15 0 1 1 10-26 18 18 0 0 1 46-2 15 15 0 0 1 12 26"/></svg><b lang="ar">طعم البلد</b></div><div class="pos p-b"><b>New<br>Cold<br>Ours</b></div>
-      <div class="livebadge">LIVE</div>
-    </div>
-  </div></div>
 </section>
 
 <section class="pad cv" id="services">
@@ -1183,7 +1085,7 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
     <h2 class="big rv" style="margin-top:16px" data-i18n="pH">Where I have worked</h2>
     <div class="split rv"><p><b><bdi dir="ltr">70%</bdi></b><span data-i18n="on70">of my work is online or project based</span></p><i aria-hidden="true"></i></div>
     <div class="pjs">
-        <article class="pj rv"><div class="pj-t"><span class="pj-l"><img src="img/logos-clean-toptal.webp" width="420" height="420" loading="lazy" decoding="async" alt=""></span><span class="ol" data-i18n="ol">Online</span></div><h3>Toptal</h3><b data-i18n="pjTr">Campaign and branding in the Gulf, for six months</b><p data-i18n="pjTd"><span class="l">I ran the campaign and the branding side by side</span><span class="l">Sign-ups kept coming, new projects followed and the work turned a profit</span></p><ul><li><b><bdi dir="ltr" data-count="91000" data-suf="+">91,000+</bdi></b><span data-i18n="pjT1">new registrations</span></li><li><b><bdi dir="ltr" data-count="17800" data-suf="">17,800</bdi></b><span data-i18n="pjT2">new projects</span></li><li><b><bdi dir="ltr" data-count="687" data-suf="">687</bdi></b><span data-i18n="pjT3">partnerships</span></li></ul></article>
+        <article class="pj rv"><div class="pj-t"><span class="pj-l"><img src="img/logos-clean-toptal.webp" width="420" height="420" loading="lazy" decoding="async" alt=""></span><span class="ol" data-i18n="ol">Online</span></div><h3>Toptal</h3><b data-i18n="pjTr">Campaign and branding in the Gulf, for six months</b><p data-i18n="pjTd"><span class="l">I ran the campaign and the branding side by side</span><span class="l">Sign-ups kept coming, new projects followed and the work turned a profit</span></p><ul><li><b><bdi dir="ltr" data-count>91,000+</bdi></b><span data-i18n="pjT1">new registrations</span></li><li><b><bdi dir="ltr" data-count data-suf="">17,800</bdi></b><span data-i18n="pjT2">new projects</span></li><li><b><bdi dir="ltr" data-count data-suf="">687</bdi></b><span data-i18n="pjT3">partnerships</span></li></ul></article>
         <article class="pj rv"><div class="pj-t"><span class="pj-l"><img src="img/logos-clean-slovenka.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></span><span class="ol" data-i18n="ol">Online</span></div><h3>Slovenka</h3><b data-i18n="pjSr">The full website design, and a dashboard</b><p data-i18n="pjSd"><span class="l">A clothing brand in Slovakia</span><span class="l">I designed the whole website, then built them a dashboard too</span></p></article>
         <article class="pj rv"><div class="pj-t"><span class="pj-l" style="background:#2c3b3f"><img src="img/logos-clean-hanseatiske.webp" width="420" height="119" loading="lazy" decoding="async" alt=""></span><span class="ol" data-i18n="ol">Online</span></div><h3>Det Hanseatiske Hotell</h3><b data-i18n="pjHr">Marketing across Europe and the Middle East</b><p data-i18n="pjHd"><span class="l">A hotel in Bergen, Norway, trusted me with its marketing in two regions</span><span class="l">I ran it all online, and they liked what they saw</span></p></article>
         <article class="pj wide rv"><div class="pj-t"><span class="when" data-i18n="since18">Since 2018</span><span class="ol" data-i18n="ol">Online</span></div><h3 data-i18n="p5">Freelance designer, marketer and developer</h3><b data-i18n="p5c">Branding<i class="sep"></i>Programming<i class="sep"></i>Code<i class="sep"></i>Motion graphics<i class="sep"></i>Websites and apps<i class="sep"></i>Brand management</b><p>Upwork<i class="sep"></i>Fiverr<i class="sep"></i>Khamsat</p></article>
@@ -1240,13 +1142,6 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
       </ul></div>
     </div>
   </div>
-</section>
-
-<section class="pend" id="pend">
-  <div class="side talk" id="pA" aria-hidden="true" data-i18n="pTalk"><span>LET’S</span><span>TALK!</span></div>
-  <div class="side" id="pB" aria-hidden="true"></div>
-  <i class="rope" id="rope"></i>
-  <a class="bob" id="bob" href="https://wa.me/971508835020" draggable="false" aria-label="Message me on WhatsApp" data-aria-ar="راسلني على واتساب"><i><img data-me alt="" draggable="false"></i></a>
 </section>
 
 <section class="contact pad cv" id="contact">
