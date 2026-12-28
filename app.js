@@ -25,7 +25,7 @@ function splitHeads(){
 /* statement is split into words, never letters, so Arabic stays joined */
 function splitWords(){const s=$('#stmt'); [...s.children].forEach(l=>{l.innerHTML=l.textContent.trim().split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(' ');});}
 
-async function getLang(l){ if(!(l in DICT)) DICT[l]=await (l===LG&&window.LP||fetch('i18n/'+l+'.json?w1228c1').then(r=>r.json())); if(!DICT[l]&&l!=='en'){delete DICT[l]; throw 0;} return DICT[l]; }
+async function getLang(l){ if(!(l in DICT)) DICT[l]=await (l===LG&&window.LP||fetch('i18n/'+l+'.json?w1228d1').then(r=>r.json())); if(!DICT[l]&&l!=='en'){delete DICT[l]; throw 0;} return DICT[l]; }
 
 function setLang(lang,dict){
   const ar=lang==='ar'; T=dict;
@@ -35,32 +35,17 @@ function setLang(lang,dict){
   root.classList.remove('hold'); $('meta[name=description]').content=t('desc'); $('#langC').textContent=lang.toUpperCase(); $('#curT').textContent=t('cur');
   ENARIA.forEach((a,el)=>el.setAttribute('aria-label',el.dataset.i18nAria?(T&&T[el.dataset.i18nAria]||a):ar?el.dataset.ariaAr:a));
   $$('#langs a').forEach(a=>a.dataset.l===lang?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));
-  splitWords(); splitHeads(); splitName(); sum(); studio(); setupApps(); hangSize(); if(PW)pendSize(true); onScroll();
+  splitWords(); splitHeads(); splitName(); sum(); studio(); hangSize(); if(PW)pendSize(true); onScroll();
 }
 
-/* products: pin and move sideways on desktop */
-const apps=$('#products'), track=$('#track');
-const wide=matchMedia('(min-width:1001px)'), canPin=()=>!reduce && wide.matches;
-function setupApps(){
-  if(!canPin()&&!apps.classList.contains('pinned'))return;
-  apps.classList.toggle('pinned',canPin()); track.style.transform='';
-  apps.style.height=canPin()? (track.scrollWidth-innerWidth+innerHeight+160)+'px' : '';
-}
-function moveApps(){
-  if(!apps.classList.contains('pinned'))return;
-  const r=apps.getBoundingClientRect(), total=apps.offsetHeight-innerHeight;
-  const pad=parseFloat(getComputedStyle(track).paddingInlineStart)||0;
-  const p=Math.min(1,Math.max(0,-r.top/total)), dist=Math.max(0,track.scrollWidth+pad-innerWidth);
-  track.style.transform=`translateX(${(root.dir==='rtl'?1:-1)*p*dist}px)`;
-}
-/* scroll: progress bar, word highlight, products, marquee speed, floating WhatsApp */
+/* scroll: progress bar, word highlight, marquee speed, floating WhatsApp */
 let lastY=scrollY, mqAnim=null;
 function onScroll(){
   const h=root.scrollHeight-innerHeight; $('#bar').style.transform=`scaleX(${h>0?scrollY/h:0})`;
   if(near($('#about'))){ const s=$('#stmt'), r=s.getBoundingClientRect(), w=s.querySelectorAll('.w');
   const p=Math.min(1,Math.max(0,(innerHeight*.85-r.top)/(r.height+innerHeight*.35)));
   w.forEach((x,i)=>x.classList.toggle('lit',reduce||i<p*w.length)); }
-  moveApps(); scene(); if(near($('#path')))history_(); craft();
+  scene(); if(near($('#path')))history_(); craft();
   const c=$('#pend').getBoundingClientRect();
   const v=$('#services').getBoundingClientRect();
   $('#fab').classList.toggle('show',scrollY>innerHeight*.8 && c.top>innerHeight*.6 && ![v,build.getBoundingClientRect()].some(r=>r.top<innerHeight*.6&&r.bottom>innerHeight*.6));
@@ -68,7 +53,7 @@ function onScroll(){
   lastY=scrollY;
 }
 addEventListener('scroll',onScroll,{passive:true});
-addEventListener('resize',()=>{setupApps();onScroll();});
+addEventListener('resize',onScroll);
 setInterval(()=>{if(mqAnim&&mqAnim.playbackRate>1)mqAnim.playbackRate=Math.max(1,mqAnim.playbackRate*.85)},120);
 
 /* brand studio: scroll builds the brand, the visitor names and colours it */
@@ -122,7 +107,7 @@ let studio;
   const start=()=>{ if(on&&w){cancelAnimationFrame(id); last=performance.now(); todo=2; id=requestAnimationFrame(frame);} };
   new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting; if(!on)document.body.classList.remove('in-world'); start();}).observe(pin); addEventListener('resize',()=>{if(w)fit();}); cv.addEventListener('webglcontextlost',fail);
   /* its code waits in the background once the page is open, and the studio is built with the first scroll */
-  let went; const lib=()=>import(new URL('brand.js?w1228c1',document.baseURI).href), begin=()=>{ if(went)return; went=1; removeEventListener('scroll',begin); near2.disconnect();
+  let went; const lib=()=>import(new URL('brand.js?w1228d1',document.baseURI).href), begin=()=>{ if(went)return; went=1; removeEventListener('scroll',begin); near2.disconnect();
     lib().then(async x=>{ m=x; await document.fonts.load('900 expanded 40px Archivo').catch(()=>{}); const b=await x.brand(cv,{phone,latin:'Archivo,sans-serif',arabic:'Alexandria,"Segoe UI",Tahoma,sans-serif'}); w=b; await again(); fit(); build.classList.add('ready'); start(); }).catch(fail); }, near2=new IntersectionObserver(e=>{ if(e.some(x=>x.isIntersecting)) begin(); });
   near2.observe(build); addEventListener('scroll',begin,{passive:true}); if(!navigator.connection?.saveData) addEventListener('load',()=>setTimeout(()=>lib().catch(()=>{}),3500));
 }
@@ -297,7 +282,7 @@ if('IntersectionObserver' in window && !reduce){
   new Set($$('.l').map(x=>x.parentNode)).forEach(p=>{if(p.id==='stmt')return; p.classList.add('wait'); lo.observe(p);});
 }
 
-/* mouse only: cursor, magnetic buttons, hero parallax, card tilt */
+/* mouse only: cursor, magnetic buttons, hero parallax */
 if(fine && !reduce){
   const c=$('#cur'); let x=innerWidth/2,y=innerHeight/2,cx=x,cy=y;
   addEventListener('mousemove',e=>{x=e.clientX;y=e.clientY;c.style.opacity=1;});
@@ -307,14 +292,10 @@ if(fine && !reduce){
       $('#name').style.transform=`translate(${dx*26}px,${dy*10}px)`;}
     requestAnimationFrame(loop);
   })();
-  $$('.gal figure,.case figure:not(.viz),.letter > img,.edu img').forEach(el=>{el.addEventListener('mouseenter',()=>c.classList.add('big'));el.addEventListener('mouseleave',()=>c.classList.remove('big'));});
+  $$('.case figure:not(.viz),.letter > img,.edu img').forEach(el=>{el.addEventListener('mouseenter',()=>c.classList.add('big'));el.addEventListener('mouseleave',()=>c.classList.remove('big'));});
   $$('.mag').forEach(b=>{
     b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`;});
     b.addEventListener('mouseleave',()=>{b.style.transform='';});
-  });
-  $$('.tilt').forEach(t=>{
-    t.addEventListener('mousemove',e=>{const r=t.getBoundingClientRect(),px=(e.clientX-r.left)/r.width-.5,py=(e.clientY-r.top)/r.height-.5;t.style.transform=`perspective(900px) rotateY(${px*8}deg) rotateX(${py*-8}deg)`;});
-    t.addEventListener('mouseleave',()=>{t.style.transform='';});
   });
 }
 
@@ -326,7 +307,7 @@ $('#copyMail').addEventListener('click',()=>{ navigator.clipboard?.writeText('we
 /* lightbox */
 const lb=$('#lb'), lbi=lb.querySelector('img');
 const openLb=i=>{lbi.src=i.dataset.full||i.src;lbi.alt=i.alt;lb.classList.add('open');};
-$$('.gal figure,.case figure:not(.viz),.letter > img,.edu .deg img').forEach(f=>{
+$$('.case figure:not(.viz),.letter > img,.edu .deg img').forEach(f=>{
   const img=f.tagName==='IMG'?f:f.querySelector('img');
   f.addEventListener('click',()=>openLb(img));
   f.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();openLb(img);}});
@@ -397,15 +378,15 @@ langs.addEventListener('click',e=>{const a=e.target.closest('a'); if(a){e.preven
   const start=()=>{ if(on&&w){cancelAnimationFrame(id); last=performance.now(); id=requestAnimationFrame(frame);} };
   new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting; if(!on)document.body.classList.remove('in-world'); start();}).observe(pin); addEventListener('resize',()=>{if(w)fit();}); cv.addEventListener('webglcontextlost',fail);
   new IntersectionObserver((e,o)=>{ if(!e.some(x=>x.isIntersecting))return; o.disconnect();
-    const src=new URL('world.js?w1228c1',document.baseURI).href;
+    const src=new URL('world.js?w1228d1',document.baseURI).href;
     import(src).then(async m=>{ const x=await m.world(cv,{phone}); fly=m.flight; w=x; fit(); w.draw({...fly(0),p:0,t:0,scale,fade:0}); /* the slow first frame, before anyone looks */ if(flat)still(); start(); const s=await fetch(src).then(r=>r.text()); $('#worldKB').textContent=Math.round(new Blob([s]).size/1024)+' KB'; idle(()=>{code.innerHTML=paint(s.slice(0,15000));}); }).catch(fail);
   },{rootMargin:'250% 0px'}).observe(sec);
 }
 
 startScenes();
-if(LG==='en'){splitWords(); splitName(); sum(); setupApps(); onScroll(); $('#langs [data-l=en]').setAttribute('aria-current','true');}
-else getLang(LG).then(d=>setLang(LG,d)).catch(()=>{splitWords(); sum(); setupApps(); onScroll();}).finally(()=>root.classList.remove('hold'));
-const fresh=()=>{setupApps();hangSize();pendSize();onScroll();};  addEventListener('load',()=>{const next=()=>{const e=$('.cv'); if(!e){fresh();return;} e.classList.remove('cv'); idle(next);}; (document.fonts?.ready||Promise.resolve()).then(()=>idle(next));});
+if(LG==='en'){splitWords(); splitName(); sum(); onScroll(); $('#langs [data-l=en]').setAttribute('aria-current','true');}
+else getLang(LG).then(d=>setLang(LG,d)).catch(()=>{splitWords(); sum(); onScroll();}).finally(()=>root.classList.remove('hold'));
+const fresh=()=>{hangSize();pendSize();onScroll();};  addEventListener('load',()=>{const next=()=>{const e=$('.cv'); if(!e){fresh();return;} e.classList.remove('cv'); idle(next);}; (document.fonts?.ready||Promise.resolve()).then(()=>idle(next));});
 const lay=()=>$$('.cv').forEach(e=>e.classList.remove('cv')); if(location.hash)lay(); document.addEventListener('click',e=>{if(e.target.closest('a[href^="#"]'))lay();},true);
 /* second visit opens from this device, even without a connection */
 if('serviceWorker' in navigator&&location.protocol==='https:') addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{})); document.fonts?.addEventListener('loadingdone',fresh);

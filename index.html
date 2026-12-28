@@ -5,7 +5,7 @@
 <script>
 (r=>{r.classList.add('js');let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
 window.LG=/^(ar|de|es|fr|it|ja|ms|nl|no|pt|ru|sv|tr|zh)$/.test(l)?l:'en';
-if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500);window.LP=fetch('i18n/'+LG+'.json?w1228c1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
+if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500);window.LP=fetch('i18n/'+LG+'.json?w1228d1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="title">Wisam Asim | Brand manager, motion designer and developer</title>
@@ -13,7 +13,7 @@ if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),
 <meta name="theme-color" content="#5d5d66">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0d0d'/%3E%3Cpath d='M12 18h8l5 22 6-22h6l6 22 5-22h8l-9 30h-8l-5-19-5 19h-8z' fill='%23d4ff3f'/%3E%3C/svg%3E">
 <link rel="preload" as="image" href="img/me-cut.webp" fetchpriority="high">
-<script src="app.js?w1228c1" defer></script>
+<script src="app.js?w1228d1" defer></script>
 <link rel="alternate" hreflang="en" href="https://wisam-apps.github.io/portfolio/">
 <link rel="alternate" hreflang="ar" href="https://wisam-apps.github.io/portfolio/?lang=ar">
 <link rel="alternate" hreflang="de" href="https://wisam-apps.github.io/portfolio/?lang=de">
@@ -75,7 +75,6 @@ html[lang=ar] .big{font-size:clamp(2.1rem,5.2vw,4.6rem)}
 .lead{font-size:clamp(1.1rem,1.6vw,1.32rem);max-width:56ch}
 section{position:relative}
 .js .cv{content-visibility:auto;contain-intrinsic-size:auto 1300px}.js .build.cv{contain-intrinsic-size:auto 520vh}
-@media(min-width:1001px){.js .apps.cv{content-visibility:visible}}
 .pad{padding-block:clamp(90px,12vw,170px)}
 @media(max-width:1000px){:is(#yabqa,#path) .wrap > *,:is(#yabqa,#path) .wrap > * > *,.step > *{min-width:0}}
 h2,h3{overflow-wrap:break-word}
@@ -198,41 +197,9 @@ html[lang=ar] .statement{font-family:var(--ar-head);font-weight:600;line-height:
 .f-stack:hover figure:nth-child(2){transform:rotate(6deg) translate(12px,0)}
 .f-stack:hover figure:nth-child(3){transform:rotate(-3deg) translate(0,12px)}
 
-/* products: filter + sideways scroll, pinned on desktop when JS runs */
-.apps{background:var(--violet);color:#fff}
-.apps-pin{padding-block:clamp(80px,10vw,120px)}
-.apps-head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:clamp(26px,4vw,44px)}
-.track{display:flex;gap:clamp(18px,2.6vw,34px);overflow-x:auto;scroll-snap-type:x mandatory;padding-inline:var(--g);padding-bottom:20px;scrollbar-width:thin}
-.track::after{content:"";flex:0 0 1px}
-.apps.pinned .apps-pin{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;padding-block:96px 40px}
-.apps.pinned .track{overflow:visible;will-change:transform}
-.apps.pinned .big{max-width:none;font-size:clamp(2rem,min(4.6vw,8.4svh),4.8rem)}.apps.pinned .apps-sub{max-width:none}
-.card{flex:0 0 min(620px,86vw);scroll-snap-align:center;display:grid;grid-template-columns:auto 1fr;gap:clamp(18px,2.6vw,32px);align-items:center;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.18);border-radius:30px;padding:clamp(18px,2.2vw,26px);transition:transform .5s var(--ease),background .4s}
-.card:hover{background:rgba(255,255,255,.12)}
-.card.site{flex-basis:min(760px,90vw);grid-template-columns:1.15fr 1fr}
+/* phone frame */
 .phone{width:clamp(160px,15vw,210px);aspect-ratio:9/19;border-radius:32px;border:8px solid #0b0b0b;background:#0b0b0b;overflow:hidden;position:relative;box-shadow:0 30px 60px -18px rgba(0,0,0,.6)}
 .phone::before{content:"";position:absolute;top:6px;left:50%; /* rtl-ok: centred notch */ width:34%;height:15px;border-radius:99px;background:#0b0b0b;transform:translateX(-50%);z-index:3}
-.screens img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:top}
-.browser{border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 30px 60px -18px rgba(0,0,0,.55)}
-.browser i{display:flex;gap:6px;padding:10px 12px;background:#ececec}
-.browser i b{width:9px;height:9px;border-radius:50%;background:#c9c9c9}
-.browser img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top}
-@media (prefers-reduced-motion:no-preference){
-  .js .screens:not(.one) > *{opacity:0;animation:cyc 12s infinite}
-  .js .screens > *:nth-child(2){animation-delay:3s}
-  .js .screens > *:nth-child(3){animation-delay:6s}
-  .js .screens > *:nth-child(4){animation-delay:9s}
-}
-@keyframes cyc{0%{opacity:0}5%{opacity:1}25%{opacity:1}30%{opacity:0}100%{opacity:0}}
-@keyframes cyc2{0%{opacity:0}8%{opacity:1}50%{opacity:1}58%{opacity:0}100%{opacity:0}}
-.icon{width:54px;height:54px;border-radius:14px;overflow:hidden;margin-bottom:14px;background:#fff}
-.kind{display:inline-block;font-size:.8rem;font-weight:800;padding:4px 10px;border-radius:99px;background:var(--lime);color:var(--ink);margin-bottom:10px}
-.card h3{font-size:clamp(1.6rem,2.4vw,2.2rem)}
-.card .role{color:var(--lime);font-weight:700;margin:8px 0 10px}
-.card p{color:#e5e0ff;font-size:1rem}
-.meta{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 16px}
-.chip{font-size:.85rem;font-weight:600;padding:5px 12px;border-radius:99px;background:rgba(255,255,255,.12)}
-.go{font-weight:700;display:inline-flex;gap:8px;align-items:center;border-bottom:2px solid var(--lime);padding-bottom:2px}
 
 /* Yabqa spotlight */
 .yb{background:radial-gradient(90% 80% at 80% 20%,#1b4a3b 0%,var(--green) 60%,#08170f 100%);color:#f4ead8;overflow:hidden}
@@ -278,14 +245,6 @@ html[lang=ar] .statement{font-family:var(--ar-head);font-weight:600;line-height:
 @media (prefers-reduced-motion:no-preference){.js .viz i{height:0;transition:height 1.5s var(--ease) .15s}.js .viz.in i{height:calc(var(--a)*.72%)}.js .viz.in i.up{height:72%;transition-delay:.55s}.js .viz b{opacity:0;transition:opacity .5s .9s}.js .viz.in b{opacity:1}}
 .c-kun{background:#0e7470;--i:0}.c-focus{background:#c8123d;--i:1}.c-almasa{background:#1d4f8f;--i:2}.c-noir{background:#161616;--i:3}
 
-/* gallery */
-.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(112px,26vw),1fr));gap:28px 12px;margin-top:clamp(34px,5vw,56px);max-width:980px}
-.gal figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:10px;cursor:zoom-in;text-align:center}
-.gal .ic{width:clamp(66px,18vw,84px);aspect-ratio:1;border-radius:24%;overflow:hidden;background:var(--b,#222);display:grid;place-items:center;transition:transform .45s var(--ease),box-shadow .45s;box-shadow:0 16px 30px -16px #000}
-.gal .ic img{width:100%;height:100%;object-fit:cover}
-.gal figure:is(:hover,:focus-visible) .ic{transform:translateY(-8px) scale(1.18) rotate(-4deg)}
-.gal figure:has(+ :hover) .ic,.gal figure:hover + figure .ic{transform:translateY(-3px) scale(1.07)}
-.gal figcaption{font-size:.8rem;overflow-wrap:anywhere;font-weight:600;line-height:1.3;color:var(--muted-ink)}
 
 /* brands I worked with: grey until you point at one */
 .logos{margin-top:clamp(60px,8vw,100px);border-top:1.5px solid rgba(13,13,13,.14);padding-top:28px}
@@ -443,7 +402,6 @@ html[lang=ar] .contact h2{font-size:clamp(2.8rem,9vw,8.5rem);line-height:1.22}
 body::after{content:"";position:fixed;inset:-50%;z-index:230;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 @media (hover:hover) and (prefers-reduced-motion:no-preference){body::after{animation:grain 1.2s steps(5) infinite}}
 @keyframes grain{20%{transform:translate(-4%,3%)}40%{transform:translate(3%,-5%)}60%{transform:translate(-2%,6%)}80%{transform:translate(5%,-2%)}}
-.apps-sub{margin-top:16px;color:#d9d2ff;font-weight:500;max-width:46ch}
 .sh .wd{display:inline-block;overflow:hidden;vertical-align:bottom;padding-block:.06em .1em;margin-block:-.06em -.1em}
 html[lang=ar] .sh .wd{padding-block:.18em;margin-block:-.18em}
 .sh .wd > span{display:inline-block}
@@ -683,15 +641,6 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
 @keyframes orb{from{rx:88px}50%{rx:0}to{rx:88px}}
 @media (max-width:480px){.story{border-radius:0;height:100dvh}}
 
-@keyframes icon{from{transform:translateY(60px) scale(0) rotate(30deg)}}
-/* extra motion */
-@media (prefers-reduced-motion:no-preference){
-  .js .gal figure{animation:icon .7s var(--ease) backwards paused;animation-delay:calc(sibling-index()*55ms)}
-  .js .gal figure.in{animation-play-state:running}
-  .js .card{overflow:hidden;position:relative}
-  .js .card::after{content:"";position:absolute;inset:-40% auto -40% -60%;width:40%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.22),transparent);transform:rotate(16deg);pointer-events:none} /* rtl-ok: decorative sweep */
-  .js .card:hover::after{transition:transform .9s var(--ease);transform:translateX(560%) rotate(16deg)}
-}
 /* text without commas or full stops: one thought per line, thin dividers between facts */
 .l{display:block}
 .l + .l{margin-top:.38em}
@@ -756,7 +705,6 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   .scroll-cue{display:none}
   .nums{grid-template-columns:repeat(2,1fr);row-gap:40px}
   .case{position:relative;top:auto;min-height:0}
-  .card.site{grid-template-columns:1fr}
   .quotes,.why,.pjs{grid-template-columns:minmax(0,1fr)}
   .pj ul{grid-template-columns:1fr;gap:10px}.pj li{display:flex;align-items:baseline;gap:12px}.pj ul b{font-size:2.3rem;min-width:4.1em}
   .step{grid-template-columns:1fr auto;gap:6px 16px}
@@ -771,8 +719,6 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   .pks{grid-template-columns:1fr}
 }
 @media (max-width:620px){
-  .card{grid-template-columns:1fr;justify-items:start}
-  .phone{width:170px}
   .yb ul{grid-template-columns:1fr}
   .edu .deg{grid-template-columns:80px 1fr}
   .fab span{display:none}
@@ -798,8 +744,6 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
     <a class="logo" href="#top" data-i18n="logo">Wisam</a>
     <nav aria-label="Main" data-aria-ar="القائمة الرئيسية">
       <a href="#work" data-i18n="n2">Work</a>
-      <a href="#products" data-i18n="n1">Apps and sites</a>
-      <a href="#design" data-i18n="n3">Design</a>
       <a href="#path" data-i18n="pTag">Experience</a>
       <a href="#services" data-i18n="n5">Services</a>
       <a href="#contact" data-i18n="n4">Contact</a>
@@ -1017,67 +961,6 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   </div>
 </section>
 
-<section class="apps cv" id="products">
-  <div class="apps-pin">
-    <div class="wrap apps-head">
-      <div><span class="tag" style="color:var(--lime)" data-i18n="aTag">Apps and websites</span><h2 class="big" style="margin-top:14px" data-i18n="aH">A few I built and launched</h2><p class="apps-sub" data-i18n="aSub">Three picks out of 69</p></div>
-    </div>
-    <div class="track" id="track">
-      <article class="card tilt">
-        <div class="phone"><div class="screens"><img src="img/apps-kun-1.webp" width="600" height="1066" loading="lazy" decoding="async" alt="KUN Academy app screen"><img src="img/apps-kun-2.webp" width="600" height="1066" loading="lazy" decoding="async" alt=""><img src="img/apps-kun-3.webp" width="600" height="1066" loading="lazy" decoding="async" alt=""><img src="img/apps-kun-4.webp" width="600" height="1066" loading="lazy" decoding="async" alt=""></div></div>
-        <div>
-          <div class="icon"><img src="img/apps-kun-icon.webp" width="200" height="200" loading="lazy" decoding="async" alt=""></div>
-          <span class="kind" data-i18n="kApp">App</span>
-          <h3>KUN Academy</h3>
-          <div class="role" data-i18n="kunR">Marketing lead</div>
-          <p data-i18n="kunP">A learning app in Arabic and English, with classes from well-known experts</p>
-          <div class="meta"><span class="chip" data-i18n="kunC1">Rated 4.8 on the App Store</span></div>
-          <a class="go" href="https://apps.apple.com/app/id1482771056" data-i18n="store">Open in the App Store</a>
-        </div>
-      </article>
-      <article class="card tilt">
-        <div class="phone"><div class="screens"><img src="img/apps-focus-1.webp" width="444" height="960" loading="lazy" decoding="async" alt="Focus Behaviour app screen"><img src="img/apps-focus-3.webp" width="444" height="960" loading="lazy" decoding="async" alt=""><img src="img/apps-focus-2.webp" width="444" height="960" loading="lazy" decoding="async" alt=""><img src="img/apps-focus-4.webp" width="444" height="960" loading="lazy" decoding="async" alt=""></div></div>
-        <div>
-          <div class="icon"><img src="img/apps-focus-icon.webp" width="200" height="200" loading="lazy" decoding="async" alt=""></div>
-          <span class="kind" data-i18n="kApp">App</span>
-          <h3>Focus Behaviour</h3>
-          <div class="role" data-i18n="fbaR">Launch and marketing</div>
-          <p data-i18n="fbaP"><span class="l">An app for booking talks and training with public speakers</span><span class="l">I led the launch and worked on the campaigns that filled the seats</span></p>
-          <div class="meta"><span class="chip" data-i18n="fbaC1">Launched in 2025</span></div>
-          <a class="go" href="https://apps.apple.com/app/id6752777098" data-i18n="store">Open in the App Store</a>
-        </div>
-      </article>
-      <article class="card site tilt">
-        <div class="browser"><i><b></b><b></b><b></b></i><img src="img/apps-focus-site.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Focus Behaviour website" data-i18n-alt="altFbs"></div>
-        <div>
-          <span class="kind" data-i18n="kSite">Website</span>
-          <h3>Focus Behaviour</h3>
-          <div class="role" data-i18n="fbsR">Website and ticket campaigns</div>
-          <p data-i18n="fbsP"><span class="l">This is where people find a course and buy a ticket, in Arabic or English</span><span class="l">I worked on the site and on the ads that sell the seats</span></p>
-          <a class="go" href="https://focusbehaviorevent.com" data-i18n="goSite2">Visit the website</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="pad cv" id="design">
-  <div class="wrap">
-    <span class="tag rv" style="color:var(--lime)" data-i18n="dTag">Design</span>
-    <h2 class="big rv" style="margin-top:16px;max-width:14ch" data-i18n="dH">Things I designed and photographed</h2>
-    <p class="lead rv" style="margin-top:18px" data-i18n="dP"><span class="l">These are just a few examples</span><span class="l">Tap any icon to see it big</span></p>
-    <div class="gal">
-      <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-yabqa-poster.webp" data-full="img/yabqa-poster.webp" width="200" height="200" loading="lazy" decoding="async" alt="Yabqa launch poster" data-i18n-alt="g0"></span><figcaption data-i18n="g0">Yabqa launch poster</figcaption></figure>
-      <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-fantastic.webp" data-full="img/fantastic.webp" width="200" height="200" loading="lazy" decoding="async" alt="Fantastic fashion content" data-i18n-alt="g1"></span><figcaption data-i18n="g1">Fantastic fashion brand</figcaption></figure>
-      <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-noir-cup.webp" data-full="img/noir-cup.webp" width="200" height="200" loading="lazy" decoding="async" alt="Noir product photography" data-i18n-alt="g2"></span><figcaption data-i18n="g2">Noir product photography</figcaption></figure>
-      <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-po-copy.webp" data-full="img/po-copy.webp" width="200" height="200" loading="lazy" decoding="async" alt="PO Multiple awareness campaign" data-i18n-alt="g4"></span><figcaption data-i18n="g4">PO Multiple awareness campaign</figcaption></figure>
-      <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-whz.webp" data-full="img/whz.webp" width="200" height="200" loading="lazy" decoding="async" alt="WHZ Industry" data-i18n-alt="g5"></span><figcaption data-i18n="g5">WHZ Industry</figcaption></figure>
-      <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-calendar.webp" data-full="img/calendar.webp" width="200" height="200" loading="lazy" decoding="async" alt="Content calendar" data-i18n-alt="g7"></span><figcaption data-i18n="g7">A content calendar system</figcaption></figure>
-      <figure class="rv" tabindex="0"><span class="ic"><img src="img/t-focus-app.webp" data-full="img/focus-app.webp" width="200" height="200" loading="lazy" decoding="async" alt="Focus Behaviour app visuals" data-i18n-alt="g8"></span><figcaption data-i18n="g8">Focus Behaviour app visuals</figcaption></figure>
-    </div>
-  </div>
-</section>
-
 <section class="world" id="motion">
   <div class="wpin">
     <pre class="wcode" aria-hidden="true" dir="ltr"></pre>
@@ -1121,7 +1004,9 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
         <li data-i18n="tr1">Business and Marketing<i class="sep"></i>University of Essex</li>
         <li data-i18n="tr2">Artificial Intelligence<i class="sep"></i>Arden University</li>
         <li data-i18n="tr3">Digital Marketing<i class="sep"></i>Google</li>
+        <li data-i18n="tr5">Digital Marketing Specialist and CRM Management<i class="sep"></i>HubSpot</li>
         <li data-i18n="tr4">Certificates from Google Ads, Google Analytics and Meta</li>
+        <li data-i18n="tr6">Taught myself to code<i class="sep"></i>Over 6 years of building and experimenting</li>
       </ul></div>
     </div>
   </div>
