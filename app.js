@@ -25,7 +25,7 @@ function splitHeads(){
 /* statement is split into words, never letters, so Arabic stays joined */
 function splitWords(){const s=$('#stmt'); [...s.children].forEach(l=>{l.innerHTML=l.textContent.trim().split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(' ');});}
 
-async function getLang(l){ if(!(l in DICT)) DICT[l]=await (l===LG&&window.LP||fetch('i18n/'+l+'.json?ga1228a1').then(r=>r.json())); if(!DICT[l]&&l!=='en'){delete DICT[l]; throw 0;} return DICT[l]; }
+async function getLang(l){ if(!(l in DICT)) DICT[l]=await (l===LG&&window.LP||fetch('i18n/'+l+'.json?w1228a1').then(r=>r.json())); if(!DICT[l]&&l!=='en'){delete DICT[l]; throw 0;} return DICT[l]; }
 function arFont(){ if($('#arF'))return; const f=document.createElement('link'); f.id='arF'; f.rel='stylesheet'; f.href='https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&family=Almarai:wght@400;700;800&display=swap'; document.head.append(f); }
 function setLang(lang,dict){
   const ar=lang==='ar'; T=dict; if(ar) arFont();
@@ -363,50 +363,40 @@ langs.addEventListener('click',e=>{const a=e.target.closest('a'); if(a){e.preven
   d.addEventListener('keydown',e=>{ const f=root.dir==='rtl'?-1:1; if(e.key==='ArrowRight')show(n+f); if(e.key==='ArrowLeft')show(n-f); });
 }
 
-/* motion lab: what you read in the box is what runs */
-{ const box=$('#labC'), css=document.head.appendChild(document.createElement('style')), btn=$$('#moves button');
-  const L=[
-`.toy i {
-  animation: jump 0.7s infinite alternate;
-  animation-delay: calc(var(--n) * 0.1s);
-}
-@keyframes jump {
-  from { transform: translateY(60px) scaleY(0.8); }
-  to   { transform: translateY(-80px); }
-}`,
-`.toy i {
-  animation: spin 2.4s infinite;
-  animation-delay: calc(var(--n) * 0.12s);
-}
-@keyframes spin {
-  50%  { transform: rotate(180deg) scale(0.5); }
-  100% { transform: rotate(360deg); }
-}`,
-`.toy i {
-  animation: melt 1.6s infinite alternate;
-  animation-delay: calc(var(--n) * 0.15s);
-}
-@keyframes melt {
-  to {
-    border-radius: 50%;
-    transform: scale(1.7);
-    opacity: 0.75;
-  }
-}`,
-`.toy i {
-  animation: dance 1.2s infinite alternate;
-  animation-delay: calc(var(--n) * -0.3s);
-}
-@keyframes dance {
-  0%   { transform: translate(0, 50px) rotate(-25deg); }
-  50%  { transform: translate(12px, -60px) skewX(18deg); }
-  100% { transform: translate(-12px, 20px) rotate(40deg); }
-}`]; let ty=0;
-  let now=0; const pick=(i,type)=>{ now=i; btn.forEach((b,k)=>b.setAttribute('aria-pressed',k===i)); css.textContent=L[i]; clearInterval(ty); if(reduce||!type){box.value=L[i];return;} let c=0; box.value=''; ty=setInterval(()=>{c+=4; box.value=L[i].slice(0,c); if(c>=L[i].length)clearInterval(ty);},16); };
-  btn.forEach((b,i)=>b.addEventListener('click',()=>pick(i,true)));
-  box.addEventListener('focus',()=>{if(box.value!==L[now]&&css.textContent===L[now]){clearInterval(ty);box.value=L[now];}});
-  box.addEventListener('input',()=>{clearInterval(ty); css.textContent=box.value;});
-  box.value=L[0]; if(!reduce) new IntersectionObserver((e,o)=>{if(e[0].isIntersecting){o.disconnect(); pick(0,true);}},{threshold:.2}).observe($('#motion .lab-g'));
+/* the world: scroll flies the camera, a finger holds the sun, then the picture peels away from the code that draws it */
+{ const sec=$('#motion'), pin=sec.querySelector('.wpin'), cv=$('#worldC'), code=sec.querySelector('.wcode'), knob=$('#sunK'), txt=['head','cap','made','end'].map(k=>sec.querySelector('.w-'+k));
+  const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), ease=(a,b,x)=>{x=cl((x-a)/(b-a));return x*x*(3-2*x);}, phone=innerWidth<700||!fine&&innerWidth<1000;
+  let w=null, fly=null, flat=reduce, q=-.15, on=false, id=0, last=0, t=0, born=0, user=null, sun=null, held=false, calm=0, froze=0, todo=0, area=phone?.75e6:1.7e6, scale=phone?.55:.6, ceil=.8, avg=17, n=0;
+  const shrink=(...c)=>{flat=true; sec.classList.add('flat',...c); if(on)sec.scrollIntoView({behavior:'instant'});};
+  const mark=r=>document.body.classList.toggle('in-world',r.top<60&&r.bottom>60);
+  const fail=e=>{console.warn('world',e.message||e.type); w=null; shrink('nogl'); txt[0].classList.add('on'); pin.style.backgroundImage='url(img/world.webp)'; addEventListener('scroll',()=>mark(sec.getBoundingClientRect()),{passive:true});};
+  const fit=()=>{ const r=pin.getBoundingClientRect(), k=Math.min(devicePixelRatio||1,1.5,Math.sqrt(area/(r.width*r.height))), a=Math.round(r.width*k), b=Math.round(r.height*k); if(a!==cv.width||b!==cv.height){cv.width=a;cv.height=b;calm=froze=0;todo=40;} };
+  const still=()=>{shrink(); txt[0].classList.add('on'); fit(); todo=40; onScroll();}; if(flat) sec.classList.add('flat');
+  const paint=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'})[c]).replace(/(\/\*[\s\S]*?\*\/)|\b(vec[234]|mat[234]|float|int|const|for|if|return|void|uniform|out|in)\b|\b(\d*\.?\d+)\b/g,(m,c,k)=>c?`<i>${c}</i>`:k?`<b>${k}</b>`:`<u>${m}</u>`);
+  /* keep it smooth: a slow card gets fewer pixels, a very slow one gets a still picture */
+  const tune=ms=>{ if(ms>250||calm<8)return; avg+=(ms-avg)*.07; if(++n<45)return; n=0;
+    if(avg>22&&scale>.4){scale-=.08; ceil=scale;} else if(avg>40&&area>4e5){area*=.6; fit();} else if(avg>75) still(); else if(avg<17.6&&scale+.08<=ceil) scale+=.08; };
+  const frame=now=>{ if(!on||!w)return; id=requestAnimationFrame(frame); const dt=Math.min(.05,(now-last)/1000); tune(now-last); last=now;
+    const r=sec.getBoundingClientRect(); mark(r); const goal=flat?.64:cl(-r.top/(r.height-innerHeight),-.15,1); if(flat){ if(todo<=0&&!held)return; todo--; }
+    q=flat||Math.abs(goal-q)>.45?goal:q+(goal-q)*(1-Math.exp(-dt*6)); born=Math.min(1,born+dt/1.2);
+    const p=q<.6?q/.6*.68:.68+(Math.min(q,.8)-.6)*.6, peel=flat?0:cl((q-.8)/.12), f=fly(cl(p)), k=user?ease(.55,.62,q):0, az=user?f.az+(user.az-f.az)*k:f.az, el=user?f.el+(user.el-f.el)*k:f.el, m=1-Math.exp(-dt*10);
+    sun=sun&&user?{az:sun.az+(az-sun.az)*m,el:sun.el+(el-sun.el)*m}:{az,el}; if(!flat) t+=dt*(1-ease(.77,.8,q));
+    froze=peel>0?froze+1:0; /* a few full frames at the last pose, then that picture is what peels */
+    w.draw({p:cl(p),az:sun.az,el:sun.el,t:t+8,scale:+scale.toFixed(2),peel,dir:root.dir==='rtl'?-1:1,hold:froze>20,fade:born*(flat?1:cl((q+.13)/.15))}); calm++;
+    const hero=flat||q>.575&&q<.79, at=w.place(sun.az,sun.el); if(at){ const W=pin.clientWidth, x=cl(at[0],.05,.95)*W, m=Math.min(200,W/2); knob.style.setProperty('--s',cl(x,m,W-m)-x+'px'); knob.style.transform=`translate(${x}px,${cl(at[1],.1,.84)*pin.clientHeight}px)`; }
+    knob.classList.toggle('on',hero&&born>.6); knob.tabIndex=hero?0:-1; knob.setAttribute('aria-valuenow',Math.round(sun.el)); if(user&&sun.el<-9) knob.classList.add('done');
+    [q<.13,q>.24&&q<.42,q>.865&&q<.925,q>.955].forEach((v,i)=>txt[i].classList.toggle('on',flat?i===0:v));
+    if(!flat){ const z=ease(.925,.955,q); code.style.visibility=peel>0&&z<1?'visible':'hidden'; if(peel>0) code.style.transform=`translateY(${(.86-q)*900*(1-z)}px) scale(${1-z*.25},${1-z*.998})`; code.style.filter=z>0?`brightness(${1+z*5})`:''; cv.style.visibility=peel>=1?'hidden':'visible'; } };
+  const point=e=>{ const r=pin.getBoundingClientRect(), a=w.aim(cl((e.clientX-r.left)/r.width,.03,.97),cl((e.clientY-r.top)/r.height,.04,.9)); user={az:a.az,el:cl(a.el,-16,34)}; todo=40; };
+  const grab=e=>{ if(!w||!knob.classList.contains('on')||e.button)return; if(e.currentTarget===pin&&(e.pointerType!=='mouse'||e.target.closest('a,button')))return; held=true; knob.classList.add('held','met'); e.currentTarget.setPointerCapture(e.pointerId); point(e); e.preventDefault(); };
+  [knob,pin].forEach(x=>{ x.addEventListener('pointerdown',grab); x.addEventListener('pointermove',e=>{if(held)point(e);}); ['pointerup','pointercancel','lostpointercapture'].forEach(k=>x.addEventListener(k,()=>{held=false;knob.classList.remove('held');})); });
+  knob.addEventListener('keydown',e=>{ const d={ArrowUp:[0,2],ArrowDown:[0,-2],ArrowLeft:[-3,0],ArrowRight:[3,0]}[e.key]; if(!d||!w)return; e.preventDefault(); const c=user||sun; user={az:c.az+d[0],el:cl(c.el+d[1],-16,34)}; knob.classList.add('met'); todo=40; });
+  const start=()=>{ if(on&&w){cancelAnimationFrame(id); last=performance.now(); id=requestAnimationFrame(frame);} };
+  new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting; if(!on)document.body.classList.remove('in-world'); start();}).observe(pin); addEventListener('resize',()=>{if(w)fit();}); cv.addEventListener('webglcontextlost',fail);
+  new IntersectionObserver((e,o)=>{ if(!e.some(x=>x.isIntersecting))return; o.disconnect();
+    const src=new URL('world.js?w1228a1',document.baseURI).href;
+    import(src).then(async m=>{ const x=await m.world(cv,{phone}); fly=m.flight; w=x; fit(); w.draw({...fly(0),p:0,t:0,scale,fade:0}); /* the slow first frame, before anyone looks */ if(flat)still(); start(); const s=await fetch(src).then(r=>r.text()); $('#worldKB').textContent=Math.round(new Blob([s]).size/1024)+' KB'; idle(()=>{code.innerHTML=paint(s.slice(0,15000));}); }).catch(fail);
+  },{rootMargin:'250% 0px'}).observe(sec);
 }
 
 startScenes();

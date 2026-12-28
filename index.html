@@ -5,7 +5,7 @@
 <script>
 (r=>{r.classList.add('js');let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
 window.LG=/^(ar|de|es|fr|it|ja|ms|nl|no|pt|ru|sv|tr|zh)$/.test(l)?l:'en';
-if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500);window.LP=fetch('i18n/'+LG+'.json?ga1228a1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
+if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500);window.LP=fetch('i18n/'+LG+'.json?w1228a1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="title">Wisam Asim | Brand manager, motion designer and developer</title>
@@ -14,7 +14,7 @@ if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0d0d'/%3E%3Cpath d='M12 18h8l5 22 6-22h6l6 22 5-22h8l-9 30h-8l-5-19-5 19h-8z' fill='%23d4ff3f'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="img/me-cut.webp" fetchpriority="high">
-<script src="app.js?ga1228a1" defer></script>
+<script src="app.js?w1228a1" defer></script>
 <link rel="alternate" hreflang="en" href="https://wisam-apps.github.io/portfolio/">
 <link rel="alternate" hreflang="ar" href="https://wisam-apps.github.io/portfolio/?lang=ar">
 <link rel="alternate" hreflang="de" href="https://wisam-apps.github.io/portfolio/?lang=de">
@@ -619,21 +619,38 @@ html[lang=ar] .reel-w p{letter-spacing:0;line-height:1.3;font-family:var(--ar-he
 .reel-d i{width:8px;height:8px;border-radius:8px;background:rgba(255,255,255,.3);transition:width .5s var(--ease),background .4s}
 .reel-d i.on{width:38px;background:var(--lime)}
 
-/* motion lab: the text in the box is the stylesheet that moves the shapes */
-.lab{background:#ff6a3d;color:var(--ink);--in:rgba(13,13,13,.9)}
-.lab .lead{margin-top:20px;font-weight:500}
-.lab-g{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:clamp(34px,5vw,60px)}
-.moves{display:flex;flex-wrap:wrap;gap:8px;margin-top:28px}
-.moves button{border:0;border-radius:99px;padding:12px 22px;font-weight:800;cursor:pointer;background:rgba(13,13,13,.12);transition:background .3s,color .3s}
-.moves button[aria-pressed=true]{background:var(--ink);color:var(--lime)}
-.ed{background:var(--ink);border-radius:26px;overflow:hidden;display:flex;flex-direction:column}
-.ed p{display:flex;align-items:center;gap:7px;padding:16px 20px 4px;color:var(--muted-ink);font-size:.9rem;font-weight:600}
-.ed p i{width:11px;height:11px;border-radius:50%;background:#ff6a3d}.ed p i:nth-child(2){background:var(--lime)}.ed p i:nth-child(3){background:var(--violet);margin-inline-end:8px}
-.ed textarea{flex:1;min-height:330px;width:100%;resize:none;border:0;background:none;color:var(--lime);padding:12px 22px 22px;font:500 16px/1.6 ui-monospace,Consolas,Menlo,monospace;direction:ltr;text-align:left;caret-color:#fff} /* rtl-ok: code reads left to right */
-.ed textarea:focus{outline:none}.ed:focus-within{outline:3px solid var(--ink);outline-offset:4px}
-.toy{border-radius:26px;background:var(--cream);min-height:300px;display:flex;align-items:center;justify-content:center;gap:clamp(6px,1vw,14px);overflow:hidden;direction:ltr} /* rtl-ok: a picture */
-.toy i{width:clamp(28px,4.4vw,64px);aspect-ratio:1;border-radius:22%;background:var(--violet)}
-.toy i:nth-child(3n+2){background:var(--ink)}.toy i:nth-child(3n){background:#ff6a3d}.toy i:nth-child(4){background:var(--lime)}
+/* the world: a canvas over the code that draws it */
+.world{background:#050505;color:var(--cream);height:760vh}
+.in-world .nav{mix-blend-mode:normal;text-shadow:0 1px 12px rgba(0,0,0,.55)}
+.wpin{background:#0a0b09;position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate}
+.wpin canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.wcode{position:absolute;inset:0;margin:0;padding:90px 26px 0;font:500 clamp(10.5px,.84vw,13px)/1.6 ui-monospace,Consolas,Menlo,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#a5a294;visibility:hidden;overflow:hidden;transform-origin:50% 50%;text-align:left} /* rtl-ok: code reads left to right */
+.wcode i{color:#6d7a3a;font-style:normal}.wcode b{color:var(--lime);font-weight:600}.wcode u{color:#ff9a5c;text-decoration:none}
+.w-t{position:absolute;inset-inline:0;z-index:2;opacity:0;transform:translateY(26px);transition:opacity .7s,transform .9s var(--ease);pointer-events:none}
+.w-t.on{opacity:1;transform:none}
+.w-head{bottom:clamp(34px,6svh,70px)}
+.w-head .big{margin-top:14px;font-size:clamp(2.1rem,min(5.6vw,10svh),5.4rem);max-width:none;text-wrap:balance;text-shadow:0 2px 40px rgba(0,0,0,.45)}
+html[lang=ar] .w-head .big{font-size:clamp(1.9rem,min(4.8vw,8svh),4.4rem)}
+.w-cap{bottom:clamp(40px,8svh,90px);font-size:clamp(1.3rem,2.5vw,2.2rem);font-weight:800;line-height:1.3;text-shadow:0 1px 3px rgba(0,0,0,.35),0 2px 30px rgba(0,0,0,.5)}
+.sunk{position:absolute;z-index:3;left:0;top:0;width:116px;height:116px;margin:-58px 0 0 -58px;padding:0;border:0;background:none;color:#fff;cursor:grab;touch-action:none;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s} /* rtl-ok: follows the sun on the picture */
+.sunk.on{opacity:1;visibility:visible}.sunk.held{cursor:grabbing}
+.sunk i{position:absolute;inset:22px;border-radius:50%;border:2px solid rgba(255,255,255,.95);transition:transform .35s var(--ease)}
+.sunk i::after{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid #fff;animation:sunk 2.2s infinite var(--ease)}
+.sunk.held i{transform:scale(1.35)}.sunk.held i::after{animation:none;opacity:0}
+.sunk:focus-visible{outline:none}.sunk:focus-visible i{outline:3px solid var(--lime);outline-offset:4px}
+@keyframes sunk{from{opacity:.9}to{transform:scale(2);opacity:0}}
+.sunk span{position:absolute;top:100%;left:calc(50% + var(--s,0px));transform:translateX(-50%);white-space:nowrap;padding:9px 18px;border-radius:99px;background:rgba(8,8,8,.72);font-weight:800;font-size:1rem;transition:opacity .4s} /* rtl-ok: centred */
+.sunk span + span,.sunk.met span{opacity:0}.sunk.met:not(.done) span + span{opacity:1}
+.w-made{bottom:34px;margin-inline:auto;width:max-content;max-width:calc(100% - 40px);padding:12px 22px;border-radius:99px;background:var(--lime);color:var(--ink);font-weight:800;text-align:center}
+.w-end{top:50%;translate:0 -50%;text-align:center;padding-inline:var(--g)}
+.w-end h3{font-size:clamp(2.2rem,6.4vw,6rem);line-height:1.02;max-width:14ch;margin-inline:auto;text-wrap:balance}
+html[lang=ar] .w-end h3{font-size:clamp(2rem,5.4vw,4.8rem);line-height:1.3}
+.w-end p{display:flex;flex-wrap:wrap;justify-content:center;align-items:baseline;gap:8px 22px;margin-top:30px;font-size:clamp(1.1rem,1.8vw,1.5rem);font-weight:600}
+.w-end bdi{color:var(--lime);font-size:2.4em;font-weight:900;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.world.flat{height:auto}.world.flat .wpin{position:relative;background-position:center;background-size:cover}
+.world.nogl .wpin canvas,.world.nogl .sunk,.world.nogl .w-end{display:none}
+@media (max-width:700px){.w-head,.w-cap{bottom:112px}.w-made{bottom:112px}.wcode{padding:84px 16px 0}.sunk span{font-size:.85rem;padding-inline:14px}}
+html:not(.js) .world{height:auto}html:not(.js) .w-head{opacity:1;transform:none}
 
 .trn{margin-top:22px;font-weight:600;max-width:60ch}
 html:is([lang=en],[lang=ar]) .trn{display:none}
@@ -738,8 +755,7 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   .name{font-size:min(21vw,9rem)}
   html[lang=ar] .name{font-size:min(22vw,9rem)}
   .idcard{--w:min(56vw,31svh,300px)}
-  .about-top,.lab-g{grid-template-columns:1fr}
-  .toy{order:-1}
+  .about-top{grid-template-columns:1fr}
   .sketch{width:min(100%,460px)}
   .hero-top{order:-1}
   .name{z-index:2}
@@ -1101,16 +1117,15 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   </div>
 </section>
 
-<section class="lab pad cv" id="motion">
-  <div class="wrap">
-    <span class="tag rv" data-i18n="moTag">Motion and code</span>
-    <h2 class="big rv" style="margin-top:16px;max-width:15ch" data-i18n="moH">I make it move, then I write the code</h2>
-    <p class="lead rv" data-i18n="moP"><span class="l">This is real code and it is running right now</span><span class="l">Pick a move, or change any number and see what happens</span></p>
-    <div class="moves" id="moves" role="group" aria-labelledby="labT"><button type="button" aria-pressed="false" data-i18n="mo1">Jump</button><button type="button" aria-pressed="false" data-i18n="mo2">Spin</button><button type="button" aria-pressed="false" data-i18n="mo3">Melt</button><button type="button" aria-pressed="false" data-i18n="mo4">Dance</button></div>
-    <div class="lab-g">
-      <div class="ed"><p><i></i><i></i><i></i><label for="labC" id="labT" data-i18n="moE">Code you can edit</label></p><textarea id="labC" spellcheck="false" autocapitalize="off" autocomplete="off"></textarea></div>
-      <div class="toy" aria-hidden="true"><i style="--n:0"></i><i style="--n:1"></i><i style="--n:2"></i><i style="--n:3"></i><i style="--n:4"></i><i style="--n:5"></i><i style="--n:6"></i></div>
-    </div>
+<section class="world" id="motion">
+  <div class="wpin">
+    <pre class="wcode" aria-hidden="true" dir="ltr"></pre>
+    <canvas id="worldC" aria-hidden="true"></canvas>
+    <div class="wrap w-t w-head"><span class="tag" data-i18n="moTag">Motion and code</span><h2 class="big rv" data-i18n="moH">I make it move, then I write the code</h2></div>
+    <p class="wrap w-t w-cap" data-i18n="moV"><span class="l">This is not a video</span><span class="l">Your device is drawing it right now</span></p>
+    <button type="button" class="sunk" id="sunK" role="slider" aria-label="Grab the sun" data-i18n-aria="moS" aria-valuemin="-16" aria-valuemax="34" aria-valuenow="7" tabindex="-1"><i></i><span data-i18n="moS">Grab the sun</span><span data-i18n="moS2">Now pull it below the horizon</span></button>
+    <p class="w-t w-made" data-i18n="moC">This is what the world is made of</p>
+    <div class="w-t w-end"><h3 data-i18n="moF">Everything you just saw is code</h3><p><bdi dir="ltr" id="worldKB"></bdi><span data-i18n="moK">No video and no images</span></p></div>
   </div>
 </section>
 
