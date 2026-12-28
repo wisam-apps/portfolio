@@ -5,16 +5,15 @@
 <script>
 (r=>{r.classList.add('js');let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
 window.LG=/^(ar|de|es|fr|it|ja|ms|nl|no|pt|ru|sv|tr|zh)$/.test(l)?l:'en';
-if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500);window.LP=fetch('i18n/'+LG+'.json?w1228b1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
+if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500);window.LP=fetch('i18n/'+LG+'.json?w1228c1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="title">Wisam Asim | Brand manager, motion designer and developer</title>
 <meta name="description" content="I build brands, make them move and write the code behind them. Founder of Wamory, maker of the Yabqa app, marketing lead at KUN Academy. Open to work anywhere.">
 <meta name="theme-color" content="#5d5d66">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0d0d'/%3E%3Cpath d='M12 18h8l5 22 6-22h6l6 22 5-22h8l-9 30h-8l-5-19-5 19h-8z' fill='%23d4ff3f'/%3E%3C/svg%3E">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" as="image" href="img/me-cut.webp" fetchpriority="high">
-<script src="app.js?w1228b1" defer></script>
+<script src="app.js?w1228c1" defer></script>
 <link rel="alternate" hreflang="en" href="https://wisam-apps.github.io/portfolio/">
 <link rel="alternate" hreflang="ar" href="https://wisam-apps.github.io/portfolio/?lang=ar">
 <link rel="alternate" hreflang="de" href="https://wisam-apps.github.io/portfolio/?lang=de">
@@ -32,8 +31,12 @@ if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),
 <link rel="alternate" hreflang="zh" href="https://wisam-apps.github.io/portfolio/?lang=zh">
 <link rel="alternate" hreflang="x-default" href="https://wisam-apps.github.io/portfolio/">
 <style>
-@font-face{font-family:Archivo;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(https://fonts.gstatic.com/s/archivo/v25/k3kQo8UDI-1M0wlSfdfoLnnA.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F,U+1EF2-1EFF,U+20A0-20AB,U+20AD-20C4}
-@font-face{font-family:Archivo;font-weight:100 900;font-stretch:62% 125%;font-display:swap;src:url(https://fonts.gstatic.com/s/archivo/v25/k3kQo8UDI-1M0wlSfdnoLg.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Archivo;font-weight:400 900;font-stretch:70% 125%;font-display:swap;src:url(font/archivo.woff2) format('woff2');unicode-range:U+20-7E,U+A0,U+A9,U+B0,U+B7,U+D7,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026}
+@font-face{font-family:Archivo;font-weight:400 900;font-stretch:70% 125%;font-display:swap;src:url(font/archivo-x.woff2) format('woff2');unicode-range:U+A1-A8,U+AA-AF,U+B1-B6,U+B8-D6,U+D8-17F,U+2C6,U+2DA,U+2DC,U+20AC,U+2122,U+1E9E}
+@font-face{font-family:Alexandria;font-weight:600 800;font-display:swap;src:url(font/alexandria.woff2) format('woff2')}
+@font-face{font-family:Almarai;font-weight:400;font-display:swap;src:url(font/almarai-400.woff2) format('woff2')}
+@font-face{font-family:Almarai;font-weight:700;font-display:swap;src:url(font/almarai-700.woff2) format('woff2')}
+@font-face{font-family:Caveat;font-weight:600 700;font-display:swap;src:url(font/caveat.woff2) format('woff2')}
 :root{
   --ink:#0d0d0d; --ink-2:#181818; --cream:#f3f0e8; --cream-2:#e6e1d6;
   --steel:#5d5d66; --lime:#d4ff3f; --violet:#4d2cf0; --rose:#f6e9e4;
@@ -71,17 +74,17 @@ body{counter-reset:sec}
 html[lang=ar] .big{font-size:clamp(2.1rem,5.2vw,4.6rem)}
 .lead{font-size:clamp(1.1rem,1.6vw,1.32rem);max-width:56ch}
 section{position:relative}
-.js .cv{content-visibility:auto;contain-intrinsic-size:auto 1300px}
+.js .cv{content-visibility:auto;contain-intrinsic-size:auto 1300px}.js .build.cv{contain-intrinsic-size:auto 520vh}
 @media(min-width:1001px){.js .apps.cv{content-visibility:visible}}
 .pad{padding-block:clamp(90px,12vw,170px)}
-@media(max-width:1000px){:is(#yabqa,#education,#path) .wrap > *,:is(#yabqa,#education,#path) .wrap > * > *,.step > *{min-width:0}}
+@media(max-width:1000px){:is(#yabqa,#path) .wrap > *,:is(#yabqa,#path) .wrap > * > *,.step > *{min-width:0}}
 h2,h3{overflow-wrap:break-word}
 html:is([lang=zh],[lang=ja]) .wd,html:is([lang=zh],[lang=ja]) .wd > *{max-width:100%;overflow-wrap:anywhere}
 .cream{background:var(--cream);color:var(--ink)}
 .cream .muted{color:var(--muted-cream)}
 .muted{color:var(--muted-ink)}
 
-.hold body{visibility:hidden}
+.hold body{display:none}
 
 /* nav */
 .nav{position:fixed;inset-inline:0;top:0;z-index:90;mix-blend-mode:difference;color:#fff}
@@ -296,7 +299,7 @@ html[lang=ar] .statement{font-family:var(--ar-head);font-weight:600;line-height:
 
 /* services */
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(36px,5vw,56px)}
-.why div{border:1.5px solid rgba(243,240,232,.2);border-radius:24px;padding:24px}
+.why div{border:1.5px solid rgba(13,13,13,.16);border-radius:24px;padding:24px}
 .why b{display:block;font-size:1.25rem;margin-bottom:6px}
 html[lang=ar] .why b{font-family:var(--ar-head);font-weight:600}
 /* path */
@@ -424,7 +427,7 @@ html[lang=ar] .contact h2{font-size:clamp(2.8rem,9vw,8.5rem);line-height:1.22}
 /* cursor (mouse only) */
 .cur{display:none}
 @media (hover:hover) and (pointer:fine){
-  .js .cur{display:grid;place-items:center;position:fixed;top:0;left:0; /* rtl-ok: follows physical mouse coordinates */ z-index:200;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:#fff;mix-blend-mode:difference;pointer-events:none;transition:width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease)}
+  .js .cur{opacity:0;display:grid;place-items:center;position:fixed;top:0;left:0; /* rtl-ok: follows physical mouse coordinates */ z-index:200;width:16px;height:16px;margin:-8px 0 0 -8px;border-radius:50%;background:#fff;mix-blend-mode:difference;pointer-events:none;transition:width .35s var(--ease),height .35s var(--ease),margin .35s var(--ease)}
   .js .cur span{font-size:.78rem;font-weight:800;color:#000;opacity:0;transition:opacity .2s}
   .js .cur.big{width:84px;height:84px;margin:-42px 0 0 -42px}
   .js .cur.big span{opacity:1}
@@ -438,7 +441,7 @@ html[lang=ar] .contact h2{font-size:clamp(2.8rem,9vw,8.5rem);line-height:1.22}
 
 /* craft layer: film grain, headline reveals, language curtain, parallax */
 body::after{content:"";position:fixed;inset:-50%;z-index:230;pointer-events:none;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-@media (prefers-reduced-motion:no-preference){body::after{animation:grain 1.2s steps(5) infinite}}
+@media (hover:hover) and (prefers-reduced-motion:no-preference){body::after{animation:grain 1.2s steps(5) infinite}}
 @keyframes grain{20%{transform:translate(-4%,3%)}40%{transform:translate(3%,-5%)}60%{transform:translate(-2%,6%)}80%{transform:translate(5%,-2%)}}
 .apps-sub{margin-top:16px;color:#d9d2ff;font-weight:500;max-width:46ch}
 .sh .wd{display:inline-block;overflow:hidden;vertical-align:bottom;padding-block:.06em .1em;margin-block:-.06em -.1em}
@@ -460,8 +463,18 @@ html[lang=ar] .sh .wd{padding-block:.18em;margin-block:-.18em}
 .b-text{align-self:center;padding-block:86px 34px}
 .b-view{position:relative;cursor:grab;touch-action:pan-y;user-select:none;-webkit-user-select:none}
 .b-view:active{cursor:grabbing}
-.b-view span{position:absolute;inset-inline:0;bottom:26px;margin-inline:auto;width:max-content;max-width:80%;padding:9px 18px;border-radius:99px;background:rgba(0,0,0,.42);font-weight:700;font-size:.92rem;opacity:0;transition:opacity .5s}
-.play .b-view.on span{opacity:1}
+.b-view > span{position:absolute;inset-inline:0;bottom:92px;margin-inline:auto;width:max-content;max-width:80%;font-weight:700;font-size:.9rem;text-shadow:0 1px 8px #000;opacity:0;transition:opacity .5s}
+.play .b-view.on > span{opacity:.85}
+/* one thing to touch in every chapter */
+#brandC{opacity:0;transition:opacity .9s}.ready #brandC{opacity:1}
+.b-act,.b-pad{position:absolute;inset-inline:0;bottom:26px;display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;pointer-events:none}
+.b-act button,.b-pad button{font:inherit;font-weight:800;font-size:1.05rem;line-height:1.2;padding:15px 26px;min-height:52px;border:0;border-radius:99px;background:#fff;color:#0d0d0d;cursor:pointer;pointer-events:auto;box-shadow:0 10px 34px rgba(0,0,0,.45);transition:opacity .4s,transform .5s var(--ease),visibility .4s,background .3s}
+.b-act button{position:absolute;bottom:0;opacity:0;visibility:hidden;transform:translateY(18px) scale(.94)}
+.play.ready:not(.pad) .b-act .on{opacity:1;visibility:visible;transform:none}
+.b-act button:hover,#bUse{background:var(--sun)}.b-act button:active,.b-pad button:active{transform:scale(.95)}
+.b-pad{display:none}.pad .b-pad{display:flex}.b-pad b{position:absolute;bottom:calc(100% + 12px);padding:9px 18px;border-radius:99px;background:rgba(0,0,0,.66)}
+.pad .b-view{touch-action:none;cursor:crosshair}
+.bpin::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(rgba(8,2,0,.6),transparent 96px),linear-gradient(90deg,rgba(8,2,0,.9),rgba(8,2,0,.8) 27%,transparent 47%)}html[dir=rtl] .bpin::after{transform:scaleX(-1)}.nogl .bpin::after{display:none}
 .build h2{font-size:clamp(2.1rem,min(4.2vw,7.4svh),4.2rem);margin:14px 0 22px;text-wrap:balance}
 .build ol{list-style:none;margin:0;padding:0;display:grid;gap:18px}
 .build ol h3{font-size:clamp(1.35rem,2vw,1.9rem);color:var(--sun)}
@@ -509,7 +522,9 @@ html[lang=ar] .sh .wd{padding-block:.18em;margin-block:-.18em}
   .b-grid{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(300px,48svh) auto;padding-inline:0}
   .play .b-grid{grid-template-rows:minmax(0,1fr) auto;height:100%}
   .build.nogl,html[dir=rtl] .build.nogl{background-position:50% 50px;background-size:auto 46svh}
-  .b-view{order:-1;margin-top:58px}.b-view span{bottom:8px}
+  .pad .b-text,.play.pad .bpin::after{display:none}.pad .b-pad{bottom:max(28px,env(safe-area-inset-bottom))}
+  .b-view{order:-1;margin-top:58px}.b-view > span{display:none}.b-act,.b-pad{bottom:6px}.b-act button,.b-pad button{font-size:.98rem;padding:11px 20px;min-height:46px}
+  .bpin::after{background:none}.play .bpin::after{background:linear-gradient(rgba(8,2,0,.55),transparent 80px),linear-gradient(transparent 44%,rgba(0,0,0,.62) 60%)}
   .b-text{padding:20px var(--g) 16px;background:linear-gradient(transparent,rgba(0,0,0,.6) 60px)}
   .build h2{font-size:clamp(1.45rem,6.2vw,2.6rem);margin:0 0 10px}
   .play .b-text > .tag,.play .bmk label{position:absolute;clip-path:inset(50%)}
@@ -522,8 +537,22 @@ html[lang=ar] .sh .wd{padding-block:.18em;margin-block:-.18em}
   .play .dots{inset:auto 0 auto;top:66px;display:flex;justify-content:center;gap:6px}.dots i{width:14px;height:4px;transition:width .6s var(--ease),background .4s}.dots i.on{width:38px;height:4px}
 }
 @media (max-height:800px) and (min-width:1001px){.play .b-text{padding-block:70px 12px}.build h2{font-size:clamp(1.9rem,min(3.4vw,6svh),3rem);margin:10px 0 12px}.play ol{min-height:7.8rem}.bmk{gap:9px;margin-top:10px}.bnote{margin-top:8px}}
-@media (max-height:640px){.play .b-text{padding-block:64px 10px}.play .bnote,.play .b-text > .tag{display:none}.build h2{margin:0 0 8px}.bmk{margin-top:8px;gap:7px}.play ol{min-height:6.9rem}}
+@media (max-height:640px){.b-view > span{display:none}.b-act,.b-pad{bottom:12px}.b-act button,.b-pad button{padding:9px 18px;min-height:44px;font-size:.95rem}.play .b-text{padding-block:64px 10px}.play .bnote,.play .b-text > .tag{display:none}.build h2{margin:0 0 8px}.bmk{margin-top:8px;gap:7px}.play ol{min-height:6.9rem}}
+@media (max-height:640px) and (orientation:portrait){.play .b-text{padding-block:14px 10px}}
 @media (max-height:460px){.play .b-text{padding-block:52px 6px}.play .bmk label,.play .bmk-n span{position:absolute;clip-path:inset(50%)}.play h2{font-size:1.25rem}.play ol{min-height:4.9rem}.play ol h3{font-size:1.05rem}.play ol p{margin-top:2px;font-size:.86rem;line-height:1.4}.play .bmk{margin-top:4px;gap:5px}.play .bmk input[type=text]{font-size:1.1rem;padding:7px 14px}.play .bmk-f button{padding:7px 12px;font-size:.82rem}.play .b-out{margin-top:6px}.play .b-out .btn{padding:9px 14px;font-size:.88rem}}
+
+/* pendulum: the rope wipes one word away and leaves the next */
+.pend{display:none}
+.js .pend{display:block;height:min(100svh,860px);background:var(--ink);overflow:hidden;touch-action:pan-y}
+.pend .side{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;padding-bottom:14svh;font-weight:900;font-stretch:108%;font-size:clamp(2.9rem,min(12.4vw,21svh),12rem);line-height:.88;letter-spacing:-.045em;color:var(--on-ink);white-space:nowrap}
+.pend .side.talk{color:var(--lime)}
+html[lang=ar] .pend .side{font-family:var(--ar-head);font-weight:800;line-height:1.25;font-size:clamp(2.7rem,min(12vw,17svh),9.5rem)}
+.pend .side span{display:block}
+.rope{position:absolute;left:50%;top:0;width:6px;margin-left:-3px;background:var(--on-ink);transform-origin:50% 0;will-change:transform} /* rtl-ok: hangs from the centre */
+.bob{position:absolute;left:0;top:0;width:var(--b);height:var(--b);--b:clamp(112px,min(17vw,21svh),190px);margin:calc(var(--b)/-2) 0 0 calc(var(--b)/-2);border-radius:50%;background:var(--violet);border:5px solid var(--on-ink);outline:7px solid var(--ink);outline-offset:-12px;box-shadow:0 26px 50px -10px rgba(0,0,0,.8);cursor:grab;touch-action:pan-y;will-change:transform;user-select:none;-webkit-user-select:none} /* rtl-ok: physics uses screen coordinates */
+.bob i{position:absolute;inset:0;border-radius:50%;overflow:hidden}
+.bob img{position:absolute;width:150%;max-width:none;left:-25%;top:7%;-webkit-user-drag:none}
+.bob:focus-visible{outline:3px solid var(--lime);outline-offset:6px}
 
 /* service picker */
 .pks{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:clamp(30px,4vw,50px)}
@@ -755,8 +784,7 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   #sumL{-webkit-line-clamp:1}
 }
 </style>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6449XFD6WN"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-6449XFD6WN')</script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-6449XFD6WN');addEventListener('load',()=>setTimeout(()=>{const s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id=G-6449XFD6WN';document.head.append(s)},3000))</script>
 </head>
 <body>
 <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -769,9 +797,10 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   <div class="wrap">
     <a class="logo" href="#top" data-i18n="logo">Wisam</a>
     <nav aria-label="Main" data-aria-ar="القائمة الرئيسية">
-      <a href="#products" data-i18n="n1">Apps and sites</a>
       <a href="#work" data-i18n="n2">Work</a>
+      <a href="#products" data-i18n="n1">Apps and sites</a>
       <a href="#design" data-i18n="n3">Design</a>
+      <a href="#path" data-i18n="pTag">Experience</a>
       <a href="#services" data-i18n="n5">Services</a>
       <a href="#contact" data-i18n="n4">Contact</a>
     </nav>
@@ -820,7 +849,7 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   <span data-i18n="mq"><span>Brand identity</span><span>Motion graphics</span><span>Apps</span><span>Code</span><span>Websites</span><span>Campaigns</span><span>Photography</span></span>
 </div></div>
 
-<section class="build" id="build">
+<section class="build cv" id="build">
   <div class="bpin">
     <canvas id="brandC" aria-hidden="true"></canvas>
     <div class="b-grid">
@@ -842,13 +871,16 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
         </form>
         <p class="bnote"><span data-i18n="bN">Tabaldi is an imaginary brand I drew for this page</span> <a href="#about" data-i18n="bSkip">Skip the scene</a></p>
       </div>
-      <div class="b-view"><span data-i18n="bD">Drag to look around</span></div>
+      <div class="b-view"><span data-i18n="bD">Drag to look around</span>
+        <div class="b-act"><button type="button" data-i18n="bA0">Draw your own logo</button><button type="button" data-i18n="bA1">Change the material</button><button type="button" data-i18n="bA2">Take the page apart</button><button type="button" data-i18n="bA3">Send an order</button><button type="button" data-i18n="bA4">Light up the sky</button></div>
+        <div class="b-pad"><b data-i18n="bP">Draw your logo on the paper</b><button type="button" id="bClr" data-i18n="bP2">Start over</button><button type="button" id="bUse" data-i18n="bP1">Make it 3D</button></div>
+      </div>
     </div>
     <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   </div>
 </section>
 
-<section class="cream pad" id="about">
+<section class="cream pad cv" id="about">
   <div class="wrap">
     <span class="tag rv" data-i18n="aboutTag">About me</span>
     <div class="about-top">
@@ -888,99 +920,7 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   </div>
 </section>
 
-<section class="founder pad cv" id="wamory">
-  <div class="wrap f-grid">
-    <div class="rv">
-      <div class="f-logo"><img src="img/apps-wamory-logo.webp" width="360" height="360" loading="lazy" decoding="async" alt="Wamory logo" data-i18n-alt="altWlogo"></div>
-      <span class="tag" data-i18n="fTag">Founder</span>
-      <h2 class="big" data-i18n="fH">I built Wamory from zero</h2>
-      <p class="lead" data-i18n="fP"><span class="l">An online store for mothers and babies in the UAE</span><span class="l">We pick products for each stage, from pregnancy to the first years</span><span class="l">I run all of it: the brand, the store, the content and the growth</span></p>
-      <ul class="f-list">
-        <li data-i18n="f1">The name, the logo and the whole look</li>
-        <li data-i18n="f2">A store in Arabic and English</li>
-        <li data-i18n="f3">A loyalty programme that gives 7% back</li>
-        <li data-i18n="f4">Campaigns on Instagram, TikTok and X</li>
-      </ul>
-      <a class="btn rose mag" href="https://wamory.com"><span data-i18n="fGo">Visit the Wamory store</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-    </div>
-    <div class="f-stack">
-      <figure class="rv"><img src="img/apps-wamory-care.webp" width="836" height="471" loading="lazy" decoding="async" alt="Wamory campaign banner" data-i18n-alt="altW1"></figure>
-      <figure class="rv"><img src="img/apps-wamory-deals.webp" width="836" height="471" loading="lazy" decoding="async" alt="Wamory daily deals banner" data-i18n-alt="altW2"></figure>
-      <figure class="rv"><img src="img/apps-wamory-app.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Wamory app announcement" data-i18n-alt="altW3"></figure>
-    </div>
-  </div>
-</section>
-
-<section class="apps cv" id="products">
-  <div class="apps-pin">
-    <div class="wrap apps-head">
-      <div><span class="tag" style="color:var(--lime)" data-i18n="aTag">Apps and websites</span><h2 class="big" style="margin-top:14px" data-i18n="aH">A few I built and launched</h2><p class="apps-sub" data-i18n="aSub">Three picks from the 69 apps and websites I built or worked on in the last year</p></div>
-    </div>
-    <div class="track" id="track">
-      <article class="card tilt">
-        <div class="phone"><div class="screens"><img src="img/apps-kun-1.webp" width="600" height="1066" loading="lazy" decoding="async" alt="KUN Academy app screen"><img src="img/apps-kun-2.webp" width="600" height="1066" loading="lazy" decoding="async" alt=""><img src="img/apps-kun-3.webp" width="600" height="1066" loading="lazy" decoding="async" alt=""><img src="img/apps-kun-4.webp" width="600" height="1066" loading="lazy" decoding="async" alt=""></div></div>
-        <div>
-          <div class="icon"><img src="img/apps-kun-icon.webp" width="200" height="200" loading="lazy" decoding="async" alt=""></div>
-          <span class="kind" data-i18n="kApp">App</span>
-          <h3>KUN Academy</h3>
-          <div class="role" data-i18n="kunR">Marketing lead</div>
-          <p data-i18n="kunP">A learning app in Arabic and English, with classes from well-known experts</p>
-          <div class="meta"><span class="chip" data-i18n="kunC1">Rated 4.8 on the App Store</span></div>
-          <a class="go" href="https://apps.apple.com/app/id1482771056" data-i18n="store">Open in the App Store</a>
-        </div>
-      </article>
-      <article class="card tilt">
-        <div class="phone"><div class="screens"><img src="img/apps-focus-1.webp" width="444" height="960" loading="lazy" decoding="async" alt="Focus Behaviour app screen"><img src="img/apps-focus-3.webp" width="444" height="960" loading="lazy" decoding="async" alt=""><img src="img/apps-focus-2.webp" width="444" height="960" loading="lazy" decoding="async" alt=""><img src="img/apps-focus-4.webp" width="444" height="960" loading="lazy" decoding="async" alt=""></div></div>
-        <div>
-          <div class="icon"><img src="img/apps-focus-icon.webp" width="200" height="200" loading="lazy" decoding="async" alt=""></div>
-          <span class="kind" data-i18n="kApp">App</span>
-          <h3>Focus Behaviour</h3>
-          <div class="role" data-i18n="fbaR">Launch and marketing</div>
-          <p data-i18n="fbaP"><span class="l">An app for booking talks and training with public speakers</span><span class="l">I led the launch and worked on the campaigns that filled the seats</span></p>
-          <div class="meta"><span class="chip" data-i18n="fbaC1">Launched in 2025</span></div>
-          <a class="go" href="https://apps.apple.com/app/id6752777098" data-i18n="store">Open in the App Store</a>
-        </div>
-      </article>
-      <article class="card site tilt">
-        <div class="browser"><i><b></b><b></b><b></b></i><img src="img/apps-focus-site.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Focus Behaviour website" data-i18n-alt="altFbs"></div>
-        <div>
-          <span class="kind" data-i18n="kSite">Website</span>
-          <h3>Focus Behaviour</h3>
-          <div class="role" data-i18n="fbsR">Website and ticket campaigns</div>
-          <p data-i18n="fbsP"><span class="l">This is where people find a course and buy a ticket, in Arabic or English</span><span class="l">I worked on the site and on the ads that sell the seats</span></p>
-          <a class="go" href="https://focusbehaviorevent.com" data-i18n="goSite2">Visit the website</a>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="yb pad cv" id="yabqa">
-  <div class="wrap yb-grid">
-    <div class="rv">
-      <span class="tag" data-i18n="ybTag">A project of my own</span>
-      <h2 class="big" data-i18n="ybH">Yabqa is a Quran app I <em>designed and coded</em></h2>
-      <p class="lead" data-i18n="ybL"><span class="l">I made it as ongoing charity, so it is free and has no ads</span><span class="l">It works without internet, because not everyone has a good connection</span></p>
-      <ul>
-        <li data-i18n="yb1">The full Quran in Hafs and Al-Duri</li>
-        <li data-i18n="yb2">Recitations by Sudanese readers</li>
-        <li data-i18n="yb3">Prayer times with the call to prayer</li>
-        <li data-i18n="yb4">Qibla direction</li>
-        <li data-i18n="yb5">Morning and evening azkar</li>
-        <li data-i18n="yb6">50 challenges, each with a certificate</li>
-      </ul>
-      <a class="btn gold mag" href="https://wisam-apps.github.io/yabqa/"><span data-i18n="ybGo">See Yabqa</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
-      <p class="yb-note" data-i18n="ybNote">The brand, the screens, the code and the launch campaign are all mine</p>
-    </div>
-    <div class="fan rv">
-      <div class="phone p1"><img src="img/yabqa-quran.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Yabqa Quran screen" data-i18n-alt="altYq"></div>
-      <div class="phone p2"><img src="img/yabqa-home.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Yabqa home screen" data-i18n-alt="altYb"></div>
-      <div class="phone p3"><img src="img/yabqa-prayer.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Yabqa prayer times screen" data-i18n-alt="altYp"></div>
-    </div>
-  </div>
-</section>
-
-<section class="cream pad cv" id="work">
+<section class="cream pad cv" id="work" style="padding-top:0">
   <div class="wrap">
     <span class="tag rv" data-i18n="wTag">Selected work</span>
     <h2 class="big rv" style="margin-top:16px;max-width:15ch" data-i18n="wH">Results I can show you</h2>
@@ -1029,6 +969,98 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   </div>
 </section>
 
+<section class="founder pad cv" id="wamory">
+  <div class="wrap f-grid">
+    <div class="rv">
+      <div class="f-logo"><img src="img/apps-wamory-logo.webp" width="360" height="360" loading="lazy" decoding="async" alt="Wamory logo" data-i18n-alt="altWlogo"></div>
+      <span class="tag" data-i18n="fTag">Founder</span>
+      <h2 class="big" data-i18n="fH">I built Wamory from zero</h2>
+      <p class="lead" data-i18n="fP"><span class="l">An online store for mothers and babies in the UAE</span><span class="l">We pick products for each stage, from pregnancy to the first years</span><span class="l">I run all of it: the brand, the store, the content and the growth</span></p>
+      <ul class="f-list">
+        <li data-i18n="f1">The name, the logo and the whole look</li>
+        <li data-i18n="f2">A store in Arabic and English</li>
+        <li data-i18n="f3">A loyalty programme that gives 7% back</li>
+        <li data-i18n="f4">Campaigns on Instagram, TikTok and X</li>
+      </ul>
+      <a class="btn rose mag" href="https://wamory.com"><span data-i18n="fGo">Visit the Wamory store</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div>
+    <div class="f-stack">
+      <figure class="rv"><img src="img/apps-wamory-care.webp" width="836" height="471" loading="lazy" decoding="async" alt="Wamory campaign banner" data-i18n-alt="altW1"></figure>
+      <figure class="rv"><img src="img/apps-wamory-deals.webp" width="836" height="471" loading="lazy" decoding="async" alt="Wamory daily deals banner" data-i18n-alt="altW2"></figure>
+      <figure class="rv"><img src="img/apps-wamory-app.webp" width="1200" height="675" loading="lazy" decoding="async" alt="Wamory app announcement" data-i18n-alt="altW3"></figure>
+    </div>
+  </div>
+</section>
+
+<section class="yb pad cv" id="yabqa">
+  <div class="wrap yb-grid">
+    <div class="rv">
+      <span class="tag" data-i18n="ybTag">A project of my own</span>
+      <h2 class="big" data-i18n="ybH">Yabqa is a Quran app I <em>designed and coded</em></h2>
+      <p class="lead" data-i18n="ybL"><span class="l">I made it as ongoing charity, so it is free and has no ads</span><span class="l">It works without internet, because not everyone has a good connection</span></p>
+      <ul>
+        <li data-i18n="yb1">The full Quran in Hafs and Al-Duri</li>
+        <li data-i18n="yb2">Recitations by Sudanese readers</li>
+        <li data-i18n="yb3">Prayer times with the call to prayer</li>
+        <li data-i18n="yb4">Qibla direction</li>
+        <li data-i18n="yb5">Morning and evening azkar</li>
+        <li data-i18n="yb6">50 challenges, each with a certificate</li>
+      </ul>
+      <a class="btn gold mag" href="https://wisam-apps.github.io/yabqa/"><span data-i18n="ybGo">See Yabqa</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+      <p class="yb-note" data-i18n="ybNote">The brand, the screens, the code and the launch campaign are all mine</p>
+    </div>
+    <div class="fan rv">
+      <div class="phone p1"><img src="img/yabqa-quran.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Yabqa Quran screen" data-i18n-alt="altYq"></div>
+      <div class="phone p2"><img src="img/yabqa-home.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Yabqa home screen" data-i18n-alt="altYb"></div>
+      <div class="phone p3"><img src="img/yabqa-prayer.webp" width="540" height="1200" loading="lazy" decoding="async" alt="Yabqa prayer times screen" data-i18n-alt="altYp"></div>
+    </div>
+  </div>
+</section>
+
+<section class="apps cv" id="products">
+  <div class="apps-pin">
+    <div class="wrap apps-head">
+      <div><span class="tag" style="color:var(--lime)" data-i18n="aTag">Apps and websites</span><h2 class="big" style="margin-top:14px" data-i18n="aH">A few I built and launched</h2><p class="apps-sub" data-i18n="aSub">Three picks out of 69</p></div>
+    </div>
+    <div class="track" id="track">
+      <article class="card tilt">
+        <div class="phone"><div class="screens"><img src="img/apps-kun-1.webp" width="600" height="1066" loading="lazy" decoding="async" alt="KUN Academy app screen"><img src="img/apps-kun-2.webp" width="600" height="1066" loading="lazy" decoding="async" alt=""><img src="img/apps-kun-3.webp" width="600" height="1066" loading="lazy" decoding="async" alt=""><img src="img/apps-kun-4.webp" width="600" height="1066" loading="lazy" decoding="async" alt=""></div></div>
+        <div>
+          <div class="icon"><img src="img/apps-kun-icon.webp" width="200" height="200" loading="lazy" decoding="async" alt=""></div>
+          <span class="kind" data-i18n="kApp">App</span>
+          <h3>KUN Academy</h3>
+          <div class="role" data-i18n="kunR">Marketing lead</div>
+          <p data-i18n="kunP">A learning app in Arabic and English, with classes from well-known experts</p>
+          <div class="meta"><span class="chip" data-i18n="kunC1">Rated 4.8 on the App Store</span></div>
+          <a class="go" href="https://apps.apple.com/app/id1482771056" data-i18n="store">Open in the App Store</a>
+        </div>
+      </article>
+      <article class="card tilt">
+        <div class="phone"><div class="screens"><img src="img/apps-focus-1.webp" width="444" height="960" loading="lazy" decoding="async" alt="Focus Behaviour app screen"><img src="img/apps-focus-3.webp" width="444" height="960" loading="lazy" decoding="async" alt=""><img src="img/apps-focus-2.webp" width="444" height="960" loading="lazy" decoding="async" alt=""><img src="img/apps-focus-4.webp" width="444" height="960" loading="lazy" decoding="async" alt=""></div></div>
+        <div>
+          <div class="icon"><img src="img/apps-focus-icon.webp" width="200" height="200" loading="lazy" decoding="async" alt=""></div>
+          <span class="kind" data-i18n="kApp">App</span>
+          <h3>Focus Behaviour</h3>
+          <div class="role" data-i18n="fbaR">Launch and marketing</div>
+          <p data-i18n="fbaP"><span class="l">An app for booking talks and training with public speakers</span><span class="l">I led the launch and worked on the campaigns that filled the seats</span></p>
+          <div class="meta"><span class="chip" data-i18n="fbaC1">Launched in 2025</span></div>
+          <a class="go" href="https://apps.apple.com/app/id6752777098" data-i18n="store">Open in the App Store</a>
+        </div>
+      </article>
+      <article class="card site tilt">
+        <div class="browser"><i><b></b><b></b><b></b></i><img src="img/apps-focus-site.webp" width="1200" height="750" loading="lazy" decoding="async" alt="Focus Behaviour website" data-i18n-alt="altFbs"></div>
+        <div>
+          <span class="kind" data-i18n="kSite">Website</span>
+          <h3>Focus Behaviour</h3>
+          <div class="role" data-i18n="fbsR">Website and ticket campaigns</div>
+          <p data-i18n="fbsP"><span class="l">This is where people find a course and buy a ticket, in Arabic or English</span><span class="l">I worked on the site and on the ads that sell the seats</span></p>
+          <a class="go" href="https://focusbehaviorevent.com" data-i18n="goSite2">Visit the website</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="pad cv" id="design">
   <div class="wrap">
     <span class="tag rv" style="color:var(--lime)" data-i18n="dTag">Design</span>
@@ -1058,27 +1090,6 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   </div>
 </section>
 
-<section class="pad cv" id="services">
-  <div class="wrap">
-    <span class="tag rv" style="color:var(--lime)" data-i18n="sTag">For teams anywhere in the world</span>
-    <h2 class="big rv" style="margin-top:16px;max-width:15ch" data-i18n="sH">What I can do for your team</h2>
-    <div class="why">
-      <div class="rv"><b data-i18n="w1h">One person, start to finish</b><span class="muted" data-i18n="w1p">I design the campaign, animate it, launch it and read the numbers myself</span></div>
-      <div class="rv"><b data-i18n="w2h">Arabic and English</b><span class="muted" data-i18n="w2p">I write and design in both, so your message lands with both audiences</span></div>
-      <div class="rv"><b data-i18n="w3h">Used to new places</b><span class="muted" data-i18n="w3p">I have worked in Sudan, Qatar and the UAE, and online with freelance clients</span></div>
-    </div>
-    <p class="lead muted rv" style="margin-top:22px" data-i18n="pkP">Tap what you need and your list reaches me on WhatsApp</p>
-    <div class="pks">
-      <div class="pk rv" style="--c:var(--lime);--f:var(--ink)"><h3 data-i18n="pkb">Branding</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb0">Name and slogan</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb1">Logo</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb2">Colours and fonts</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb3">Brand guide</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb4">Packaging and labels</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb5">Signs, cards and print</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb6">Social media templates</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb7">A fresh look for an old brand</span></button></div></div>
-      <div class="pk rv" style="--c:var(--cream);--f:var(--ink)"><h3 data-i18n="pkv">Motion and code</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv0">Logo animation</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv1">Animated ads</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv2">Reels and short videos</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv3">App launch video</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv4">Interactive pages</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv5">Live dashboards</span></button></div></div>
-      <div class="pk rv" style="--c:#4d2cf0;--f:#fff"><h3 data-i18n="pkw">Websites</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw0">Company website</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw1">Online store</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw2">Landing page</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw3">Booking and tickets</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw4">More than one language</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw5">Google search (SEO)</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw6">Forms to WhatsApp</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw7">Make a slow site fast</span></button></div></div>
-      <div class="pk rv" style="--c:#ff6a3d;--f:#0d0d0d"><h3 data-i18n="pka">Apps</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka0">Idea and plan</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka1">Screen design</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka2">Android and iPhone app</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka3">Works offline</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka4">Notifications</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka5">Accounts and orders</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka6">Control panel</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka7">Google Play and App Store page</span></button></div></div>
-      <div class="pk rv" style="--c:var(--rose);--f:#2b1d1a;grid-column:1/-1"><h3 data-i18n="pkm">Launch and growth</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm0">Launch campaign</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm1">Ads on Meta, Google and TikTok</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm2">Content calendar</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm3">Posters and videos</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm4">Email and WhatsApp messages</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm5">Smart replies for customers</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm6">Monthly reports</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm7">Donor and impact reports</span></button></div></div>
-    </div>
-    <div class="sum" id="sum"><div><b id="sumN" aria-live="polite"></b><span id="sumL"></span></div><a class="btn lime mag" id="sumGo" href="https://wa.me/971508835020"><span data-i18n="pkGo">Send my list on WhatsApp</span></a></div>
-  </div>
-</section>
-
 <section class="cream pad cv" id="path">
   <div class="wrap">
     <span class="tag rv" data-i18n="pTag">Experience</span>
@@ -1088,7 +1099,7 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
         <article class="pj rv"><div class="pj-t"><span class="pj-l"><img src="img/logos-clean-toptal.webp" width="420" height="420" loading="lazy" decoding="async" alt=""></span><span class="ol" data-i18n="ol">Online</span></div><h3>Toptal</h3><b data-i18n="pjTr">Campaign and branding in the Gulf, for six months</b><p data-i18n="pjTd"><span class="l">I ran the campaign and the branding side by side</span><span class="l">Sign-ups kept coming, new projects followed and the work turned a profit</span></p><ul><li><b><bdi dir="ltr" data-count>91,000+</bdi></b><span data-i18n="pjT1">new registrations</span></li><li><b><bdi dir="ltr" data-count data-suf="">17,800</bdi></b><span data-i18n="pjT2">new projects</span></li><li><b><bdi dir="ltr" data-count data-suf="">687</bdi></b><span data-i18n="pjT3">partnerships</span></li></ul></article>
         <article class="pj rv"><div class="pj-t"><span class="pj-l"><img src="img/logos-clean-slovenka.webp" width="256" height="256" loading="lazy" decoding="async" alt=""></span><span class="ol" data-i18n="ol">Online</span></div><h3>Slovenka</h3><b data-i18n="pjSr">The full website design, and a dashboard</b><p data-i18n="pjSd"><span class="l">A clothing brand in Slovakia</span><span class="l">I designed the whole website, then built them a dashboard too</span></p></article>
         <article class="pj rv"><div class="pj-t"><span class="pj-l" style="background:#2c3b3f"><img src="img/logos-clean-hanseatiske.webp" width="420" height="119" loading="lazy" decoding="async" alt=""></span><span class="ol" data-i18n="ol">Online</span></div><h3>Det Hanseatiske Hotell</h3><b data-i18n="pjHr">Marketing across Europe and the Middle East</b><p data-i18n="pjHd"><span class="l">A hotel in Bergen, Norway, trusted me with its marketing in two regions</span><span class="l">I ran it all online, and they liked what they saw</span></p></article>
-        <article class="pj wide rv"><div class="pj-t"><span class="when" data-i18n="since18">Since 2018</span><span class="ol" data-i18n="ol">Online</span></div><h3 data-i18n="p5">Freelance designer, marketer and developer</h3><b data-i18n="p5c">Branding<i class="sep"></i>Programming<i class="sep"></i>Code<i class="sep"></i>Motion graphics<i class="sep"></i>Websites and apps<i class="sep"></i>Brand management</b><p>Upwork<i class="sep"></i>Fiverr<i class="sep"></i>Khamsat</p></article>
+        <article class="pj wide rv"><div class="pj-t"><span class="when" data-i18n="since18">Since 2018</span><span class="ol" data-i18n="ol">Online</span></div><h3 data-i18n="p5">Freelance designer, marketer and developer</h3><b data-i18n="p5c">Branding<i class="sep"></i>Programming<i class="sep"></i>Motion graphics<i class="sep"></i>Websites and apps<i class="sep"></i>Brand management</b><p>Upwork<i class="sep"></i>Fiverr<i class="sep"></i>Khamsat</p></article>
     </div>
     <h3 class="onsite rv" data-i18n="on30">And these are the jobs I did on site</h3>
     <div class="path" id="steps">
@@ -1102,6 +1113,16 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
       <div class="step rv" data-y="2015"><span class="when" data-i18n="y3">2015 to 2019</span><div><h3 data-i18n="p7">Marketing executive</h3><div class="at"><span data-i18n="noir">Noir</span><i class="sep"></i><span data-i18n="qatar">Qatar</span></div></div><span></span></div>
       <div class="step rv" data-y="2014"><span class="when" data-i18n="y4">2014 to 2023</span><div><h3 data-i18n="p8">Owner and manager</h3><div class="at" data-i18n="ph">Alwesam Pharmacy<i class="sep"></i>Sudan</div></div><span class="badge" data-i18n="own">My company</span></div>
     </div>
+    </div>
+    <h3 class="onsite rv" data-i18n="edTag">Education</h3>
+    <div class="edu">
+      <div class="deg rv"><img src="img/t-degree.webp" data-full="img/degree-public.webp" width="320" height="367" loading="lazy" decoding="async" alt="Bachelor of Pharmacy certificate" data-i18n-alt="altDeg"><div><span class="muted" data-i18n="y5">2009 to 2013</span><h3 data-i18n="eduH">Bachelor of Pharmacy</h3><p class="muted" data-i18n="eduP">RIPER<i class="sep"></i>India</p></div></div>
+      <div class="rv"><span class="muted" data-i18n="trK">Training</span><ul>
+        <li data-i18n="tr1">Business and Marketing<i class="sep"></i>University of Essex</li>
+        <li data-i18n="tr2">Artificial Intelligence<i class="sep"></i>Arden University</li>
+        <li data-i18n="tr3">Digital Marketing<i class="sep"></i>Google</li>
+        <li data-i18n="tr4">Certificates from Google Ads, Google Analytics and Meta</li>
+      </ul></div>
     </div>
   </div>
 </section>
@@ -1129,19 +1150,32 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   </div>
 </section>
 
-<section class="cream pad cv" id="education" style="padding-block:clamp(70px,9vw,120px)">
+<section class="cream pad cv" id="services">
   <div class="wrap">
-    <span class="tag rv" data-i18n="edTag">Education</span>
-    <div class="edu">
-      <div class="deg rv"><img src="img/degree-public.webp" width="720" height="799" loading="lazy" decoding="async" alt="Bachelor of Pharmacy certificate" data-i18n-alt="altDeg"><div><span class="muted" data-i18n="y5">2009 to 2013</span><h3 data-i18n="eduH">Bachelor of Pharmacy</h3><p class="muted" data-i18n="eduP">RIPER<i class="sep"></i>India</p></div></div>
-      <div class="rv"><span class="muted" data-i18n="trK">Training</span><ul>
-        <li data-i18n="tr1">Business and Marketing<i class="sep"></i>University of Essex</li>
-        <li data-i18n="tr2">Artificial Intelligence<i class="sep"></i>Arden University</li>
-        <li data-i18n="tr3">Digital Marketing<i class="sep"></i>Google</li>
-        <li data-i18n="tr4">Certificates from Google Ads, Google Analytics and Meta</li>
-      </ul></div>
+    <span class="tag rv" data-i18n="n5">Services</span>
+    <h2 class="big rv" style="margin-top:16px;max-width:15ch" data-i18n="sH">What I can do for your team</h2>
+    <div class="why">
+      <div class="rv"><b data-i18n="w1h">One person, start to finish</b><span class="muted" data-i18n="w1p">I design the campaign, animate it, launch it and read the numbers myself</span></div>
+      <div class="rv"><b data-i18n="w2h">Arabic and English</b><span class="muted" data-i18n="w2p">I write and design in both, so your message lands with both audiences</span></div>
+      <div class="rv"><b data-i18n="w3h">Used to new places</b><span class="muted" data-i18n="w3p">I have worked in Sudan, Qatar and the UAE, and online with freelance clients</span></div>
     </div>
+    <p class="lead muted rv" style="margin-top:22px" data-i18n="pkP">Tap what you need and your list reaches me on WhatsApp</p>
+    <div class="pks">
+      <div class="pk rv" style="--c:var(--lime);--f:var(--ink)"><h3 data-i18n="pkb">Branding</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb0">Name and slogan</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb1">Logo</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb2">Colours and fonts</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb3">Brand guide</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb4">Packaging and labels</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb5">Signs, cards and print</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb6">Social media templates</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb7">A fresh look for an old brand</span></button></div></div>
+      <div class="pk rv" style="--c:var(--ink);--f:var(--cream)"><h3 data-i18n="pkv">Motion and code</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv0">Logo animation</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv1">Animated ads</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv2">Reels and short videos</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv3">App launch video</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv4">Interactive pages</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv5">Live dashboards</span></button></div></div>
+      <div class="pk rv" style="--c:#4d2cf0;--f:#fff"><h3 data-i18n="pkw">Websites</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw0">Company website</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw1">Online store</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw2">Landing page</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw3">Booking and tickets</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw4">More than one language</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw5">Google search (SEO)</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw6">Forms to WhatsApp</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw7">Make a slow site fast</span></button></div></div>
+      <div class="pk rv" style="--c:#ff6a3d;--f:#0d0d0d"><h3 data-i18n="pka">Apps</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka0">Idea and plan</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka1">Screen design</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka2">Android and iPhone app</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka3">Works offline</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka4">Notifications</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka5">Accounts and orders</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka6">Control panel</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka7">Google Play and App Store page</span></button></div></div>
+      <div class="pk rv" style="--c:var(--rose);--f:#2b1d1a;grid-column:1/-1"><h3 data-i18n="pkm">Launch and growth</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm0">Launch campaign</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm1">Ads on Meta, Google and TikTok</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm2">Content calendar</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm3">Posters and videos</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm4">Email and WhatsApp messages</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm5">Smart replies for customers</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm6">Monthly reports</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm7">Donor and impact reports</span></button></div></div>
+    </div>
+    <div class="sum" id="sum"><div><b id="sumN" aria-live="polite"></b><span id="sumL"></span></div><a class="btn lime mag" id="sumGo" href="https://wa.me/971508835020"><span data-i18n="pkGo">Send my list on WhatsApp</span></a></div>
   </div>
+</section>
+
+<section class="pend" id="pend">
+  <div class="side talk" id="pA" aria-hidden="true" data-i18n="pTalk"><span>LET’S</span><span>TALK!</span></div>
+  <div class="side" id="pB" aria-hidden="true"></div>
+  <i class="rope" id="rope"></i>
+  <a class="bob" id="bob" href="https://wa.me/971508835020" draggable="false" aria-label="Message me on WhatsApp" data-aria-ar="راسلني على واتساب"><i><img data-me alt="" draggable="false"></i></a>
 </section>
 
 <section class="contact pad cv" id="contact">
