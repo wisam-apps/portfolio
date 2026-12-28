@@ -25,7 +25,7 @@ function splitHeads(){
 /* statement is split into words, never letters, so Arabic stays joined */
 function splitWords(){const s=$('#stmt'); [...s.children].forEach(l=>{l.innerHTML=l.textContent.trim().split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(' ');});}
 
-async function getLang(l){ if(!(l in DICT)) DICT[l]=await (l===LG&&window.LP||fetch('i18n/'+l+'.json?240db982').then(r=>r.json())); if(!DICT[l]&&l!=='en'){delete DICT[l]; throw 0;} return DICT[l]; }
+async function getLang(l){ if(!(l in DICT)) DICT[l]=await (l===LG&&window.LP||fetch('i18n/'+l+'.json?ga1228a1').then(r=>r.json())); if(!DICT[l]&&l!=='en'){delete DICT[l]; throw 0;} return DICT[l]; }
 function arFont(){ if($('#arF'))return; const f=document.createElement('link'); f.id='arF'; f.rel='stylesheet'; f.href='https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&family=Almarai:wght@400;700;800&display=swap'; document.head.append(f); }
 function setLang(lang,dict){
   const ar=lang==='ar'; T=dict; if(ar) arFont();
