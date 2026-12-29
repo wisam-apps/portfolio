@@ -5,15 +5,16 @@
 <script>
 (r=>{r.classList.add('js');let b=r.lang!=='en';window.BASE=b?'../':'';let l=b?r.lang:new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
 window.LG=/^(ar|de|es|fr|it|ja|ms|nl|no|pt|ru|sv|tr|zh)$/.test(l)?l:'en';
-if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500)}window.LP=fetch(BASE+'i18n/'+LG+'.json?w1229f1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
+if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500)}window.LP=fetch(BASE+'i18n/'+LG+'.json?w1229g1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="title">Wisam Asim | Pengurus jenama, pereka motion dan pembangun</title>
+<meta name="msvalidate.01" content="8C9675ABE2B7742391A50D85A645EFB5">
 <meta name="description" content="Saya bina jenama, hidupkan dengan animasi dan tulis kodnya sendiri. Pengasas Wamory, pembina aplikasi Yabqa, ketua pemasaran di Focus. Sedia bekerja di mana-mana negara.">
 <meta name="theme-color" content="#5d5d66">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0d0d'/%3E%3Cpath d='M12 18h8l5 22 6-22h6l6 22 5-22h8l-9 30h-8l-5-19-5 19h-8z' fill='%23d4ff3f'/%3E%3C/svg%3E">
 <link rel="preload" as="image" href="../img/me-cut.webp" fetchpriority="high">
-<script src="../app.js?w1229f1" defer></script>
+<script src="../app.js?w1229g1" defer></script>
 <!--seo-->
 <link rel="canonical" href="https://wisam-apps.github.io/portfolio/ms/">
 <meta property="og:type" content="profile">
@@ -345,11 +346,19 @@ html[lang=ar] .edu h3{font-size:1.45rem}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";font-weight:500;flex:none;transition:rotate .3s}
 .faq [open] summary::after{rotate:45deg}
-.arts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(26px,3vw,44px) clamp(16px,2vw,28px);margin:clamp(34px,5vw,64px) 0 clamp(34px,4vw,54px)}
-.arts a{grid-column:span 2;text-decoration:none;color:inherit}.arts a:nth-child(-n+2){grid-column:span 3}
-.arts img{width:100%;height:auto;border-radius:clamp(16px,2vw,26px);transition:scale .6s var(--ease)}.arts a:hover img{scale:1.02}
-.arts h3{margin-top:16px;font-size:clamp(1.15rem,1.7vw,1.6rem);line-height:1.25}.arts a:hover h3{color:var(--lime)}[lang=ar] .arts h3{line-height:1.5}
-@media(max-width:760px){.arts a:nth-child(n){grid-column:1/-1}}
+.arts{margin-top:22px;border-block:1px solid rgba(244,240,232,.22);interpolate-size:allow-keywords}
+.arts summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:clamp(18px,3vw,44px);padding-block:clamp(22px,3vw,40px)}.arts summary::-webkit-details-marker{display:none}
+.arts summary h2{transition:color .3s}.arts summary:hover h2,.arts[open] summary h2{color:var(--lime)}
+.adeck{display:flex;align-items:center;margin-inline-start:auto;transition:opacity .3s}.adeck img{flex:none;width:clamp(74px,9.5vw,150px);height:auto;border-radius:14px;margin-inline-start:-2.6em;box-shadow:0 0 0 3px var(--ink),0 16px 34px -14px #000;rotate:calc((var(--i) - 2)*5deg);translate:0 calc((var(--i) - 2)*(var(--i) - 2)*3px);transition:translate .5s var(--ease),rotate .5s var(--ease)}
+.adeck img:nth-child(1){--i:0}.adeck img:nth-child(2){--i:1}.adeck img:nth-child(3){--i:2}.adeck img:nth-child(4){--i:3}.adeck img:nth-child(5){--i:4}
+.arts summary:hover .adeck img{rotate:calc((var(--i) - 2)*8deg);translate:0 -8px}.arts[open] .adeck{opacity:0}
+.plus{flex:none;width:clamp(48px,5vw,72px);aspect-ratio:1;border-radius:50%;background:linear-gradient(var(--ink) 0 0) 50%/38% 3px no-repeat,linear-gradient(var(--ink) 0 0) 50%/3px 38% no-repeat,var(--lime);transition:rotate .5s var(--ease)}.arts[open] .plus{rotate:135deg}
+.alist{padding-bottom:clamp(26px,3vw,44px)}.alist>a:not(.btn){display:grid;grid-template-columns:clamp(104px,15vw,210px) 1fr auto;align-items:center;gap:clamp(16px,2.5vw,36px);padding-block:14px;border-top:1px solid rgba(244,240,232,.14);color:inherit;text-decoration:none}
+.alist img{width:100%;height:auto;border-radius:14px}.alist h3{font-size:clamp(1.08rem,2vw,1.8rem);line-height:1.25;transition:color .3s,translate .4s var(--ease)}[lang=ar] .alist h3{line-height:1.5}
+.go{width:12px;height:12px;border:solid currentColor;border-width:3px 3px 0 0;rotate:45deg;margin-inline:8px;transition:translate .4s var(--ease)}[dir=rtl] .go{rotate:-135deg}
+.alist a:hover h3{color:var(--lime);translate:8px}[dir=rtl] .alist a:hover h3{translate:-8px}.alist .btn{margin-top:26px}
+@media(prefers-reduced-motion:no-preference){.arts::details-content{height:0;overflow:clip;transition:height .6s var(--ease),content-visibility .6s allow-discrete}.arts[open]::details-content{height:auto}}
+@media(max-width:760px){.arts summary{flex-wrap:wrap;justify-content:space-between}.adeck{order:3;width:100%;margin:0;padding-inline-start:2.6em}.adeck img{width:27%}.arts[open] .adeck{display:none}}
 .faq p{padding:0 0 24px;max-width:62ch;color:var(--muted-cream)}
 
 /* contact */
@@ -1098,17 +1107,18 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
 
 <section class="pad cv" id="articles">
   <div class="wrap">
-    <span class="tag rv" data-i18n="arN">Artikel</span>
-    <h2 class="big rv" style="margin:18px 0 22px" data-i18n="arH">Artikel yang memberi anda sesuatu untuk dibawa pulang</h2>
-    <p class="lead rv" data-i18n="arL">Setiap artikel menerangkan satu perkara dengan gerakan dan memberi alat percuma yang boleh terus digunakan</p>
-    <div class="arts">
-      <a class="rv" href="articles/arabic-text-fixer/"><img src="../art/og-fix-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar0">Tulisan Arab terbalik atau rosak? Betulkan di sini</h3></a>
-      <a class="rv" href="articles/brand-name-generator/"><img src="../art/og-name-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar1">Idea nama brand dengan logo pada setiap kad</h3></a>
-      <a class="rv" href="articles/free-logo-maker/"><img src="../art/og-logo-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar2">Buat logo percuma yang melukis dirinya di depan anda</h3></a>
-      <a class="rv" href="articles/qr-code-with-logo/"><img src="../art/og-qr-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar3">QR code dengan logo anda yang tidak akan luput</h3></a>
-      <a class="rv" href="articles/prayer-times-calendar/"><img src="../art/og-adhan-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar4">Azan tidak berbunyi? Masukkan waktu solat ke kalendar</h3></a>
-    </div>
-    <a class="btn lime mag rv" href="articles/"><span data-i18n="arGo">Semua artikel</span></a>
+    <span class="tag rv" data-i18n="arL">Setiap artikel menerangkan satu perkara dengan gerakan dan memberi alat percuma yang boleh terus digunakan</span>
+    <details class="arts" id="arts">
+      <summary><h2 class="big" data-i18n="arN">Artikel</h2><span class="adeck" aria-hidden="true"><img src="../art/og-fix-s.webp" width="640" height="336" loading="lazy" alt=""><img src="../art/og-name-s.webp" width="640" height="336" loading="lazy" alt=""><img src="../art/og-logo-s.webp" width="640" height="336" loading="lazy" alt=""><img src="../art/og-qr-s.webp" width="640" height="336" loading="lazy" alt=""><img src="../art/og-adhan-s.webp" width="640" height="336" loading="lazy" alt=""></span><i class="plus" aria-hidden="true"></i></summary>
+      <div class="alist">
+        <a href="articles/arabic-text-fixer/"><img src="../art/og-fix-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar0">Tulisan Arab terbalik atau rosak? Betulkan di sini</h3><i class="go" aria-hidden="true"></i></a>
+        <a href="articles/brand-name-generator/"><img src="../art/og-name-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar1">Idea nama brand dengan logo pada setiap kad</h3><i class="go" aria-hidden="true"></i></a>
+        <a href="articles/free-logo-maker/"><img src="../art/og-logo-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar2">Buat logo percuma yang melukis dirinya di depan anda</h3><i class="go" aria-hidden="true"></i></a>
+        <a href="articles/qr-code-with-logo/"><img src="../art/og-qr-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar3">QR code dengan logo anda yang tidak akan luput</h3><i class="go" aria-hidden="true"></i></a>
+        <a href="articles/prayer-times-calendar/"><img src="../art/og-adhan-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar4">Azan tidak berbunyi? Masukkan waktu solat ke kalendar</h3><i class="go" aria-hidden="true"></i></a>
+        <a class="btn lime" href="articles/"><span data-i18n="arGo">Semua artikel</span></a>
+      </div>
+    </details>
   </div>
 </section>
 

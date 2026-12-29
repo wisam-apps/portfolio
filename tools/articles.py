@@ -83,4 +83,4 @@ def build(site, langs):
 
 def home_strings(l, A):
     """what the home page's articles section says in this language"""
-    u = A[l]['ui']; return {'arN': u['arts'], 'arH': u['idxH'], 'arL': u['idxL'], 'arGo': u['all'], **{f'ar{i}': A[l]['a'][k]['h'] for i, k in enumerate(KEYS)}}
+    u = A[l]['ui']; return {'arN': u['arts'], 'arL': u['idxL'], 'arGo': u['all'], **{f'ar{i}': A[l]['a'][k]['h'] for i, k in enumerate(KEYS)}}
