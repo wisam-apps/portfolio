@@ -446,6 +446,58 @@ html[lang=ar] .sh .wd{padding-block:.18em .34em;margin-block:-.18em -.34em}
   .js .sh .wd > span{transform:translateY(115%) rotate(4deg);transition:transform 1.1s var(--ease);transition-delay:calc(var(--d) * 55ms)}
   .js .sh.in .wd > span{transform:none}
 }
+/* six doors: one lime shape turns into whatever the section is about */
+.map{min-height:100svh;display:flex;align-items:center;background:var(--ink);padding-block:104px 56px;overflow:clip}
+.map .wrap{position:relative}
+.map-h{font-size:clamp(1.05rem,1.7vw,1.35rem);font-weight:700;color:var(--muted-ink);letter-spacing:0;font-stretch:100%}
+.map-l{list-style:none;margin:12px 0 0;padding:0}
+.map-l li{border-bottom:1px solid #2b2b2b}
+.map-l a{display:block;padding-block:clamp(7px,1.1svh,12px);-webkit-tap-highlight-color:transparent}
+.map-l b{display:block;width:fit-content;font-weight:800;font-stretch:112%;letter-spacing:-.03em;line-height:1.12;font-size:clamp(1.75rem,min(5.4vw,7.6svh),4.9rem);color:#8f8c85;transition:color .3s,translate .5s var(--ease)}
+html[lang=ar] .map-l b{font-family:var(--ar-head);line-height:1.38;font-size:clamp(1.6rem,min(4.6vw,6svh),4rem)}
+.map-l small{display:block;text-wrap:balance;font-size:.95rem;line-height:1.5;color:var(--muted-ink);max-width:calc(100% - 132px)}
+.map-l a.on b{color:var(--lime);translate:14px}[dir=rtl] .map-l a.on b{translate:-14px}
+.map-l a.on small{color:var(--on-ink)}
+@media(max-width:560px){.map-l b{font-size:1.5rem}html[lang=ar] .map-l b{font-size:1.6rem;line-height:1.6}.map-l a{padding-block:10px}.map-l a.on b{translate:6px}[dir=rtl] .map-l a.on b{translate:-6px}}
+@media(min-width:900px){.map-l a{display:flex;align-items:center;gap:30px}.map-l small{max-width:none;translate:0 .25em;font-size:1.05rem}}
+.map-n{margin-top:16px;font-size:.95rem;color:var(--muted-ink)}
+.blob{--z:clamp(100px,min(25vw,38svh),300px);position:absolute;top:0;inset-inline-end:clamp(0px,5vw,90px);width:var(--z);height:var(--z);margin-top:calc(var(--z)/-2);color:var(--lime);translate:var(--x,0px) var(--y,0px);transition:translate .6s var(--ease),scale .3s var(--ease);touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;z-index:2}
+.blob.drag{transition:scale .3s var(--ease);cursor:grabbing;scale:1.12}
+.blob svg{display:block;width:100%;height:100%;overflow:visible}
+.blob .d{opacity:0;transition:opacity .15s;fill:var(--ink);pointer-events:none}
+.blob .st,.blob .squig,.blob .rod{fill:none;stroke:var(--ink);stroke-width:7;stroke-linecap:round;stroke-linejoin:round}
+.blob .squig,.blob .rod{stroke:var(--lime)}.blob .rod{stroke-width:4}
+.blob .lm{fill:var(--lime)}
+.blob :is(.dr,.wink,.pop,.dot,.sun){transform-box:fill-box;transform-origin:50% 50%}
+.blob .dr{transform:scaleX(0)}.blob .dr.l{transform-origin:0 50%}.blob .dr.r{transform-origin:100% 50%}
+.blob .body{transform-origin:100px -70px}
+.s0 .d0,.s1 .d1,.s2 .d2,.s3 .d3,.s4 .d4,.s5 .d5{opacity:1!important;transition:opacity .25s .28s!important}
+@media (prefers-reduced-motion:no-preference){
+  .s0 .dr{animation:mDoor .9s .35s var(--ease) both}.s0 .sun{animation:mSun 3.6s 1s ease-in-out infinite alternate}
+  .s1 .body{animation:mWrite 2.8s linear infinite}.s1 .squig{animation:mInk 2.8s linear infinite}
+  .s2 .pop{animation:mPop .6s calc(.4s + var(--k)*.16s) var(--ease) both}
+  .s3 .wink{animation:mWink 2.6s .5s infinite}
+  .s4 .ln{animation:mLine 3.4s calc(.3s + var(--k)*.22s) var(--ease) infinite both}
+  .s5 .body{animation:mSwing 2.6s ease-in-out infinite}.s5 .dot{animation:mDot 1.2s calc(var(--k)*.15s) infinite}
+  .blob.rest *{animation-play-state:paused!important}
+}
+@keyframes mDoor{from{transform:none}}
+@keyframes mSun{to{transform:translateY(-10px)}}
+@keyframes mWrite{0%,12%{transform:none}14%{transform:translateX(100px)}78%,100%{transform:none}}
+@keyframes mInk{0%,13%{stroke-dasharray:0 1;opacity:0}14%{stroke-dasharray:0 1;opacity:1}78%,94%{stroke-dasharray:1 1;opacity:1}100%{stroke-dasharray:1 1;opacity:0}}
+@keyframes mPop{from{transform:scale(0) rotate(-40deg)}}
+@keyframes mWink{0%,40%,54%,100%{transform:none}45%,49%{transform:scaleY(.1)}}
+@keyframes mLine{0%{stroke-dasharray:0 1;opacity:0}2%{opacity:1}30%,88%{stroke-dasharray:1 1;opacity:1}96%,100%{stroke-dasharray:1 1;opacity:0}}
+@keyframes mSwing{0%,50%,100%{transform:none}25%{transform:rotate(8deg)}75%{transform:rotate(-8deg)}}
+@keyframes mDot{0%,60%,100%{transform:none}30%{transform:translateY(-10px)}}
+.map + #work{padding-top:clamp(112px,12vw,170px)!important}@media(max-width:560px){.blob{inset-inline-end:-6px}}
+.gate{position:fixed;inset:0;z-index:250;visibility:hidden;background:var(--lime);color:var(--ink);display:grid;place-items:center;text-align:center;padding:24px}
+.gate b{font-size:clamp(2.6rem,9vw,8rem);font-weight:900;line-height:1.3}html[lang=ar] .gate b{font-family:var(--ar-head);font-weight:800}
+.crumb{position:fixed;z-index:92;top:20px;inset-inline-start:calc(max(var(--g),(100% - 1320px)/2) + 84px);display:flex;align-items:center;gap:9px;height:38px;padding-inline:13px 15px;border-radius:99px;background:var(--lime);color:var(--ink);font-weight:700;font-size:.92rem;line-height:1;white-space:nowrap;box-shadow:0 8px 24px -10px rgba(0,0,0,.6);visibility:hidden;opacity:0;translate:0 -14px;transition:opacity .3s,translate .4s var(--ease),visibility .3s}
+.crumb.show{visibility:visible;opacity:1;translate:0 0}
+.crumb i{width:12px;height:12px;background:radial-gradient(circle,currentColor 1.7px,transparent 2px) 0 0/6px 6px}
+.in-world .crumb{visibility:visible}
+@media(max-width:1100px){.nav nav{gap:16px}.nav nav a{font-size:.94rem}}
 .curtain{position:fixed;inset:0;z-index:260;background:var(--lime);color:var(--ink);display:grid;place-items:center;transform:scaleY(0);pointer-events:none}
 .curtain b{font-size:clamp(3rem,10vw,9rem);font-weight:900;font-stretch:118%;letter-spacing:-.04em}
 .case{transform-origin:50% 0}
@@ -776,15 +828,18 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <div class="curtain" id="curtain" aria-hidden="true"><b id="curtainT"></b></div>
 
+<div class="gate" id="gate" aria-hidden="true"><b></b></div>
+<a class="crumb" id="crumb" href="#map" tabindex="-1"><i aria-hidden="true"></i><span></span></a>
 <header class="nav">
   <div class="wrap">
     <a class="logo" href="#top" data-i18n="logo">Wisam</a>
     <nav aria-label="Main" data-aria-ar="القائمة الرئيسية">
-      <a href="#work" data-i18n="n2">Werk</a>
-      <a href="#path" data-i18n="pTag">Ervaring</a>
-      <a href="#services" data-i18n="n5">Diensten</a>
-      <a href="#articles" data-i18n="arN">Artikelen</a>
-      <a href="#contact" data-i18n="n4">Contact</a>
+      <a href="#work" data-i18n="m0">My work</a>
+      <a href="#build" data-i18n="m1">Watch me build</a>
+      <a href="#services" data-i18n="m2">What I do</a>
+      <a href="#about" data-i18n="m3">Who I am</a>
+      <a href="#articles" data-i18n="m4">Tools and articles</a>
+      <a href="#pend" data-i18n="m5">Talk to me</a>
     </nav>
     <button class="lang" id="lang" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langs" aria-label="Kies een taal" data-i18n-aria="langL"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span id="langC">EN</span></button>
   </div>
@@ -821,7 +876,7 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
           <a class="wa " href="https://wa.me/971508835020" aria-label="Stuur me een WhatsApp" data-i18n-aria="wa"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.3-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.5-.6-2.7-1.2-4.4-3.9-4.6-4.1-.1-.2-1.1-1.5-1.1-2.8s.7-2 .9-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.8 2c.1.2.1.3 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.5.1.3.6 1 1.3 1.6.9.8 1.6 1 1.9 1.2.2.1.4.1.5-.1l.7-.9c.2-.2.4-.2.6-.1l1.9.9c.2.1.4.2.4.3.1.1.1.6-.1 1.2z"/></svg><b aria-hidden="true"><i></i><i></i><i></i></b></a>
         </div>
       </div>
-      <a class="scroll-cue" href="#about"><span></span><b data-i18n="scroll">Scroll</b></a>
+      <a class="scroll-cue" href="#map"><span></span><b data-i18n="scroll">Scroll</b></a>
     </div>
   </div>
 </section>
@@ -831,74 +886,28 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   <span data-i18n="mq"><span>Merkidentiteit</span><span>Motion graphics</span><span>Apps</span><span>Code</span><span>Websites</span><span>Campagnes</span><span>Fotografie</span></span>
 </div></div>
 
-<section class="build cv" id="build">
-  <div class="bpin">
-    <canvas id="brandC" aria-hidden="true"></canvas>
-    <div class="b-grid">
-      <div class="b-text">
-        <span class="tag" data-i18n="bTag">Zo werk ik</span>
-        <h2 data-i18n="bH">Kijk hoe een merk tot leven komt</h2>
-        <ol>
-          <li><h3 data-i18n="b0h">Het begint met een schets</h3><p data-i18n="b0t"><span class="l">Eerst vraag ik naar je klanten</span><span class="l">Dan teken ik tot één idee niet meer weg wil</span></p></li>
-          <li><h3 data-i18n="b1h">Het krijgt een gezicht</h3><p data-i18n="b1t"><span class="l">Een logo, kleuren en een naam in twee talen</span><span class="l">Met een paar regels die alles bij elkaar houden</span></p></li>
-          <li><h3 data-i18n="b2h">Het opent een website</h3><p data-i18n="b2t"><span class="l">Snel, en in de taal van je klanten</span><span class="l">De bestelknop gaat direct naar WhatsApp</span></p></li>
-          <li><h3 data-i18n="b3h">Het verhuist naar je broekzak</h3><p data-i18n="b3t">Hetzelfde merk als app, met bestellingen en meldingen</p></li>
-          <li><h3 data-i18n="b4h">Het gaat live</h3><p data-i18n="b4t"><span class="l">Posters, advertenties en een lanceerdag</span><span class="l">Daarna ga ik met de cijfers zitten</span></p><div class="b-out"><a class="btn b-go" id="bGo" href="https://wa.me/971508835020" data-i18n="bGo">Maak het echt</a><button type="button" class="btn line" id="bSave" data-i18n="bSave">Bewaar het beeld</button></div></li>
-        </ol>
-        <form class="bmk" id="bmk">
-          <label for="bName" data-i18n="bL">Typ je merknaam en kijk</label>
-          <div class="bmk-n"><input id="bName" name="brand" type="text" maxlength="14" placeholder="Tabaldi" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="go"><button type="button" id="bNew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h3.5c5 0 5.500 10 10.500 10H21M3 17h3.500c1.700 0 2.900-1.100 3.900-2.700M13.500 9.700C14.500 8.100 15.500 7 17 7h4M18.500 4 21.500 7l-3 3M18.500 14l3 3-3 3"/></svg><span data-i18n="bNew">Ander idee</span></button></div>
-          <div class="bmk-f"><button type="button" data-f="can" aria-pressed="true" data-i18n="bF1">Drankjes</button><button type="button" data-f="cup" aria-pressed="false" data-i18n="bF2">Koffie</button><button type="button" data-f="bottle" aria-pressed="false" data-i18n="bF3">Parfum</button><button type="button" data-f="bag" aria-pressed="false" data-i18n="bF4">Mode</button></div>
-          <input id="bHue" type="range" min="0" max="359" value="45" dir="ltr" aria-label="Merkkleur" data-i18n-aria="bC">
-        </form>
-        <p class="bnote"><span data-i18n="bN">Tabaldi is een verzonnen merk dat ik voor deze pagina tekende</span> <a href="#about" data-i18n="bSkip">Sla de scène over</a></p>
-      </div>
-      <div class="b-view"><span data-i18n="bD">Sleep om rond te kijken</span>
-        <div class="b-act"><button type="button" data-i18n="bA0">Teken je eigen logo</button><button type="button" data-i18n="bA1">Ander materiaal</button><button type="button" data-i18n="bA2">Haal de pagina uit elkaar</button><button type="button" data-i18n="bA3">Stuur een bestelling</button><button type="button" data-i18n="bA4">Verlicht de hemel</button></div>
-        <div class="b-pad"><b data-i18n="bP">Teken je logo op het papier</b><button type="button" id="bClr" data-i18n="bP2">Opnieuw beginnen</button><button type="button" id="bUse" data-i18n="bP1">Maak het 3D</button></div>
-      </div>
-    </div>
-    <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-  </div>
-</section>
-
-<section class="cream pad cv" id="about">
+<section class="map" id="map" aria-labelledby="mapH">
   <div class="wrap">
-    <span class="tag rv" data-i18n="aboutTag">Over mij</span>
-    <div class="about-top">
-    <p class="statement" id="stmt" data-i18n="stmt"><span class="l">Ik begon als apotheker met een eigen zaak</span><span class="l">Toen kregen merken me te pakken, en sinds 2015 laat het me niet los</span><span class="l">Nu bouw ik ze, laat ik ze bewegen en schrijf ik de code die ze draaiend houdt</span></p>
-      <figure class="sketch rv" id="sketch"><div class="pp"><img src="../img/me-old-sketch.webp" width="720" height="725" loading="lazy" decoding="async" alt="Wisam Asim" data-i18n-alt="altMe"><canvas width="720" height="725" aria-hidden="true"></canvas></div><figcaption data-i18n="skT">Wrijf over de schets en hij komt tot leven</figcaption></figure>
-    </div>
-    <div class="nums">
-      <div class="rv"><b><bdi dir="ltr" data-count>10+</bdi></b><span data-i18n="u1">jaar in ontwerp en marketing</span></div>
-      <div class="rv"><b><bdi dir="ltr" data-count>69</bdi></b><span data-i18n="u2">apps en websites die ik het afgelopen jaar bouwde of waaraan ik werkte</span></div>
-      <div class="rv"><b><bdi dir="ltr" data-count>396+</bdi></b><span data-i18n="u3">freelanceprojecten, beoordeeld met 4,6 van de 5</span></div>
-      <div class="rv"><b><bdi dir="ltr" data-count>21</bdi></b><span data-i18n="u4">landen waar mijn klanten vandaan komen</span></div>
-    </div>
-    <div class="logos">
-      <p class="rv" data-i18n="lgK">Een paar merken waarmee ik heb gewerkt</p>
-      <ul class="rv">
-        <li title="KUN Academy"><img src="../img/logos-clean-kun.webp" width="300" height="233" loading="lazy" decoding="async" alt="KUN Academy"></li>
-        <li title="Focus Academy"><img src="../img/logos-clean-focus-academy.webp" width="420" height="226" loading="lazy" decoding="async" alt="Focus Academy"></li>
-        <li title="Focus Behaviour"><img src="../img/logos-clean-focus-behaviour.webp" width="368" height="236" loading="lazy" decoding="async" alt="Focus Behaviour"></li>
-        <li title="Almasa Environmental"><img src="../img/logos-clean-almasa.webp" width="271" height="210" loading="lazy" decoding="async" alt="Almasa Environmental"></li>
-        <li title="Wamory"><img src="../img/logos-clean-wamory.webp" width="388" height="334" loading="lazy" decoding="async" alt="Wamory"></li>
-        <li title="Yabqa"><img src="../img/logos-clean-yabqa.webp" width="269" height="311" loading="lazy" decoding="async" alt="Yabqa"></li>
-        <li title="WHZ Industry"><img src="../img/logos-clean-whz.webp" width="410" height="180" loading="lazy" decoding="async" alt="WHZ Industry"></li>
-        <li title="Fiverr"><img src="../img/logos-clean-fiverr.webp" width="420" height="420" loading="lazy" decoding="async" alt="Fiverr"></li>
-        <li title="Toptal"><img src="../img/logos-clean-toptal.webp" width="420" height="420" loading="lazy" decoding="async" alt="Toptal"></li>
-        <li title="Tabby"><img src="../img/logos-clean-tabby.webp" width="420" height="124" loading="lazy" decoding="async" alt="Tabby"></li>
-        <li title="Uniqlo"><img src="../img/logos-clean-uniqlo.webp" width="420" height="420" loading="lazy" decoding="async" alt="Uniqlo"></li>
-        <li title="Equinor"><img src="../img/logos-clean-equinor.webp" width="420" height="168" loading="lazy" decoding="async" alt="Equinor"></li>
-        <li title="Almosafer" style="background:#0b3a4d"><img src="../img/logos-clean-almosafer.webp" width="420" height="62" loading="lazy" decoding="async" alt="Almosafer"></li>
-        <li title="Snoonu" style="background:#dc0018"><img src="../img/logos-clean-snoonu.webp" width="420" height="420" loading="lazy" decoding="async" alt="Snoonu"></li>
-        <li title="Taameer Plus Contracting"><img src="../img/logos-clean-taameer.webp" width="420" height="134" loading="lazy" decoding="async" alt="Taameer Plus Contracting"></li>
-        <li title="Slovenka"><img src="../img/logos-clean-slovenka.webp" width="256" height="256" loading="lazy" decoding="async" alt="Slovenka"></li>
-        <li title="Det Hanseatiske Hotell" style="background:#2c3b3f"><img src="../img/logos-clean-hanseatiske.webp" width="420" height="119" loading="lazy" decoding="async" alt="Det Hanseatiske Hotell"></li>
-        <li title="Blackridge Research" style="background:#10212e"><img src="../img/logos-clean-blackridge.webp" width="420" height="83" loading="lazy" decoding="async" alt="Blackridge Research"></li>
-        <li title="Asia Logistics Cargo Warehouse"><img src="../img/logos-clean-als.webp" width="420" height="185" loading="lazy" decoding="async" alt="Asia Logistics Cargo Warehouse"></li>
-      </ul>
-    </div>
+    <h2 class="map-h" id="mapH" data-i18n="mH">Where do you want to start?</h2>
+    <ol class="map-l">
+      <li><a href="#work"><b data-i18n="m0">My work</b><small data-i18n="m0s">KUN, Focus, Wamory and Yabqa</small></a></li>
+      <li><a href="#build"><b data-i18n="m1">Watch me build</b><small data-i18n="m1s">A brand and a world in code</small></a></li>
+      <li><a href="#services"><b data-i18n="m2">What I do</b><small data-i18n="m2s">Branding, motion, sites and apps</small></a></li>
+      <li><a href="#about"><b data-i18n="m3">Who I am</b><small data-i18n="m3s">My story, my path and my clients</small></a></li>
+      <li><a href="#articles"><b data-i18n="m4">Tools and articles</b><small data-i18n="m4s">Free tools to use right now</small></a></li>
+      <li><a href="#pend"><b data-i18n="m5">Talk to me</b><small data-i18n="m5s">Tell me about your idea</small></a></li>
+    </ol>
+    <p class="map-n" data-i18n="mN">Press a section or drag the shape onto it</p>
+    <div class="blob" id="blob" aria-hidden="true"><svg viewBox="0 0 200 200">
+      <path class="d d1 squig" pathLength="1" d="M171 178q-10-12-20 0t-20 0-20 0-20 0-20 0-20-6"/>
+      <g class="body"><path class="d d5 rod" d="M100-70V70"/><path id="blobP" fill="currentColor"/>
+        <g class="d d0"><rect x="30" y="52" width="140" height="96" rx="6"/><circle class="lm sun" cx="136" cy="80" r="10"/><path class="lm hill" d="M36 142 76 88l24 30 16-16 46 40z"/><path class="lm dr l" d="M29 51h71v98H29z"/><path class="lm dr r" d="M100 51h71v98h-71z"/></g>
+        <g class="d d1" transform="rotate(35 100 100)"><path d="M91 163h18l-9 21z"/><path class="st" d="M76 42h48M92 52v82M108 52v82"/></g>
+        <g class="d d2"><path class="st" d="M60 100h80M100 100v78"/><path class="st pop" style="--k:0" d="m50 130-9 9 9 9m20-18 9 9-9 9"/><path class="pop" style="--k:1" d="M130 126v28l24-14z"/><path class="pop" style="--k:2" d="m100 40 6 14 15 1-12 10 4 15-13-8-13 8 4-15-12-10 15-1z"/></g>
+        <g class="d d3"><ellipse cx="70" cy="86" rx="9" ry="13"/><ellipse class="wink" cx="130" cy="86" rx="9" ry="13"/><path class="st" d="M62 122q38 38 76 0"/></g>
+        <g class="d d4"><path d="M136 14v28q0 8 8 8h28z"/><path class="st ln" style="--k:0" pathLength="1" d="M146 78H54"/><path class="st ln" style="--k:1" pathLength="1" d="M146 104H54"/><path class="st ln" style="--k:2" pathLength="1" d="M146 130H54"/><path class="st ln" style="--k:3" pathLength="1" d="M146 156H92"/></g>
+        <g class="d d5"><circle class="dot" style="--k:0" cx="74" cy="128" r="9"/><circle class="dot" style="--k:1" cx="100" cy="128" r="9"/><circle class="dot" style="--k:2" cx="126" cy="128" r="9"/></g>
+      </g></svg></div>
   </div>
 </section>
 
@@ -999,6 +1008,37 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
   </div>
 </section>
 
+<section class="build cv" id="build">
+  <div class="bpin">
+    <canvas id="brandC" aria-hidden="true"></canvas>
+    <div class="b-grid">
+      <div class="b-text">
+        <span class="tag" data-i18n="bTag">Zo werk ik</span>
+        <h2 data-i18n="bH">Kijk hoe een merk tot leven komt</h2>
+        <ol>
+          <li><h3 data-i18n="b0h">Het begint met een schets</h3><p data-i18n="b0t"><span class="l">Eerst vraag ik naar je klanten</span><span class="l">Dan teken ik tot één idee niet meer weg wil</span></p></li>
+          <li><h3 data-i18n="b1h">Het krijgt een gezicht</h3><p data-i18n="b1t"><span class="l">Een logo, kleuren en een naam in twee talen</span><span class="l">Met een paar regels die alles bij elkaar houden</span></p></li>
+          <li><h3 data-i18n="b2h">Het opent een website</h3><p data-i18n="b2t"><span class="l">Snel, en in de taal van je klanten</span><span class="l">De bestelknop gaat direct naar WhatsApp</span></p></li>
+          <li><h3 data-i18n="b3h">Het verhuist naar je broekzak</h3><p data-i18n="b3t">Hetzelfde merk als app, met bestellingen en meldingen</p></li>
+          <li><h3 data-i18n="b4h">Het gaat live</h3><p data-i18n="b4t"><span class="l">Posters, advertenties en een lanceerdag</span><span class="l">Daarna ga ik met de cijfers zitten</span></p><div class="b-out"><a class="btn b-go" id="bGo" href="https://wa.me/971508835020" data-i18n="bGo">Maak het echt</a><button type="button" class="btn line" id="bSave" data-i18n="bSave">Bewaar het beeld</button></div></li>
+        </ol>
+        <form class="bmk" id="bmk">
+          <label for="bName" data-i18n="bL">Typ je merknaam en kijk</label>
+          <div class="bmk-n"><input id="bName" name="brand" type="text" maxlength="14" placeholder="Tabaldi" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="go"><button type="button" id="bNew"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h3.5c5 0 5.500 10 10.500 10H21M3 17h3.500c1.700 0 2.900-1.100 3.900-2.700M13.500 9.700C14.500 8.100 15.500 7 17 7h4M18.500 4 21.500 7l-3 3M18.500 14l3 3-3 3"/></svg><span data-i18n="bNew">Ander idee</span></button></div>
+          <div class="bmk-f"><button type="button" data-f="can" aria-pressed="true" data-i18n="bF1">Drankjes</button><button type="button" data-f="cup" aria-pressed="false" data-i18n="bF2">Koffie</button><button type="button" data-f="bottle" aria-pressed="false" data-i18n="bF3">Parfum</button><button type="button" data-f="bag" aria-pressed="false" data-i18n="bF4">Mode</button></div>
+          <input id="bHue" type="range" min="0" max="359" value="45" dir="ltr" aria-label="Merkkleur" data-i18n-aria="bC">
+        </form>
+        <p class="bnote"><span data-i18n="bN">Tabaldi is een verzonnen merk dat ik voor deze pagina tekende</span> <a href="#about" data-i18n="bSkip">Sla de scène over</a></p>
+      </div>
+      <div class="b-view"><span data-i18n="bD">Sleep om rond te kijken</span>
+        <div class="b-act"><button type="button" data-i18n="bA0">Teken je eigen logo</button><button type="button" data-i18n="bA1">Ander materiaal</button><button type="button" data-i18n="bA2">Haal de pagina uit elkaar</button><button type="button" data-i18n="bA3">Stuur een bestelling</button><button type="button" data-i18n="bA4">Verlicht de hemel</button></div>
+        <div class="b-pad"><b data-i18n="bP">Teken je logo op het papier</b><button type="button" id="bClr" data-i18n="bP2">Opnieuw beginnen</button><button type="button" id="bUse" data-i18n="bP1">Maak het 3D</button></div>
+      </div>
+    </div>
+    <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+</section>
+
 <section class="world" id="motion">
   <div class="wpin">
     <pre class="wcode" aria-hidden="true" dir="ltr"></pre>
@@ -1008,6 +1048,85 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
     <button type="button" class="sunk" id="sunK" role="slider" aria-label="Pak de zon" data-i18n-aria="moS" aria-valuemin="-16" aria-valuemax="34" aria-valuenow="7" tabindex="-1"><i></i><span data-i18n="moS">Pak de zon</span><span data-i18n="moS2">Trek hem nu onder de horizon</span></button>
     <p class="w-t w-made" data-i18n="moC">Hier is deze wereld van gemaakt</p>
     <div class="w-t w-end"><h3 data-i18n="moF">Alles wat je net zag is code</h3><p><bdi dir="ltr" id="worldKB"></bdi><span data-i18n="moK">Geen video en geen beelden</span></p></div>
+  </div>
+</section>
+
+<section class="cream pad cv" id="services">
+  <div class="wrap">
+    <span class="tag rv" data-i18n="n5">Diensten</span>
+    <h2 class="big rv" style="margin-top:16px;max-width:15ch" data-i18n="sH">Wat ik voor je team kan doen</h2>
+    <div class="why">
+      <div class="rv"><b data-i18n="w4h">Websites en apps van nul tot lancering</b><span data-i18n="w4p">Ik plan ze, ontwerp ze, schrijf de code en publiceer ze op het web, Google Play en in de App Store</span></div>
+      <div class="rv"><b data-i18n="w5h">Code en hosting</b><span data-i18n="w5p">Ik regel domein, hosting en online betalen en houd alles snel, bijgewerkt en met back-up</span></div>
+      <div class="rv"><b data-i18n="w6h">CRM opzetten en beheren</b><span data-i18n="w6p">Ik bouw het systeem, zet je klanten erin, koppel het aan je advertenties en WhatsApp en automatiseer de opvolging</span></div>
+      <div class="rv"><b data-i18n="w1h">Eén persoon, van begin tot eind</b><span data-i18n="w1p">Ik ontwerp de campagne, animeer haar, lanceer haar en lees zelf de cijfers</span></div>
+      <div class="rv"><b data-i18n="w2h">Arabisch en Engels</b><span data-i18n="w2p">Ik schrijf en ontwerp in allebei, zodat je boodschap bij beide groepen aankomt</span></div>
+      <div class="rv"><b data-i18n="w3h">Gewend aan nieuwe plekken</b><span data-i18n="w3p">Ik werkte in Soedan, Qatar en de Emiraten, en online met freelanceklanten</span></div>
+      <div class="rv"><b data-i18n="w7h">En meer</b><span data-i18n="w7p">Kies uit de lijst hieronder of vertel me wat je nodig hebt</span></div>
+    </div>
+    <p class="lead muted rv" style="margin-top:22px" data-i18n="pkP">Tik aan wat je nodig hebt en je lijst komt bij mij op WhatsApp</p>
+    <div class="pks">
+      <div class="pk rv" style="--c:var(--green);--f:var(--lime);grid-column:1/-1"><h3 data-i18n="pkc">Code en systemen</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc0">Code vanaf nul</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc1">Hosting en domein</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc2">CRM opzetten</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc3">CRM beheren</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc4">Website van nul tot lancering</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc5">App van nul tot lancering</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc6">Online betalen</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc7">Je tools koppelen</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc8">Dagelijkse taken automatiseren</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc9">Updates en back-ups</span></button></div></div>
+      <div class="pk rv" style="--c:var(--lime);--f:var(--ink)"><h3 data-i18n="pkb">Merk</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb0">Naam en slogan</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb1">Logo</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb2">Kleuren en lettertypes</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb3">Merkgids</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb4">Verpakking en etiketten</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb5">Borden, kaartjes en drukwerk</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb6">Sjablonen voor social media</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb7">Een frisse blik op een oud merk</span></button></div></div>
+      <div class="pk rv" style="--c:var(--ink);--f:var(--cream)"><h3 data-i18n="pkv">Motion en code</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv0">Logo-animatie</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv1">Geanimeerde advertenties</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv2">Reels en korte video’s</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv3">Video voor een app-lancering</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv4">Interactieve pagina’s</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv5">Live dashboards</span></button></div></div>
+      <div class="pk rv" style="--c:#4d2cf0;--f:#fff"><h3 data-i18n="pkw">Websites</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw0">Bedrijfswebsite</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw1">Webwinkel</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw2">Landingspagina</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw3">Boekingen en tickets</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw4">Meer dan één taal</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw5">Google-zoekresultaten (SEO)</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw6">Formulieren naar WhatsApp</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw7">Een trage site snel maken</span></button></div></div>
+      <div class="pk rv" style="--c:#ff6a3d;--f:#0d0d0d"><h3 data-i18n="pka">Apps</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka0">Idee en plan</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka1">Schermontwerp</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka2">App voor Android en iPhone</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka3">Werkt offline</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka4">Meldingen</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka5">Accounts en bestellingen</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka6">Beheerpaneel</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka7">Pagina in Google Play en App Store</span></button></div></div>
+      <div class="pk rv" style="--c:var(--rose);--f:#2b1d1a;grid-column:1/-1"><h3 data-i18n="pkm">Lancering en groei</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm0">Lanceringscampagne</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm1">Advertenties op Meta, Google en TikTok</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm2">Contentkalender</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm3">Posters en video’s</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm4">E-mails en WhatsApp-berichten</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm5">Slimme antwoorden voor klanten</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm6">Maandrapporten</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm7">Rapporten voor donateurs</span></button></div></div>
+    </div>
+    <div class="sum" id="sum"><div><b id="sumN" aria-live="polite"></b><span id="sumL"></span></div><a class="btn lime mag" id="sumGo" href="https://wa.me/971508835020"><span data-i18n="pkGo">Stuur mijn lijst via WhatsApp</span></a></div>
+  </div>
+</section>
+
+<section class="cream pad cv" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="big rv" data-i18n="qH">Vragen die ik vaak krijg</h2>
+    <div class="faq rv">
+      <details open><summary data-i18n="q1">Wie is Wisam Asim?</summary><p data-i18n="a1">Wisam Asim is brandmanager, motiondesigner en ontwikkelaar met meer dan 10 jaar in design en marketing. Oprichter van Wamory, maker van de app Yabqa en hoofd marketing voor alles wat Focus doet</p></details>
+      <details><summary data-i18n="q2">Wat kan Wisam voor mijn bedrijf doen?</summary><p data-i18n="a2">Merkidentiteit, motion graphics, websites, apps en campagnes op Meta, Google en TikTok. Ik doe alles zelf, van het eerste idee tot het lezen van de cijfers</p></details>
+      <details><summary data-i18n="q3">Met welke merken heeft Wisam gewerkt?</summary><p data-i18n="a3">KUN Academy, Focus Academy, Almasa Environmental, Noir, Toptal, Slovenka, Det Hanseatiske Hotell in Noorwegen en andere</p></details>
+      <details><summary data-i18n="q4">Staat Wisam open voor een baan of freelance werk?</summary><p data-i18n="a4">Ja, nu beschikbaar. Ik sluit me aan bij teams die willen groeien en neem projecten aan van over de hele wereld</p></details>
+      <details><summary data-i18n="q5">Hoe bereik ik Wisam?</summary><p data-i18n="a5">Via WhatsApp op +971 50 883 5020 of per e-mail op wesamasim09@gmail.com, in het Arabisch of Engels. Ik antwoord meestal dezelfde dag</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="cream pad cv" id="about">
+  <div class="wrap">
+    <span class="tag rv" data-i18n="aboutTag">Over mij</span>
+    <div class="about-top">
+    <p class="statement" id="stmt" data-i18n="stmt"><span class="l">Ik begon als apotheker met een eigen zaak</span><span class="l">Toen kregen merken me te pakken, en sinds 2015 laat het me niet los</span><span class="l">Nu bouw ik ze, laat ik ze bewegen en schrijf ik de code die ze draaiend houdt</span></p>
+      <figure class="sketch rv" id="sketch"><div class="pp"><img src="../img/me-old-sketch.webp" width="720" height="725" loading="lazy" decoding="async" alt="Wisam Asim" data-i18n-alt="altMe"><canvas width="720" height="725" aria-hidden="true"></canvas></div><figcaption data-i18n="skT">Wrijf over de schets en hij komt tot leven</figcaption></figure>
+    </div>
+    <div class="nums">
+      <div class="rv"><b><bdi dir="ltr" data-count>10+</bdi></b><span data-i18n="u1">jaar in ontwerp en marketing</span></div>
+      <div class="rv"><b><bdi dir="ltr" data-count>69</bdi></b><span data-i18n="u2">apps en websites die ik het afgelopen jaar bouwde of waaraan ik werkte</span></div>
+      <div class="rv"><b><bdi dir="ltr" data-count>396+</bdi></b><span data-i18n="u3">freelanceprojecten, beoordeeld met 4,6 van de 5</span></div>
+      <div class="rv"><b><bdi dir="ltr" data-count>21</bdi></b><span data-i18n="u4">landen waar mijn klanten vandaan komen</span></div>
+    </div>
+    <div class="logos">
+      <p class="rv" data-i18n="lgK">Een paar merken waarmee ik heb gewerkt</p>
+      <ul class="rv">
+        <li title="KUN Academy"><img src="../img/logos-clean-kun.webp" width="300" height="233" loading="lazy" decoding="async" alt="KUN Academy"></li>
+        <li title="Focus Academy"><img src="../img/logos-clean-focus-academy.webp" width="420" height="226" loading="lazy" decoding="async" alt="Focus Academy"></li>
+        <li title="Focus Behaviour"><img src="../img/logos-clean-focus-behaviour.webp" width="368" height="236" loading="lazy" decoding="async" alt="Focus Behaviour"></li>
+        <li title="Almasa Environmental"><img src="../img/logos-clean-almasa.webp" width="271" height="210" loading="lazy" decoding="async" alt="Almasa Environmental"></li>
+        <li title="Wamory"><img src="../img/logos-clean-wamory.webp" width="388" height="334" loading="lazy" decoding="async" alt="Wamory"></li>
+        <li title="Yabqa"><img src="../img/logos-clean-yabqa.webp" width="269" height="311" loading="lazy" decoding="async" alt="Yabqa"></li>
+        <li title="WHZ Industry"><img src="../img/logos-clean-whz.webp" width="410" height="180" loading="lazy" decoding="async" alt="WHZ Industry"></li>
+        <li title="Fiverr"><img src="../img/logos-clean-fiverr.webp" width="420" height="420" loading="lazy" decoding="async" alt="Fiverr"></li>
+        <li title="Toptal"><img src="../img/logos-clean-toptal.webp" width="420" height="420" loading="lazy" decoding="async" alt="Toptal"></li>
+        <li title="Tabby"><img src="../img/logos-clean-tabby.webp" width="420" height="124" loading="lazy" decoding="async" alt="Tabby"></li>
+        <li title="Uniqlo"><img src="../img/logos-clean-uniqlo.webp" width="420" height="420" loading="lazy" decoding="async" alt="Uniqlo"></li>
+        <li title="Equinor"><img src="../img/logos-clean-equinor.webp" width="420" height="168" loading="lazy" decoding="async" alt="Equinor"></li>
+        <li title="Almosafer" style="background:#0b3a4d"><img src="../img/logos-clean-almosafer.webp" width="420" height="62" loading="lazy" decoding="async" alt="Almosafer"></li>
+        <li title="Snoonu" style="background:#dc0018"><img src="../img/logos-clean-snoonu.webp" width="420" height="420" loading="lazy" decoding="async" alt="Snoonu"></li>
+        <li title="Taameer Plus Contracting"><img src="../img/logos-clean-taameer.webp" width="420" height="134" loading="lazy" decoding="async" alt="Taameer Plus Contracting"></li>
+        <li title="Slovenka"><img src="../img/logos-clean-slovenka.webp" width="256" height="256" loading="lazy" decoding="async" alt="Slovenka"></li>
+        <li title="Det Hanseatiske Hotell" style="background:#2c3b3f"><img src="../img/logos-clean-hanseatiske.webp" width="420" height="119" loading="lazy" decoding="async" alt="Det Hanseatiske Hotell"></li>
+        <li title="Blackridge Research" style="background:#10212e"><img src="../img/logos-clean-blackridge.webp" width="420" height="83" loading="lazy" decoding="async" alt="Blackridge Research"></li>
+        <li title="Asia Logistics Cargo Warehouse"><img src="../img/logos-clean-als.webp" width="420" height="185" loading="lazy" decoding="async" alt="Asia Logistics Cargo Warehouse"></li>
+      </ul>
+    </div>
   </div>
 </section>
 
@@ -1062,45 +1181,6 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
       <blockquote class="rv" lang="en" dir="ltr"><p><span class="l">Wisam has an exceptional ability to create impactful digital marketing campaigns</span><span class="l">Their work boosted our traffic and improved our engagement and brand awareness</span><cite><b>Ibrahim Suleiman</b> WHZ Co</cite></p></blockquote>
       <blockquote class="rv" lang="en" dir="ltr"><p><span class="l">Working with Wisam transformed our social media presence</span><span class="l">Their strategies and creative content significantly boosted our engagement and follower count</span><cite><b>Taha Hassan</b> Marketing Director, PO Multiple Ltd</cite></p></blockquote>
       <blockquote class="rv" lang="en" dir="ltr"><p><span class="l">Their unique approach to sales and marketing breathed new life into our campaigns</span><span class="l">We saw a true connection with our audience</span><cite><b>Naif Alamri</b> Founder, Noir</cite></p></blockquote>
-    </div>
-  </div>
-</section>
-
-<section class="cream pad cv" id="services">
-  <div class="wrap">
-    <span class="tag rv" data-i18n="n5">Diensten</span>
-    <h2 class="big rv" style="margin-top:16px;max-width:15ch" data-i18n="sH">Wat ik voor je team kan doen</h2>
-    <div class="why">
-      <div class="rv"><b data-i18n="w4h">Websites en apps van nul tot lancering</b><span data-i18n="w4p">Ik plan ze, ontwerp ze, schrijf de code en publiceer ze op het web, Google Play en in de App Store</span></div>
-      <div class="rv"><b data-i18n="w5h">Code en hosting</b><span data-i18n="w5p">Ik regel domein, hosting en online betalen en houd alles snel, bijgewerkt en met back-up</span></div>
-      <div class="rv"><b data-i18n="w6h">CRM opzetten en beheren</b><span data-i18n="w6p">Ik bouw het systeem, zet je klanten erin, koppel het aan je advertenties en WhatsApp en automatiseer de opvolging</span></div>
-      <div class="rv"><b data-i18n="w1h">Eén persoon, van begin tot eind</b><span data-i18n="w1p">Ik ontwerp de campagne, animeer haar, lanceer haar en lees zelf de cijfers</span></div>
-      <div class="rv"><b data-i18n="w2h">Arabisch en Engels</b><span data-i18n="w2p">Ik schrijf en ontwerp in allebei, zodat je boodschap bij beide groepen aankomt</span></div>
-      <div class="rv"><b data-i18n="w3h">Gewend aan nieuwe plekken</b><span data-i18n="w3p">Ik werkte in Soedan, Qatar en de Emiraten, en online met freelanceklanten</span></div>
-      <div class="rv"><b data-i18n="w7h">En meer</b><span data-i18n="w7p">Kies uit de lijst hieronder of vertel me wat je nodig hebt</span></div>
-    </div>
-    <p class="lead muted rv" style="margin-top:22px" data-i18n="pkP">Tik aan wat je nodig hebt en je lijst komt bij mij op WhatsApp</p>
-    <div class="pks">
-      <div class="pk rv" style="--c:var(--green);--f:var(--lime);grid-column:1/-1"><h3 data-i18n="pkc">Code en systemen</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc0">Code vanaf nul</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc1">Hosting en domein</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc2">CRM opzetten</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc3">CRM beheren</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc4">Website van nul tot lancering</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc5">App van nul tot lancering</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc6">Online betalen</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc7">Je tools koppelen</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc8">Dagelijkse taken automatiseren</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkc9">Updates en back-ups</span></button></div></div>
-      <div class="pk rv" style="--c:var(--lime);--f:var(--ink)"><h3 data-i18n="pkb">Merk</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb0">Naam en slogan</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb1">Logo</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb2">Kleuren en lettertypes</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb3">Merkgids</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb4">Verpakking en etiketten</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb5">Borden, kaartjes en drukwerk</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb6">Sjablonen voor social media</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkb7">Een frisse blik op een oud merk</span></button></div></div>
-      <div class="pk rv" style="--c:var(--ink);--f:var(--cream)"><h3 data-i18n="pkv">Motion en code</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv0">Logo-animatie</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv1">Geanimeerde advertenties</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv2">Reels en korte video’s</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv3">Video voor een app-lancering</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv4">Interactieve pagina’s</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkv5">Live dashboards</span></button></div></div>
-      <div class="pk rv" style="--c:#4d2cf0;--f:#fff"><h3 data-i18n="pkw">Websites</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw0">Bedrijfswebsite</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw1">Webwinkel</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw2">Landingspagina</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw3">Boekingen en tickets</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw4">Meer dan één taal</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw5">Google-zoekresultaten (SEO)</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw6">Formulieren naar WhatsApp</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkw7">Een trage site snel maken</span></button></div></div>
-      <div class="pk rv" style="--c:#ff6a3d;--f:#0d0d0d"><h3 data-i18n="pka">Apps</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka0">Idee en plan</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka1">Schermontwerp</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka2">App voor Android en iPhone</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka3">Werkt offline</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka4">Meldingen</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka5">Accounts en bestellingen</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka6">Beheerpaneel</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pka7">Pagina in Google Play en App Store</span></button></div></div>
-      <div class="pk rv" style="--c:var(--rose);--f:#2b1d1a;grid-column:1/-1"><h3 data-i18n="pkm">Lancering en groei</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm0">Lanceringscampagne</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm1">Advertenties op Meta, Google en TikTok</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm2">Contentkalender</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm3">Posters en video’s</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm4">E-mails en WhatsApp-berichten</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm5">Slimme antwoorden voor klanten</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm6">Maandrapporten</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm7">Rapporten voor donateurs</span></button></div></div>
-    </div>
-    <div class="sum" id="sum"><div><b id="sumN" aria-live="polite"></b><span id="sumL"></span></div><a class="btn lime mag" id="sumGo" href="https://wa.me/971508835020"><span data-i18n="pkGo">Stuur mijn lijst via WhatsApp</span></a></div>
-  </div>
-</section>
-
-<section class="cream pad cv" id="faq" style="padding-top:0">
-  <div class="wrap">
-    <h2 class="big rv" data-i18n="qH">Vragen die ik vaak krijg</h2>
-    <div class="faq rv">
-      <details open><summary data-i18n="q1">Wie is Wisam Asim?</summary><p data-i18n="a1">Wisam Asim is brandmanager, motiondesigner en ontwikkelaar met meer dan 10 jaar in design en marketing. Oprichter van Wamory, maker van de app Yabqa en hoofd marketing voor alles wat Focus doet</p></details>
-      <details><summary data-i18n="q2">Wat kan Wisam voor mijn bedrijf doen?</summary><p data-i18n="a2">Merkidentiteit, motion graphics, websites, apps en campagnes op Meta, Google en TikTok. Ik doe alles zelf, van het eerste idee tot het lezen van de cijfers</p></details>
-      <details><summary data-i18n="q3">Met welke merken heeft Wisam gewerkt?</summary><p data-i18n="a3">KUN Academy, Focus Academy, Almasa Environmental, Noir, Toptal, Slovenka, Det Hanseatiske Hotell in Noorwegen en andere</p></details>
-      <details><summary data-i18n="q4">Staat Wisam open voor een baan of freelance werk?</summary><p data-i18n="a4">Ja, nu beschikbaar. Ik sluit me aan bij teams die willen groeien en neem projecten aan van over de hele wereld</p></details>
-      <details><summary data-i18n="q5">Hoe bereik ik Wisam?</summary><p data-i18n="a5">Via WhatsApp op +971 50 883 5020 of per e-mail op wesamasim09@gmail.com, in het Arabisch of Engels. Ik antwoord meestal dezelfde dag</p></details>
     </div>
   </div>
 </section>
