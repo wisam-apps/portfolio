@@ -25,7 +25,7 @@ function splitHeads(){
 /* statement is split into words, never letters, so Arabic stays joined */
 function splitWords(){const s=$('#stmt'); [...s.children].forEach(l=>{l.innerHTML=l.textContent.trim().split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(' ');});}
 
-async function getLang(l){ if(!(l in DICT)) DICT[l]=await (l===LG&&window.LP||fetch(BASE+'i18n/'+l+'.json?w1229a1').then(r=>r.json())); if(!DICT[l]&&l!=='en'){delete DICT[l]; throw 0;} return DICT[l]; }
+async function getLang(l){ if(!(l in DICT)) DICT[l]=await (l===LG&&window.LP||fetch(BASE+'i18n/'+l+'.json?w1229b1').then(r=>r.json())); if(!DICT[l]&&l!=='en'){delete DICT[l]; throw 0;} return DICT[l]; }
 
 function setLang(lang,dict){
   const ar=lang==='ar'; T=dict;
@@ -107,7 +107,7 @@ let studio;
   const start=()=>{ if(on&&w){cancelAnimationFrame(id); last=performance.now(); todo=2; id=requestAnimationFrame(frame);} };
   new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting; if(!on)document.body.classList.remove('in-world'); start();}).observe(pin); addEventListener('resize',()=>{if(w)fit();}); cv.addEventListener('webglcontextlost',fail);
   /* its code waits in the background once the page is open, and the studio is built with the first scroll */
-  let went; const lib=()=>import(new URL(BASE+'brand.js?w1229a1',document.baseURI).href), begin=()=>{ if(went)return; went=1; removeEventListener('scroll',begin); near2.disconnect();
+  let went; const lib=()=>import(new URL(BASE+'brand.js?w1229b1',document.baseURI).href), begin=()=>{ if(went)return; went=1; removeEventListener('scroll',begin); near2.disconnect();
     lib().then(async x=>{ m=x; await document.fonts.load('900 expanded 40px Archivo').catch(()=>{}); const b=await x.brand(cv,{phone,latin:'Archivo,sans-serif',arabic:'Alexandria,"Segoe UI",Tahoma,sans-serif'}); w=b; await again(); fit(); build.classList.add('ready'); start(); }).catch(fail); }, near2=new IntersectionObserver(e=>{ if(e.some(x=>x.isIntersecting)) begin(); });
   near2.observe(build); addEventListener('scroll',begin,{passive:true}); if(!navigator.connection?.saveData) addEventListener('load',()=>setTimeout(()=>lib().catch(()=>{}),3500));
 }
@@ -292,7 +292,7 @@ if(fine && !reduce){
       $('#name').style.transform=`translate(${dx*26}px,${dy*10}px)`;}
     requestAnimationFrame(loop);
   })();
-  $$('.case figure:not(.viz),.letter > img,.edu img').forEach(el=>{el.addEventListener('mouseenter',()=>c.classList.add('big'));el.addEventListener('mouseleave',()=>c.classList.remove('big'));});
+  $$('.case figure:not(.viz),.edu img').forEach(el=>{el.addEventListener('mouseenter',()=>c.classList.add('big'));el.addEventListener('mouseleave',()=>c.classList.remove('big'));});
   $$('.mag').forEach(b=>{
     b.addEventListener('mousemove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`;});
     b.addEventListener('mouseleave',()=>{b.style.transform='';});
@@ -307,7 +307,7 @@ $('#copyMail').addEventListener('click',()=>{ navigator.clipboard?.writeText('we
 /* lightbox */
 const lb=$('#lb'), lbi=lb.querySelector('img');
 const openLb=i=>{lbi.src=i.dataset.full||i.src;lbi.alt=i.alt;lb.classList.add('open');};
-$$('.case figure:not(.viz),.letter > img,.edu .deg img').forEach(f=>{
+$$('.case figure:not(.viz),.edu .deg img').forEach(f=>{
   const img=f.tagName==='IMG'?f:f.querySelector('img');
   f.addEventListener('click',()=>openLb(img));
   f.addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();openLb(img);}});
@@ -379,7 +379,7 @@ langs.addEventListener('click',e=>{const a=e.target.closest('a'); if(a){e.preven
   const start=()=>{ if(on&&w){cancelAnimationFrame(id); last=performance.now(); id=requestAnimationFrame(frame);} };
   new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting; if(!on)document.body.classList.remove('in-world'); start();}).observe(pin); addEventListener('resize',()=>{if(w)fit();}); cv.addEventListener('webglcontextlost',fail);
   new IntersectionObserver((e,o)=>{ if(!e.some(x=>x.isIntersecting))return; o.disconnect();
-    const src=new URL(BASE+'world.js?w1229a1',document.baseURI).href;
+    const src=new URL(BASE+'world.js?w1229b1',document.baseURI).href;
     import(src).then(async m=>{ const x=await m.world(cv,{phone}); fly=m.flight; w=x; fit(); w.draw({...fly(0),p:0,t:0,scale,fade:0}); /* the slow first frame, before anyone looks */ if(flat)still(); start(); const s=await fetch(src).then(r=>r.text()); $('#worldKB').textContent=Math.round(new Blob([s]).size/1024)+' KB'; idle(()=>{code.innerHTML=paint(s.slice(0,15000));}); }).catch(fail);
   },{rootMargin:'250% 0px'}).observe(sec);
 }
