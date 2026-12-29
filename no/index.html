@@ -5,7 +5,7 @@
 <script>
 (r=>{r.classList.add('js');let b=r.lang!=='en';window.BASE=b?'../':'';let l=b?r.lang:new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
 window.LG=/^(ar|de|es|fr|it|ja|ms|nl|no|pt|ru|sv|tr|zh)$/.test(l)?l:'en';
-if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500)}window.LP=fetch(BASE+'i18n/'+LG+'.json?w1229d1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
+if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500)}window.LP=fetch(BASE+'i18n/'+LG+'.json?w1229e1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="title">Wisam Asim | Brand manager, motion designer og utvikler</title>
@@ -13,7 +13,7 @@ if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('
 <meta name="theme-color" content="#5d5d66">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0d0d'/%3E%3Cpath d='M12 18h8l5 22 6-22h6l6 22 5-22h8l-9 30h-8l-5-19-5 19h-8z' fill='%23d4ff3f'/%3E%3C/svg%3E">
 <link rel="preload" as="image" href="../img/me-cut.webp" fetchpriority="high">
-<script src="../app.js?w1229d1" defer></script>
+<script src="../app.js?w1229e1" defer></script>
 <!--seo-->
 <link rel="canonical" href="https://wisam-apps.github.io/portfolio/no/">
 <meta property="og:type" content="profile">
@@ -271,9 +271,9 @@ html[lang=ar] .statement{font-family:var(--ar-head);font-weight:600;line-height:
 
 /* services */
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(36px,5vw,56px)}
-.why div{border:1.5px solid rgba(13,13,13,.16);border-radius:24px;padding:24px}
-.why .nw{background:var(--green);border-color:var(--green);color:var(--cream)}.why .nw b{color:var(--lime)}
-.why b{display:block;font-size:1.25rem;margin-bottom:6px}
+.why div{background:var(--green);color:var(--cream);border-radius:24px;padding:24px}
+.why div:last-child{grid-column:1/-1}
+.why b{display:block;color:var(--lime);font-size:1.25rem;margin-bottom:6px}
 html[lang=ar] .why b{font-family:var(--ar-head);font-weight:600}
 /* path */
 .path{margin-top:clamp(40px,6vw,70px)}
@@ -1056,12 +1056,13 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
     <span class="tag rv" data-i18n="n5">Tjenester</span>
     <h2 class="big rv" style="margin-top:16px;max-width:15ch" data-i18n="sH">Hva jeg kan gjøre for teamet ditt</h2>
     <div class="why">
-      <div class="rv nw"><b data-i18n="w4h">Nettsider og apper fra null til lansering</b><span data-i18n="w4p">Jeg planlegger, designer, skriver koden og publiserer på nett, Google Play og App Store</span></div>
-      <div class="rv nw"><b data-i18n="w5h">Kode og hosting</b><span data-i18n="w5p">Jeg setter opp domene, hosting og betaling på nett, og holder alt raskt, oppdatert og sikkerhetskopiert</span></div>
-      <div class="rv nw"><b data-i18n="w6h">Oppsett og drift av CRM</b><span data-i18n="w6p">Jeg bygger systemet, flytter kundene dine inn, kobler det til annonsene og WhatsApp og automatiserer oppfølgingen</span></div>
-      <div class="rv"><b data-i18n="w1h">Én person, fra start til slutt</b><span class="muted" data-i18n="w1p">Jeg designer kampanjen, animerer den, lanserer den og leser tallene selv</span></div>
-      <div class="rv"><b data-i18n="w2h">Arabisk og engelsk</b><span class="muted" data-i18n="w2p">Jeg skriver og designer på begge, så budskapet når fram hos alle</span></div>
-      <div class="rv"><b data-i18n="w3h">Vant til nye steder</b><span class="muted" data-i18n="w3p">Jeg har jobbet i Sudan, Qatar og Emiratene, og på nett med frilanskunder</span></div>
+      <div class="rv"><b data-i18n="w4h">Nettsider og apper fra null til lansering</b><span data-i18n="w4p">Jeg planlegger, designer, skriver koden og publiserer på nett, Google Play og App Store</span></div>
+      <div class="rv"><b data-i18n="w5h">Kode og hosting</b><span data-i18n="w5p">Jeg setter opp domene, hosting og betaling på nett, og holder alt raskt, oppdatert og sikkerhetskopiert</span></div>
+      <div class="rv"><b data-i18n="w6h">Oppsett og drift av CRM</b><span data-i18n="w6p">Jeg bygger systemet, flytter kundene dine inn, kobler det til annonsene og WhatsApp og automatiserer oppfølgingen</span></div>
+      <div class="rv"><b data-i18n="w1h">Én person, fra start til slutt</b><span data-i18n="w1p">Jeg designer kampanjen, animerer den, lanserer den og leser tallene selv</span></div>
+      <div class="rv"><b data-i18n="w2h">Arabisk og engelsk</b><span data-i18n="w2p">Jeg skriver og designer på begge, så budskapet når fram hos alle</span></div>
+      <div class="rv"><b data-i18n="w3h">Vant til nye steder</b><span data-i18n="w3p">Jeg har jobbet i Sudan, Qatar og Emiratene, og på nett med frilanskunder</span></div>
+      <div class="rv"><b data-i18n="w7h">Og mer</b><span data-i18n="w7p">Velg fra listen under eller fortell meg hva du trenger</span></div>
     </div>
     <p class="lead muted rv" style="margin-top:22px" data-i18n="pkP">Trykk på det du trenger, så kommer lista til meg på WhatsApp</p>
     <div class="pks">

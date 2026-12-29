@@ -5,7 +5,7 @@
 <script>
 (r=>{r.classList.add('js');let b=r.lang!=='en';window.BASE=b?'../':'';let l=b?r.lang:new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
 window.LG=/^(ar|de|es|fr|it|ja|ms|nl|no|pt|ru|sv|tr|zh)$/.test(l)?l:'en';
-if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500)}window.LP=fetch(BASE+'i18n/'+LG+'.json?w1229d1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
+if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500)}window.LP=fetch(BASE+'i18n/'+LG+'.json?w1229e1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="title">Wisam Asim | 品牌经理、动态设计师和开发者</title>
@@ -13,7 +13,7 @@ if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('
 <meta name="theme-color" content="#5d5d66">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0d0d'/%3E%3Cpath d='M12 18h8l5 22 6-22h6l6 22 5-22h8l-9 30h-8l-5-19-5 19h-8z' fill='%23d4ff3f'/%3E%3C/svg%3E">
 <link rel="preload" as="image" href="../img/me-cut.webp" fetchpriority="high">
-<script src="../app.js?w1229d1" defer></script>
+<script src="../app.js?w1229e1" defer></script>
 <!--seo-->
 <link rel="canonical" href="https://wisam-apps.github.io/portfolio/zh/">
 <meta property="og:type" content="profile">
@@ -271,9 +271,9 @@ html[lang=ar] .statement{font-family:var(--ar-head);font-weight:600;line-height:
 
 /* services */
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(36px,5vw,56px)}
-.why div{border:1.5px solid rgba(13,13,13,.16);border-radius:24px;padding:24px}
-.why .nw{background:var(--green);border-color:var(--green);color:var(--cream)}.why .nw b{color:var(--lime)}
-.why b{display:block;font-size:1.25rem;margin-bottom:6px}
+.why div{background:var(--green);color:var(--cream);border-radius:24px;padding:24px}
+.why div:last-child{grid-column:1/-1}
+.why b{display:block;color:var(--lime);font-size:1.25rem;margin-bottom:6px}
 html[lang=ar] .why b{font-family:var(--ar-head);font-weight:600}
 /* path */
 .path{margin-top:clamp(40px,6vw,70px)}
@@ -1056,12 +1056,13 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
     <span class="tag rv" data-i18n="n5">服务</span>
     <h2 class="big rv" style="margin-top:16px;max-width:15ch" data-i18n="sH">我能为你的团队做什么</h2>
     <div class="why">
-      <div class="rv nw"><b data-i18n="w4h">网站和应用从零到上线</b><span data-i18n="w4p">我负责规划、设计、写代码，并发布到网页、Google Play 和 App Store</span></div>
-      <div class="rv nw"><b data-i18n="w5h">代码和主机</b><span data-i18n="w5p">我配置域名、主机和在线支付，之后保持速度、更新和备份</span></div>
-      <div class="rv nw"><b data-i18n="w6h">搭建和管理 CRM</b><span data-i18n="w6p">我搭建系统，导入你的客户，连接广告和 WhatsApp，并让跟进自动化</span></div>
-      <div class="rv"><b data-i18n="w1h">从头到尾一个人</b><span class="muted" data-i18n="w1p">我自己设计推广、做动画、上线，也自己看数据</span></div>
-      <div class="rv"><b data-i18n="w2h">阿拉伯语和英语</b><span class="muted" data-i18n="w2p">两种语言我都能写、能设计，让你的信息传到每个人</span></div>
-      <div class="rv"><b data-i18n="w3h">习惯新的地方</b><span class="muted" data-i18n="w3p">我在苏丹、卡塔尔和阿联酋工作过，也在线上服务自由职业客户</span></div>
+      <div class="rv"><b data-i18n="w4h">网站和应用从零到上线</b><span data-i18n="w4p">我负责规划、设计、写代码，并发布到网页、Google Play 和 App Store</span></div>
+      <div class="rv"><b data-i18n="w5h">代码和主机</b><span data-i18n="w5p">我配置域名、主机和在线支付，之后保持速度、更新和备份</span></div>
+      <div class="rv"><b data-i18n="w6h">搭建和管理 CRM</b><span data-i18n="w6p">我搭建系统，导入你的客户，连接广告和 WhatsApp，并让跟进自动化</span></div>
+      <div class="rv"><b data-i18n="w1h">从头到尾一个人</b><span data-i18n="w1p">我自己设计推广、做动画、上线，也自己看数据</span></div>
+      <div class="rv"><b data-i18n="w2h">阿拉伯语和英语</b><span data-i18n="w2p">两种语言我都能写、能设计，让你的信息传到每个人</span></div>
+      <div class="rv"><b data-i18n="w3h">习惯新的地方</b><span data-i18n="w3p">我在苏丹、卡塔尔和阿联酋工作过，也在线上服务自由职业客户</span></div>
+      <div class="rv"><b data-i18n="w7h">还有更多</b><span data-i18n="w7p">从下面的列表中选择，或告诉我你需要什么</span></div>
     </div>
     <p class="lead muted rv" style="margin-top:22px" data-i18n="pkP">点选你需要的，清单会通过 WhatsApp 发给我</p>
     <div class="pks">

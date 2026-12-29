@@ -5,7 +5,7 @@
 <script>
 (r=>{r.classList.add('js');let b=r.lang!=='en';window.BASE=b?'../':'';let l=b?r.lang:new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
 window.LG=/^(ar|de|es|fr|it|ja|ms|nl|no|pt|ru|sv|tr|zh)$/.test(l)?l:'en';
-if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500)}window.LP=fetch(BASE+'i18n/'+LG+'.json?w1229d1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
+if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500)}window.LP=fetch(BASE+'i18n/'+LG+'.json?w1229e1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="title">Wisam Asim | Marka yöneticisi, motion tasarımcısı ve yazılımcı</title>
@@ -13,7 +13,7 @@ if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('
 <meta name="theme-color" content="#5d5d66">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0d0d'/%3E%3Cpath d='M12 18h8l5 22 6-22h6l6 22 5-22h8l-9 30h-8l-5-19-5 19h-8z' fill='%23d4ff3f'/%3E%3C/svg%3E">
 <link rel="preload" as="image" href="../img/me-cut.webp" fetchpriority="high">
-<script src="../app.js?w1229d1" defer></script>
+<script src="../app.js?w1229e1" defer></script>
 <!--seo-->
 <link rel="canonical" href="https://wisam-apps.github.io/portfolio/tr/">
 <meta property="og:type" content="profile">
@@ -271,9 +271,9 @@ html[lang=ar] .statement{font-family:var(--ar-head);font-weight:600;line-height:
 
 /* services */
 .why{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:clamp(36px,5vw,56px)}
-.why div{border:1.5px solid rgba(13,13,13,.16);border-radius:24px;padding:24px}
-.why .nw{background:var(--green);border-color:var(--green);color:var(--cream)}.why .nw b{color:var(--lime)}
-.why b{display:block;font-size:1.25rem;margin-bottom:6px}
+.why div{background:var(--green);color:var(--cream);border-radius:24px;padding:24px}
+.why div:last-child{grid-column:1/-1}
+.why b{display:block;color:var(--lime);font-size:1.25rem;margin-bottom:6px}
 html[lang=ar] .why b{font-family:var(--ar-head);font-weight:600}
 /* path */
 .path{margin-top:clamp(40px,6vw,70px)}
@@ -1056,12 +1056,13 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
     <span class="tag rv" data-i18n="n5">Hizmetler</span>
     <h2 class="big rv" style="margin-top:16px;max-width:15ch" data-i18n="sH">Ekibiniz için neler yapabilirim</h2>
     <div class="why">
-      <div class="rv nw"><b data-i18n="w4h">Sıfırdan yayına web siteleri ve uygulamalar</b><span data-i18n="w4p">Planlar, tasarlar, kodunu yazar ve web’de, Google Play’de ve App Store’da yayınlarım</span></div>
-      <div class="rv nw"><b data-i18n="w5h">Kod ve hosting</b><span data-i18n="w5p">Alan adını, hostingi ve online ödemeyi kurar, sonra her şeyi hızlı, güncel ve yedekli tutarım</span></div>
-      <div class="rv nw"><b data-i18n="w6h">CRM kurulumu ve yönetimi</b><span data-i18n="w6p">Sistemi kurar, müşterilerinizi içine taşır, reklamlarınıza ve WhatsApp’a bağlar ve takibi otomatikleştiririm</span></div>
-      <div class="rv"><b data-i18n="w1h">Baştan sona tek kişi</b><span class="muted" data-i18n="w1p">Kampanyayı tasarlar, hareketlendirir, yayına alır ve sayılarını kendim okurum</span></div>
-      <div class="rv"><b data-i18n="w2h">Arapça ve İngilizce</b><span class="muted" data-i18n="w2p">İkisinde de yazıp tasarlıyorum, mesajınız iki kitleye de ulaşsın diye</span></div>
-      <div class="rv"><b data-i18n="w3h">Yeni yerlere alışığım</b><span class="muted" data-i18n="w3p">Sudan, Katar ve BAE’de, çevrimiçi olarak da serbest müşterilerle çalıştım</span></div>
+      <div class="rv"><b data-i18n="w4h">Sıfırdan yayına web siteleri ve uygulamalar</b><span data-i18n="w4p">Planlar, tasarlar, kodunu yazar ve web’de, Google Play’de ve App Store’da yayınlarım</span></div>
+      <div class="rv"><b data-i18n="w5h">Kod ve hosting</b><span data-i18n="w5p">Alan adını, hostingi ve online ödemeyi kurar, sonra her şeyi hızlı, güncel ve yedekli tutarım</span></div>
+      <div class="rv"><b data-i18n="w6h">CRM kurulumu ve yönetimi</b><span data-i18n="w6p">Sistemi kurar, müşterilerinizi içine taşır, reklamlarınıza ve WhatsApp’a bağlar ve takibi otomatikleştiririm</span></div>
+      <div class="rv"><b data-i18n="w1h">Baştan sona tek kişi</b><span data-i18n="w1p">Kampanyayı tasarlar, hareketlendirir, yayına alır ve sayılarını kendim okurum</span></div>
+      <div class="rv"><b data-i18n="w2h">Arapça ve İngilizce</b><span data-i18n="w2p">İkisinde de yazıp tasarlıyorum, mesajınız iki kitleye de ulaşsın diye</span></div>
+      <div class="rv"><b data-i18n="w3h">Yeni yerlere alışığım</b><span data-i18n="w3p">Sudan, Katar ve BAE’de, çevrimiçi olarak da serbest müşterilerle çalıştım</span></div>
+      <div class="rv"><b data-i18n="w7h">Ve daha fazlası</b><span data-i18n="w7p">Aşağıdaki listeden seçin ya da neye ihtiyacınız olduğunu söyleyin</span></div>
     </div>
     <p class="lead muted rv" style="margin-top:22px" data-i18n="pkP">İhtiyacınız olana dokunun, listeniz bana WhatsApp’tan gelsin</p>
     <div class="pks">
