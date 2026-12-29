@@ -1,10 +1,15 @@
 """Bakes one finished page per language (ar/index.html ...), the search data and the sitemap from index.html + i18n/*.json.
 Search and AI crawlers read these without running any script. Run from the site folder after every change: python tools/build.py"""
 import datetime, glob, html, json, os, re
+import articles
 
 SITE = 'https://wisam-apps.github.io/portfolio/'
 src = open('index.html', encoding='utf-8', newline='').read().replace('\r\n', '\n')
 D = {os.path.basename(f)[:-5]: json.load(open(f, encoding='utf-8')) for f in sorted(glob.glob('i18n/*.json'))}
+A = articles.load()
+for l in D:  # the articles section speaks with the articles' own titles, so they are written once
+    new = {**D[l], **articles.home_strings(l, A)}
+    if new != D[l]: D[l] = new; json.dump(new, open(f'i18n/{l}.json', 'w', encoding='utf-8', newline=''), ensure_ascii=False, separators=(',', ':'))
 esc = lambda s: html.escape(s, quote=True)
 
 def spans(page):
@@ -52,16 +57,19 @@ def bake(lang):
     page = page.replace('<html lang="en" dir="ltr">', f'<html lang="{lang}" dir="{"rtl" if lang == "ar" else "ltr"}">', 1)
     page = page.replace(f'<meta name="description" content="{EN["desc"]}">', f'<meta name="description" content="{esc(W["desc"])}">', 1)
     page = re.sub(r'(alt|aria-label)="[^"]*"([^>]*? data-i18n-(alt|aria)="(\w+)")', lambda m: f'{m[1]}="{esc(text(W[m[4]]))}"{m[2]}' if m[4] in W else m[0], page)
-    page = re.sub(r'((?:src|href|data-full)=")(?!https?:|#|mailto:|data:|\?)', r'\1../', page)
+    page = re.sub(r'((?:src|href|data-full)=")(?!https?:|#|mailto:|data:|\?|articles/)', r'\1../', page)
     return page.replace('url(font/', 'url(../font/')
 
+assert all(EN[k] == v for k, v in articles.home_strings('en', A).items()), 'index.html and i18n/articles/en.json say different things'
 for lang in ['en', *D]:
     out = 'index.html' if lang == 'en' else f'{lang}/index.html'
     if lang != 'en': os.makedirs(lang, exist_ok=True)
     page = bake(lang)
     assert page.count('<h1') == 1 and json.loads(re.search(r'ld\+json">(.*?)</script>', page, re.S)[1])
     open(out, 'w', encoding='utf-8', newline='').write(page)
+posts = articles.build(SITE, ['en', *D])
 today = datetime.date.today().isoformat()
 open('sitemap.xml', 'w', encoding='utf-8', newline='').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-    + ''.join(f'<url><loc>{SITE}{"" if l == "en" else l + "/"}</loc><lastmod>{today}</lastmod></url>\n' for l in ['en', *D]) + '</urlset>\n')
-print('built', 1 + len(D), 'pages')
+    + ''.join(f'<url><loc>{SITE}{"" if l == "en" else l + "/"}</loc><lastmod>{today}</lastmod></url>\n' for l in ['en', *D])
+    + ''.join(f'<url><loc>{u}</loc><lastmod>{articles.DATE}</lastmod></url>\n' for u in posts) + '</urlset>\n')
+print('built', 1 + len(D), 'pages and', len(posts), 'article pages')

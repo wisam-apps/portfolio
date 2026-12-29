@@ -1,0 +1,416 @@
+{
+ "ui": {
+  "skip": "Zum Artikel",
+  "logo": "Wisam",
+  "lang": "Sprache wählen",
+  "arts": "Artikel",
+  "idxT": "Artikel und kostenlose Tools von Wisam Asim",
+  "idxD": "Kurze Artikel über Design, Marken und Code. Jeder erklärt mit Bewegung und schenkt dir ein Tool: Logo, Firmenname, QR-Code und mehr.",
+  "idxH": "Artikel, aus denen du etwas mitnimmst",
+  "idxL": "Jeder erklärt eine Sache in Bewegung und gibt dir ein kostenloses Tool, das du sofort nutzen kannst",
+  "all": "Alle Artikel",
+  "by": "Von Wisam Asim",
+  "date": "29. Dezember 2026",
+  "dl": "Herunterladen",
+  "copied": "Kopiert",
+  "fields": [
+   "Kaffee",
+   "Parfüm",
+   "Mode",
+   "Essen",
+   "Kosmetik",
+   "Technik",
+   "Kinder",
+   "Shop"
+  ],
+  "faq": "Kurze Antworten",
+  "src": "Quellen",
+  "more": "Weiterlesen",
+  "ask": "Noch Fragen oder Lust, mit mir zu reden?",
+  "go": "Zu meiner Website",
+  "ga": "Besuche werden mit <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a> gezählt"
+ },
+ "a": {
+  "fix": {
+   "t": "Arabische Schrift verkehrt herum? Kostenlos reparieren",
+   "d": "Arabischer Text steht rückwärts oder in einzelnen Buchstaben? Einfügen und richtig kopieren für After Effects, Premiere, CapCut und Word. Auch als PNG.",
+   "h": "Arabische Schrift verkehrt oder zerrissen? Hier reparieren",
+   "p": "Arabische Schrift zerfällt, wenn ein Programm die Buchstaben von links aufreiht und nicht verbindet. Schalte die Unterstützung für nahöstliche Sprachen ein und setze die Laufweite auf null. Kann dein Programm kein Arabisch, dann füge den Text unten ein und nimm ihn fertig mit",
+   "b": "Text reparieren",
+   "th": "Arabischen Text reparieren",
+   "c": [
+    "Das Programm reiht die Buchstaben von der falschen Seite auf",
+    "Arabisch beginnt rechts und jeder Buchstabe geht zurück an seinen Platz",
+    "Jeder Buchstabe ändert seine Form und hält den nächsten fest",
+    "Laufweite reißt das Wort auseinander, also lass sie auf null"
+   ],
+   "s": [
+    [
+     "Warum arabische Buchstaben getrennt erscheinen",
+     "Die meisten arabischen Buchstaben haben vier Formen und die Nachbarn bestimmen, welche passt",
+     "Ein Programm, das das nicht weiß, schreibt jeden Buchstaben allein und beginnt links",
+     "Das Wort ist noch da, aber niemand kann es lesen"
+    ],
+    [
+     "So klappt es in After Effects und Premiere Pro",
+     [
+      "Öffne die Voreinstellungen und dann Type in After Effects oder Graphics in Premiere Pro",
+      "Wähle South Asian and Middle Eastern als Text-Engine",
+      "Starte das Programm neu und lege eine neue Textebene an",
+      "Setze die Laufweite auf null",
+      "Klicke auf Reset Paragraph, wenn die Reihenfolge noch falsch ist"
+     ],
+     "In neueren Versionen fehlt diese Auswahl vielleicht, weil eine Engine jetzt alle Schriften kann",
+     "Untertitel in Premiere Pro haben ihre eigene Einstellung in der Untertitelspur"
+    ],
+    [
+     "So klappt es in Word, CapCut und allen anderen",
+     "Klicke in Word vor dem Tippen auf die Absatzrichtung von rechts nach links",
+     "Zerlegt CapCut oder ein anderes Programm die Zeile weiter, dann nimm das Bild aus dem Tool",
+     "Es ist scharf und hat einen transparenten Hintergrund, du legst es wie ein Logo auf dein Video"
+    ],
+    [
+     "Arabisch prüfen, auch wenn du es nicht lesen kannst",
+     [
+      "Die Zeile beginnt rechts",
+      "Die Buchstaben berühren sich in den meisten Wörtern",
+      "Der Punkt steht ganz links",
+      "Zahlen liest man weiter von links nach rechts"
+     ],
+     "Ich spreche Arabisch und gestalte Motion Design und genau diese vier Dinge schaue ich zuerst an"
+    ]
+   ],
+   "q": [
+    [
+     "Warum steht mein arabischer Text rückwärts?",
+     "Das Programm liest ihn von links nach rechts, Arabisch läuft aber von rechts nach links. Schalte die Unterstützung für nahöstliche Sprachen ein oder nutze das Tool auf dieser Seite"
+    ],
+    [
+     "Welchen Knopf nehme ich zuerst?",
+     "Beginne mit verbunden und umgedreht. Steht der Text dann verkehrt herum, nimm nur verbunden"
+    ],
+    [
+     "Darf ich das Bild in bezahlten Projekten nutzen?",
+     "Ja. Es entsteht mit Alexandria und Almarai und beide sind freie Schriften"
+    ]
+   ],
+   "x": {
+    "in": "Arabischen Text einfügen",
+    "bad": "So sieht es kaputt aus",
+    "good": "So soll es aussehen",
+    "m1": "Verbunden und umgedreht kopieren",
+    "m2": "Nur verbunden kopieren",
+    "hint": "Nutze den kopierten Text nur in Programmen, die Arabisch zerlegen. Auf Websites und am Handy schreibst du normal, denn Suche und Screenreader kommen mit umgewandelten Buchstaben schlecht zurecht",
+    "png": "Als Bild mit transparentem Hintergrund"
+   }
+  },
+  "name": {
+   "t": "Firmennamen Generator kostenlos mit Logo und Karte",
+   "d": "Branche wählen und neun Ideen für Firmennamen bekommen. Jeder Name kommt mit Logo auf einer Karte zum Herunterladen. Kostenlos und ohne Anmeldung.",
+   "h": "Firmennamen finden und das Logo gleich dazu",
+   "p": "Ein guter Markenname ist kurz, leicht zu sprechen und in deiner Branche noch frei. Wähle unten deine Branche und du bekommst neun Namen auf einmal. Zu jedem gibt es ein Logo auf einer Karte, die du kostenlos herunterlädst",
+   "b": "Namen zeigen",
+   "th": "Firmennamen Generator",
+   "c": [
+    "Es beginnt mit den Menschen, die du erreichen willst",
+    "Klänge treffen sich, bis sich ein Wort richtig anfühlt",
+    "Sprich es laut aus und hör hin",
+    "Dann prüfe, ob es frei ist, und mach es zu deinem"
+   ],
+   "s": [
+    [
+     "Wann ein Markenname hängen bleibt",
+     "Zwei oder drei Silben reichen",
+     "Wer ihn einmal hört, sollte ihn schreiben können",
+     "Ein Name, der nicht alles erklärt, lässt dir Platz zum Wachsen",
+     "Mein eigener Shop heißt Wamory. Er verkauft für Mütter und Babys und der Name musste das nie sagen"
+    ],
+    [
+     "Teste den Namen, bevor du dich verliebst",
+     [
+      "Sag ihn am Telefon und lass ihn aufschreiben",
+      "Schreib ihn klein und ohne Leerzeichen und lies ihn noch einmal",
+      "Frag, was er in den Sprachen deiner Kunden bedeutet",
+      "Sieh ihn dir einfarbig und so klein wie ein App-Symbol an"
+     ]
+    ],
+    [
+     "Ist der Name noch frei?",
+     [
+      "Suche den Namen in Anführungszeichen bei Google",
+      "Suche ihn in der Global Brand Database der WIPO",
+      "Suche im Markenregister deines Landes",
+      "Prüfe Domain und Social-Media-Konten am selben Tag"
+     ],
+     "Das Tool mischt Klänge und ein Name kann schon jemandem gehören",
+     "Erst prüfen, dann drucken"
+    ],
+    [
+     "Wenn deine Kunden zwei Sprachen sprechen",
+     "Schreib den Namen in beiden Schriften und lass ihn vorlesen",
+     "Im Arabischen gibt es keinen Buchstaben für P oder V, also ändert sich dort der Klang",
+     "Ein Name, der in beiden Sprachen gleich klingt, ist es wert"
+    ]
+   ],
+   "q": [
+    [
+     "Ist der Generator kostenlos?",
+     "Ja. Ohne Konto, ohne Limit und jede Karte lässt sich herunterladen"
+    ],
+    [
+     "Kann ich einen Namen von hier als Marke anmelden?",
+     "Das kannst du versuchen, wenn er in deinem Land und deiner Branche frei ist. Das Tool prüft keine Marken für dich"
+    ],
+    [
+     "Wie lang sollte ein Firmenname sein?",
+     "Zwei oder drei Silben. Das passt auf ein kleines Symbol und jeder sagt es richtig weiter"
+    ]
+   ],
+   "x": {
+    "field": "Was verkaufst du?",
+    "word": "Ein Wort, das du magst (optional)",
+    "go": "Neue Namen",
+    "logo": "Logo dazu machen",
+    "find": "Schon vergeben?"
+   }
+  },
+  "logo": {
+   "t": "Logo erstellen kostenlos ohne Anmeldung: SVG und PNG",
+   "d": "Namen eingeben und zusehen, wie sich dein Logo selbst zeichnet. Als SVG, transparentes PNG oder animiert herunterladen. Kostenlos und ohne Wasserzeichen.",
+   "h": "Logo kostenlos erstellen und beim Zeichnen zusehen",
+   "p": "Gib unten deinen Namen ein und wähle ein Logo, das dir gefällt. Lade es als SVG, als transparentes PNG oder als Logo, das sich selbst zeichnet. Kostenlos, ohne Anmeldung und ohne Wasserzeichen",
+   "b": "Logo erstellen",
+   "th": "Logo Generator",
+   "c": [
+    "Jedes Logo beginnt auf einem Raster",
+    "Die Form füllt sich und die Farbe kommt zuletzt",
+    "Dann muss es in jeder Größe und jeder Farbe leben",
+    "Und auf Schild, Becher und Handy gut aussehen"
+   ],
+   "s": [
+    [
+     "Sieben Tests für ein gutes Logo",
+     [
+      "Verkleinere es auf die Größe eines Browser-Symbols",
+      "Drucke es nur in Schwarz",
+      "Lege es auf einen dunklen Hintergrund und dann auf ein Foto",
+      "Sieh es drei Sekunden an und zeichne es aus dem Kopf",
+      "Dreh es auf den Kopf und achte auf die Balance",
+      "Stell es neben deine Konkurrenz",
+      "Sieh es dir vom anderen Ende des Raums an"
+     ],
+     "Fällt es irgendwo durch, dann ändere erst die Form und nicht die Farbe"
+    ],
+    [
+     "SVG oder PNG und wann du was brauchst",
+     "SVG besteht aus Linien und bleibt auf dem Stempel und auf dem Plakat scharf. Das schickst du der Druckerei",
+     "PNG ist ein Bild mit transparentem Hintergrund. Gut für Beiträge und Dokumente",
+     "Die animierte Datei öffnet jeder Browser und du kannst sie auf deine Website setzen"
+    ],
+    [
+     "Wann ein kostenloses Logo reicht",
+     "Es reicht, um eine Idee zu testen oder eine kleine Seite zu starten",
+     "Das Tool baut Formen nach Regeln, also kann jemand ein ähnliches bekommen und das macht den Schutz schwer",
+     "Sobald Leute dich bezahlen, wird es Zeit für eine Identität, die sonst niemand hat"
+    ],
+    [
+     "Die Farbe kommt zuletzt",
+     "Eine schwache Form versteckt sich gern hinter einer schönen Farbe, also beginne in Schwarz und Weiß",
+     "Wenn ich eine Marke baue, frage ich zuerst nach den Kunden",
+     "Dann zeichne ich, bis eine Idee nicht mehr gehen will, und erst dann öffne ich die Farben"
+    ]
+   ],
+   "q": [
+    [
+     "Darf ich das Logo für mein Unternehmen nutzen?",
+     "Ja. Es ist privat und geschäftlich kostenlos. Prüfe vorher, ob jemand in deiner Branche ein ähnliches hat"
+    ],
+    [
+     "Gibt es ein Wasserzeichen?",
+     "Nein. Du bekommst das saubere Logo ohne Zusatz"
+    ],
+    [
+     "Klappt es mit Umlauten und anderen Schriften?",
+     "Ja. Die Buchstaben werden als Formen gespeichert und sehen auf jedem Gerät gleich aus"
+    ]
+   ],
+   "x": {
+    "nm": "Dein Markenname",
+    "more": "Mehr zeigen",
+    "tests": "Dein Logo an fünf Orten",
+    "anim": "Animiertes SVG",
+    "again": "Noch einmal zeichnen",
+    "hint": "Die kleinen Felder zeigen dein Logo in seinen Farben, in Schwarz, in Weiß, umgekehrt und zuletzt so klein wie ein Browser-Symbol"
+   }
+  },
+  "qr": {
+   "t": "QR Code mit Logo erstellen: kostenlos und ohne Ablauf",
+   "d": "QR-Code mit Logo in der Mitte für Link, WhatsApp oder WLAN erstellen. Vor dem Download siehst du, ob er lesbar ist. PNG, SVG oder Video, ohne Anmeldung.",
+   "h": "QR-Code mit deinem Logo, der nie abläuft",
+   "p": "Füge unten deinen Link oder deine WhatsApp-Nummer ein und setz dein Logo dazu. Das Tool sagt dir vor dem Download, ob der Code noch lesbar ist. Dein Link steht im Code selbst, deshalb hat er kein Ablaufdatum",
+   "b": "Code erstellen",
+   "th": "QR-Code Generator",
+   "c": [
+    "Jedes kleine Quadrat trägt ein Stück deines Links",
+    "Das Logo verdeckt die Mitte und der Code repariert, was fehlt",
+    "Leg ihn flach hin und lass den weißen Rand frei",
+    "Ein Handy liest ihn und öffnet deine Seite"
+   ],
+   "s": [
+    [
+     "Wie groß darf das Logo sein?",
+     "Auf der höchsten Stufe kann ein QR-Code rund 30% seiner Daten wiederherstellen",
+     "Darum ist er auch mit einem Logo in der Mitte lesbar",
+     "Der Balken im Tool zeigt, wie viel davon du schon verbraucht hast",
+     "Bleib im grünen Bereich und heb den Rest für Kratzer und schlechtes Licht auf"
+    ],
+    [
+     "Warum sich ein QR-Code nicht scannen lässt",
+     [
+      "Die Farbe ist zu hell, also dunkel auf weiß",
+      "Der Rand fehlt, also vier leere Quadrate auf jeder Seite",
+      "Der Druck ist zu klein, also mindestens zwei Zentimeter breit",
+      "Der Link ist zu lang und die Quadrate werden winzig",
+      "Die Fläche ist gebogen oder glänzt"
+     ],
+     "Scanne ihn vor dem Druck mit zwei verschiedenen Handys"
+    ],
+    [
+     "Codes für WhatsApp und WLAN",
+     "Für WhatsApp gibst du deine Nummer mit Ländervorwahl und eine fertige Nachricht ein",
+     "Dein Kunde scannt und der Chat öffnet sich mit dem fertigen Text",
+     "Ein WLAN-Code enthält auch das Passwort, also häng ihn nur dort auf, wo ihn deine Gäste sehen",
+     "Mein eigener WhatsApp-Code hängt am Ausweis auf meiner Startseite"
+    ],
+    [
+     "Warum manche kostenlosen Codes aufhören",
+     "Einige Websites schreiben ihren eigenen Kurzlink in deinen Code",
+     "Endet dieser Link, endet auch alles, was du gedruckt hast",
+     "Hier steht dein eigener Link im Code und nichts läuft über mich",
+     "Ändert sich dein Link vielleicht später, dann verweise auf eine Seite deiner eigenen Website"
+    ]
+   ],
+   "q": [
+    [
+     "Läuft der QR-Code ab?",
+     "Nein. Er funktioniert, solange die verlinkte Seite online ist"
+    ],
+    [
+     "Speicherst du meinen Link oder mein Logo?",
+     "Nein. Der Code entsteht in deinem Browser und nichts wird hochgeladen"
+    ],
+    [
+     "PNG oder SVG für den Druck?",
+     "SVG, denn es bleibt in jeder Größe scharf. PNG passt für Bildschirm und Beiträge"
+    ]
+   ],
+   "x": {
+    "link": "Link",
+    "phone": "Nummer mit Ländervorwahl",
+    "msg": "Fertige Nachricht (optional)",
+    "ssid": "Name des WLANs",
+    "pass": "Passwort",
+    "shape": "Form",
+    "color": "Farbe",
+    "logo": "Dein Logo",
+    "size": "Größe des Logos",
+    "video": "Video",
+    "again": "Noch einmal",
+    "ok": "Gut lesbar",
+    "much": "Das Logo verdeckt zu viel. Mach es kleiner",
+    "pale": "Diese Farbe ist zu hell zum Scannen",
+    "long": "Dieser Text ist zu lang. Kürze ihn"
+   }
+  },
+  "adhan": {
+   "t": "Gebetszeiten Kalender fürs Handy: kostenlose Datei",
+   "d": "Gebetszeiten für 30 Tage in deiner Stadt als kostenlose Kalenderdatei. Und drei Einstellungen, wenn deine Adhan App nicht mehr klingelt.",
+   "h": "Adhan App stumm? Hol die Gebetszeiten in deinen Kalender",
+   "p": "Eine Adhan App verstummt oft, weil das Handy sie zum Stromsparen schlafen legt. Erlaube Benachrichtigungen und genaue Wecker und stell den Akkuverbrauch auf uneingeschränkt. Oder lade unten die nächsten 30 Tage und lass dich vom Kalender erinnern",
+   "b": "Gebetszeiten holen",
+   "th": "Gebetszeiten für deinen Kalender",
+   "c": [
+    "Die Sonne bestimmt die Zeit jedes Gebets",
+    "Das Handy spart Strom und legt die App schlafen",
+    "Öffne drei Einstellungen und sie wacht auf",
+    "Oder behalte die Zeiten ohne App im Kalender"
+   ],
+   "s": [
+    [
+     "Warum die Adhan App auf Android verstummt",
+     "Ich habe Yabqa gebaut, eine kostenlose App für Koran und Gebetszeiten, und genau das machen Handys schwer",
+     "Android bremst Apps, die du länger nicht geöffnet hast",
+     "Seit Android 14 braucht eine neu installierte App vielleicht deine Erlaubnis, um auf die Minute zu klingeln",
+     "Manche Hersteller setzen noch einen eigenen Stromsparer obendrauf"
+    ],
+    [
+     "Drei Einstellungen, die den Adhan zurückbringen",
+     [
+      "Öffne die App-Info und erlaube Benachrichtigungen",
+      "Geh zu Spezieller App-Zugriff, dann Alarme und Erinnerungen und erlaube die App",
+      "Öffne in der App-Info den Punkt Akku und wähle Uneingeschränkt"
+     ],
+     "Die Namen sind je nach Handy etwas anders",
+     "Samsung, Xiaomi, Oppo und Huawei verstecken manchmal noch einen Schalter und die Seite Don't kill my app zeigt dir wo"
+    ],
+    [
+     "So kommen die Zeiten in deinen Kalender",
+     [
+      "Wähle deine Stadt und die Methode deiner Moschee",
+      "Lade die Datei herunter",
+      "Öffne sie auf dem iPhone und füge alle Termine einem neuen Kalender hinzu",
+      "Bei Android öffnest du Google Kalender am Computer, dann Einstellungen und Importieren",
+      "Schalte die Benachrichtigungen für diesen Kalender ein"
+     ],
+     "Die Datei reicht für 30 Tage, danach holst du dir hier die nächsten"
+    ],
+    [
+     "Warum zwei Apps verschiedene Zeiten zeigen",
+     "Fadschr und Ischa hängen davon ab, wie tief die Sonne unter dem Horizont steht",
+     "Jede Behörde nutzt ihren eigenen Winkel und der Unterschied kann viele Minuten betragen",
+     "Für Asr gibt es zwei Ansichten und die hanafitische Zeit liegt später",
+     "Sagt deine Moschee etwas anderes, dann folge deiner Moschee"
+    ]
+   ],
+   "q": [
+    [
+     "Spielt die Datei den Adhan ab?",
+     "Nein. Du bekommst eine normale Erinnerung mit dem Namen des Gebets"
+    ],
+    [
+     "Speicherst du meinen Standort?",
+     "Nein. Die Zeiten werden auf deinem Gerät berechnet und nichts wird an mich gesendet"
+    ],
+    [
+     "Was mache ich auf Reisen?",
+     "Lade eine Datei für die neue Stadt und lösche den alten Kalender"
+    ]
+   ],
+   "x": {
+    "city": "Stadt",
+    "mine": "Mein Standort",
+    "method": "Methode",
+    "asr": "Asr",
+    "asr1": "Standard",
+    "asr2": "Hanafi",
+    "when": "Erinnern",
+    "w0": "Zur Gebetszeit",
+    "w5": "5 Minuten vorher",
+    "w10": "10 Minuten vorher",
+    "ics": "30 Tage herunterladen",
+    "hint": "Diese Zeiten sind berechnet und können um ein paar Minuten von deiner Moschee abweichen",
+    "month": "Alle 30 Tage ansehen",
+    "names": [
+     "Fadschr",
+     "Aufgang",
+     "Dhuhr",
+     "Asr",
+     "Maghrib",
+     "Ischa"
+    ],
+    "cal": "Gebetszeiten",
+    "no": "Standort ist aus"
+   }
+  }
+ }
+}

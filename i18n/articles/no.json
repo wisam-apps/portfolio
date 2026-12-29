@@ -1,0 +1,416 @@
+{
+ "ui": {
+  "skip": "Gå til artikkelen",
+  "logo": "Wisam",
+  "lang": "Velg språk",
+  "arts": "Artikler",
+  "idxT": "Artikler og gratis verktøy fra Wisam Asim",
+  "idxD": "Korte artikler om design, merkevare og kode. Hver artikkel forklarer med bevegelse og gir deg et gratis verktøy: logo, firmanavn, QR-kode og mer.",
+  "idxH": "Artikler du får med deg noe fra",
+  "idxL": "Hver artikkel forklarer én ting i bevegelse og gir deg et gratis verktøy du kan bruke med en gang",
+  "all": "Se alle artikler",
+  "by": "Av Wisam Asim",
+  "date": "29. desember 2026",
+  "dl": "Last ned",
+  "copied": "Kopiert",
+  "fields": [
+   "Kaffe",
+   "Parfyme",
+   "Mote",
+   "Mat",
+   "Skjønnhet",
+   "Teknologi",
+   "Barn",
+   "Butikk"
+  ],
+  "faq": "Raske svar",
+  "src": "Kilder",
+  "more": "Les også",
+  "ask": "Har du flere spørsmål eller vil du snakke med meg?",
+  "go": "Åpne nettsiden min",
+  "ga": "Besøk telles med <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>"
+ },
+ "a": {
+  "fix": {
+   "t": "Arabisk tekst baklengs eller delt opp? Fiks den gratis",
+   "d": "Lim inn arabisk tekst som står baklengs eller i løse bokstaver og kopier den riktig til After Effects, Premiere, CapCut og Word. Eller lagre den som PNG.",
+   "h": "Arabisk tekst baklengs eller ødelagt? Fiks den her",
+   "p": "Arabisk går i stykker når et program setter bokstavene fra venstre og ikke binder dem sammen. Slå på støtte for språk fra Midtøsten og sett bokstavavstanden til null. Støtter ikke programmet arabisk kan du lime inn teksten under og ta den med ferdig",
+   "b": "Fiks teksten min",
+   "th": "Fiks arabisk tekst",
+   "c": [
+    "Programmet setter bokstavene fra feil side",
+    "Arabisk starter til høyre og hver bokstav går tilbake til plassen sin",
+    "Hver bokstav skifter form og holder fast i den neste",
+    "Bokstavavstand river ordet fra hverandre så la den stå på null"
+   ],
+   "s": [
+    [
+     "Hvorfor arabiske bokstaver står hver for seg",
+     "De fleste arabiske bokstaver har fire former og naboene bestemmer hvilken som passer",
+     "Et program som ikke vet det skriver hver bokstav alene og starter til venstre",
+     "Ordet er der fortsatt men ingen kan lese det"
+    ],
+    [
+     "Slik løser du det i After Effects og Premiere Pro",
+     [
+      "Åpne innstillingene og så Type i After Effects eller Graphics i Premiere Pro",
+      "Velg South Asian and Middle Eastern som tekstmotor",
+      "Start programmet på nytt og lag et nytt tekstlag",
+      "Sett tracking til null",
+      "Klikk på Reset Paragraph hvis rekkefølgen fortsatt er feil"
+     ],
+     "I nyere versjoner finner du kanskje ikke valget fordi én motor nå klarer alle skriftsystemer",
+     "Teksting i Premiere Pro har en egen innstilling i tekstsporet"
+    ],
+    [
+     "Slik løser du det i Word, CapCut og resten",
+     "I Word trykker du på knappen for avsnitt fra høyre til venstre før du skriver",
+     "Bryter CapCut eller et annet program fortsatt linjen kan du bruke bildet fra verktøyet",
+     "Det er skarpt og gjennomsiktig så du legger det på videoen som en logo"
+    ],
+    [
+     "Sjekk arabisk selv om du ikke kan lese det",
+     [
+      "Linjen starter til høyre",
+      "Bokstavene berører hverandre i de fleste ord",
+      "Punktumet står helt til venstre",
+      "Tall leses fortsatt fra venstre til høyre"
+     ],
+     "Jeg snakker arabisk og lager motion design og dette er de fire tingene jeg ser på først"
+    ]
+   ],
+   "q": [
+    [
+     "Hvorfor står den arabiske teksten min baklengs?",
+     "Programmet leser den fra venstre til høyre mens arabisk går fra høyre til venstre. Slå på støtte for språk fra Midtøsten eller bruk verktøyet på denne siden"
+    ],
+    [
+     "Hvilken knapp bruker jeg først?",
+     "Start med sammenbundet og snudd. Blir teksten baklengs i programmet ditt bruker du bare sammenbundet"
+    ],
+    [
+     "Kan jeg bruke bildet i betalt arbeid?",
+     "Ja. Det er laget med Alexandria og Almarai og begge er åpne skrifter"
+    ]
+   ],
+   "x": {
+    "in": "Lim inn den arabiske teksten",
+    "bad": "Slik viser et program med feil den",
+    "good": "Slik skal den se ut",
+    "m1": "Kopier sammenbundet og snudd",
+    "m2": "Kopier bare sammenbundet",
+    "hint": "Bruk den kopierte teksten bare i programmer som ødelegger arabisk. På nettsider og mobil skriver du vanlig fordi søk og skjermlesere forstår omgjorte bokstaver dårlig",
+    "png": "Ta den med som gjennomsiktig bilde"
+   }
+  },
+  "name": {
+   "t": "Firmanavn generator gratis med logo på kort",
+   "d": "Velg bransje og få ni forslag til navn på bedrift. Hvert navn kommer med logo på et kort du laster ned gratis uten å registrere deg.",
+   "h": "Navn på bedrift med logoen på plass",
+   "p": "Et godt navn er kort og lett å si og ingen i bransjen din bruker det. Velg bransje under så får du ni navn om gangen. Hvert navn kommer med en logo på et kort som du laster ned gratis",
+   "b": "Gi meg navn",
+   "th": "Firmanavn generator",
+   "c": [
+    "Det starter med menneskene du vil nå",
+    "Lyder møtes til ett ord føles riktig",
+    "Si det høyt og lytt til det",
+    "Sjekk så at det er ledig og gjør det til ditt"
+   ],
+   "s": [
+    [
+     "Hva får et navn til å feste seg",
+     "To eller tre stavelser er nok",
+     "Den som hører det én gang bør kunne skrive det",
+     "Et navn som ikke forklarer alt gir deg plass til å vokse",
+     "Min egen butikk heter Wamory. Den selger til mødre og babyer og navnet har aldri trengt å si det"
+    ],
+    [
+     "Test navnet før du blir forelsket i det",
+     [
+      "Si det på telefonen og be den andre skrive det ned",
+      "Skriv det med små bokstaver uten mellomrom og les det igjen",
+      "Spør hva det betyr på språkene kundene dine snakker",
+      "Se på det i én farge og like lite som et appikon"
+     ]
+    ],
+    [
+     "Slik finner du ut om navnet er tatt",
+     [
+      "Søk på navnet i anførselstegn på Google",
+      "Søk i Global Brand Database hos WIPO",
+      "Søk i varemerkeregisteret i landet ditt",
+      "Sjekk domene og sosiale kontoer samme dag"
+     ],
+     "Verktøyet blander lyder så et navn kan allerede tilhøre noen",
+     "Sjekk først og trykk etterpå"
+    ],
+    [
+     "Når kundene dine snakker to språk",
+     "Skriv navnet med begge skriftene og be folk lese det",
+     "Arabisk har ingen bokstav for P eller V så lyden endrer seg når folk sier det",
+     "Et navn som høres likt ut på begge språk er verdt å beholde"
+    ]
+   ],
+   "q": [
+    [
+     "Er generatoren gratis?",
+     "Ja. Ingen konto og ingen grense og du kan laste ned alle kortene"
+    ],
+    [
+     "Kan jeg registrere et navn herfra?",
+     "Du kan søke når du har sjekket at ingen eier det i ditt land og din bransje. Verktøyet sjekker ikke varemerker for deg"
+    ],
+    [
+     "Hvor langt bør et firmanavn være?",
+     "To eller tre stavelser. Det får plass på et lite ikon og folk gjentar det uten feil"
+    ]
+   ],
+   "x": {
+    "field": "Hva selger du?",
+    "word": "Et ord du liker (valgfritt)",
+    "go": "Nye navn",
+    "logo": "Lag logoen",
+    "find": "Er det tatt?"
+   }
+  },
+  "logo": {
+   "t": "Lage logo gratis på nett: last ned SVG og PNG",
+   "d": "Skriv navnet ditt og se logoen tegne seg selv. Last den ned som SVG, gjennomsiktig PNG eller animert logo. Gratis uten registrering og uten vannmerke.",
+   "h": "Lag logo gratis og se den tegne seg selv",
+   "p": "Skriv navnet ditt under og velg logoen du liker. Last den ned som SVG eller gjennomsiktig PNG eller som en logo som tegner seg selv. Det er gratis uten registrering og uten vannmerke",
+   "b": "Lag logoen min",
+   "th": "Logolager",
+   "c": [
+    "Hver logo starter på et rutenett",
+    "Formen fylles og fargen kommer til slutt",
+    "Så må den leve i alle størrelser og farger",
+    "Og se riktig ut på et skilt og en kopp og en mobil"
+   ],
+   "s": [
+    [
+     "Sju tester for en god logo",
+     [
+      "Krymp den til størrelsen på et nettleserikon",
+      "Skriv den ut bare i svart",
+      "Legg den på mørk bakgrunn og så på et bilde",
+      "Se på den i tre sekunder og tegn den fra hukommelsen",
+      "Snu den opp ned og sjekk balansen",
+      "Sett den ved siden av konkurrentene",
+      "Se på den fra andre siden av rommet"
+     ],
+     "Stryker den på én av dem retter du formen før du rører fargen"
+    ],
+    [
+     "SVG eller PNG og når du bruker hva",
+     "SVG er laget av linjer og er like skarp på et stempel som på en plakat. Det er den du sender til trykkeriet",
+     "PNG er et bilde med gjennomsiktig bakgrunn. Bruk det i innlegg og dokumenter",
+     "Den animerte filen åpnes i alle nettlesere og kan ligge på nettsiden din"
+    ],
+    [
+     "Når en gratis logo er nok",
+     "Den er nok til å teste en idé eller åpne en liten side",
+     "Verktøyet bygger former etter regler så noen andre kan få en som ligner og da er den vanskelig å beskytte",
+     "Når folk begynner å betale deg er det tid for en identitet ingen andre har"
+    ],
+    [
+     "Fargen kommer til slutt",
+     "En svak form gjemmer seg bak en fin farge så start i svart og hvitt",
+     "Når jeg bygger et merke spør jeg først om kundene",
+     "Så tegner jeg til én idé nekter å gå og først da åpner jeg fargene"
+    ]
+   ],
+   "q": [
+    [
+     "Kan jeg bruke logoen i bedriften min?",
+     "Ja. Den er gratis til privat og kommersiell bruk. Sjekk først at ingen i bransjen din har en lignende"
+    ],
+    [
+     "Er det vannmerke på den?",
+     "Nei. Du får logoen ren og uten tillegg"
+    ],
+    [
+     "Fungerer æ ø å og andre skrifter?",
+     "Ja. Bokstavene lagres som former så logoen er lik på alle enheter"
+    ]
+   ],
+   "x": {
+    "nm": "Navnet på merket ditt",
+    "more": "Vis flere",
+    "tests": "Logoen din fem steder",
+    "anim": "Animert SVG",
+    "again": "Tegn på nytt",
+    "hint": "De små rutene viser logoen i egne farger og i svart og i hvitt og omvendt og til slutt like liten som et nettleserikon"
+   }
+  },
+  "qr": {
+   "t": "QR kode med logo: gratis og går aldri ut",
+   "d": "Lag QR-kode med logo i midten til lenke, WhatsApp eller wifi. Se om den kan leses før du laster ned som PNG, SVG eller video. Gratis uten registrering.",
+   "h": "En QR-kode med din logo som aldri går ut",
+   "p": "Lim inn lenken eller WhatsApp-nummeret under og legg til logoen. Verktøyet sier om koden fortsatt kan leses før du laster ned. Lenken står skrevet i selve koden og derfor har den ingen utløpsdato",
+   "b": "Lag koden min",
+   "th": "QR-kode lager",
+   "c": [
+    "Hver lille rute bærer en bit av lenken din",
+    "Logoen dekker midten og koden reparerer det som mangler",
+    "Legg den flatt og hold den hvite kanten tom",
+    "En mobil leser den og åpner siden din"
+   ],
+   "s": [
+    [
+     "Hvor stor kan logoen være?",
+     "På høyeste nivå kan en QR-kode gjenopprette rundt 30% av dataene",
+     "Derfor kan den leses selv med en logo i midten",
+     "Linjen i verktøyet viser hvor mye du har brukt",
+     "Hold deg i det grønne og spar resten til riper og dårlig lys"
+    ],
+    [
+     "Hvorfor QR-koden ikke lar seg skanne",
+     [
+      "Fargen er for lys så bruk mørkt på hvitt",
+      "Kanten mangler så la fire ruter stå tomme på hver side",
+      "Trykket er for lite så start på to centimeter i bredden",
+      "Lenken er for lang og rutene blir bittesmå",
+      "Flaten er buet eller blank"
+     ],
+     "Skann den med to ulike mobiler før du trykker"
+    ],
+    [
+     "Koder til WhatsApp og wifi",
+     "Til WhatsApp skriver du nummeret med landskode og en ferdig melding",
+     "Kunden skanner og samtalen åpnes med teksten klar",
+     "En wifi-kode inneholder også passordet så heng den der bare gjestene ser den",
+     "Min egen WhatsApp-kode henger på skiltet på forsiden min"
+    ],
+    [
+     "Hvorfor noen gratis koder slutter å virke",
+     "Noen nettsider legger sin egen kortlenke i koden din",
+     "Når den lenken stopper stopper alt du har trykket",
+     "Her ligger din egen lenke i koden og ingenting går via meg",
+     "Kan lenken endre seg senere peker du koden mot en side på ditt eget nettsted"
+    ]
+   ],
+   "q": [
+    [
+     "Går QR-koden ut?",
+     "Nei. Den virker så lenge siden du lenker til er på nett"
+    ],
+    [
+     "Lagrer du lenken eller logoen min?",
+     "Nei. Koden lages i nettleseren din og ingenting lastes opp"
+    ],
+    [
+     "PNG eller SVG til trykk?",
+     "SVG fordi den er skarp i alle størrelser. Bruk PNG til skjerm og innlegg"
+    ]
+   ],
+   "x": {
+    "link": "Lenke",
+    "phone": "Nummer med landskode",
+    "msg": "Ferdig melding (valgfritt)",
+    "ssid": "Navn på nettverket",
+    "pass": "Passord",
+    "shape": "Form",
+    "color": "Farge",
+    "logo": "Logoen din",
+    "size": "Størrelse på logoen",
+    "video": "Video",
+    "again": "Spill igjen",
+    "ok": "Den kan leses fint",
+    "much": "Logoen dekker for mye. Gjør den mindre",
+    "pale": "Fargen er for lys til å skannes",
+    "long": "Teksten er for lang. Gjør den kortere"
+   }
+  },
+  "adhan": {
+   "t": "Bønnetider kalender til mobilen, gratis fil",
+   "d": "Bønnetider for 30 dager i byen din som gratis kalenderfil. Og tre innstillinger hvis adhan-appen har sluttet å ringe.",
+   "h": "Er adhan-appen stille? Legg bønnetidene i kalenderen",
+   "p": "En adhan-app blir ofte stille fordi mobilen lar den sove for å spare batteri. Tillat varsler og nøyaktige alarmer og sett batteribruken til ubegrenset. Eller last ned de neste 30 dagene under og la kalenderen minne deg på det",
+   "b": "Vis bønnetidene mine",
+   "th": "Bønnetider til kalenderen din",
+   "c": [
+    "Solen bestemmer tiden for hver bønn",
+    "Mobilen sparer batteri og lar appen sove",
+    "Åpne tre innstillinger så våkner den",
+    "Eller ha tidene i kalenderen uten noen app"
+   ],
+   "s": [
+    [
+     "Hvorfor adhan-appen stopper på Android",
+     "Jeg har laget Yabqa som er en gratis app for Koranen og bønnetider og dette er delen mobilene gjør vanskelig",
+     "Android begrenser apper du ikke har åpnet på en stund",
+     "Fra Android 14 kan en ny app trenge tillatelsen din for å ringe på minuttet",
+     "Noen produsenter legger sin egen batterisparing på toppen"
+    ],
+    [
+     "Tre innstillinger som får den tilbake",
+     [
+      "Åpne appinfo og tillat varsler",
+      "Gå til Spesiell apptilgang og så Alarmer og påminnelser og tillat appen",
+      "Åpne Batteri i appinfo og velg Ubegrenset"
+     ],
+     "Navnene varierer litt fra mobil til mobil",
+     "Samsung og Xiaomi og Oppo og Huawei kan skjule en bryter til og siden Don't kill my app viser hvor"
+    ],
+    [
+     "Legg tidene i kalenderen",
+     [
+      "Velg by og metoden moskeen din følger",
+      "Last ned filen",
+      "På iPhone åpner du den og legger alt i en ny kalender",
+      "På Android åpner du Google Kalender på en datamaskin og så Innstillinger og Importer",
+      "Slå på varsler for den kalenderen"
+     ],
+     "Filen dekker 30 dager så kom tilbake etter de neste"
+    ],
+    [
+     "Hvorfor to apper viser ulike tider",
+     "Fajr og Isha avhenger av hvor langt solen er under horisonten",
+     "Hver myndighet bruker sin egen vinkel så forskjellen kan bli mange minutter",
+     "Langt nord kan natten bli så lys at tiden må anslås",
+     "Sier moskeen din noe annet følger du moskeen"
+    ]
+   ],
+   "q": [
+    [
+     "Spiller filen av adhan?",
+     "Nei. Du får en vanlig påminnelse med navnet på bønnen"
+    ],
+    [
+     "Lagrer du posisjonen min?",
+     "Nei. Tidene regnes ut på enheten din og ingenting sendes til meg"
+    ],
+    [
+     "Hva om jeg reiser?",
+     "Last ned en fil for den nye byen og slett den gamle kalenderen"
+    ]
+   ],
+   "x": {
+    "city": "By",
+    "mine": "Bruk posisjonen min",
+    "method": "Metode",
+    "asr": "Asr",
+    "asr1": "Standard",
+    "asr2": "Hanafi",
+    "when": "Minn meg på det",
+    "w0": "På tidspunktet",
+    "w5": "5 minutter før",
+    "w10": "10 minutter før",
+    "ics": "Last ned 30 dager",
+    "hint": "Tidene er beregnet og kan avvike noen minutter fra moskeen din",
+    "month": "Se alle 30 dagene",
+    "names": [
+     "Fajr",
+     "Soloppgang",
+     "Dhuhr",
+     "Asr",
+     "Maghrib",
+     "Isha"
+    ],
+    "cal": "Bønnetider",
+    "no": "Posisjon er av"
+   }
+  }
+ }
+}

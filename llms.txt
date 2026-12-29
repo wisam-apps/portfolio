@@ -8,3 +8,11 @@
 - [Yabqa](https://wisam-apps.github.io/yabqa/): free Quran and prayer times app for Android, designed and coded by Wisam Asim
 - [Wamory](https://wamory.com): online store for mothers and babies in the UAE, founded by Wisam Asim
 - [LinkedIn](https://www.linkedin.com/in/wisam-asim-647594336)
+
+## Articles with free tools
+
+- [Arabic text reversed or broken? Fix it here](https://wisam-apps.github.io/portfolio/articles/arabic-text-fixer/): Paste Arabic text that comes out backwards or in separate letters and copy it fixed for After Effects, Premiere, CapCut and Word. Or save it as a clear PNG.
+- [Brand name ideas with a logo on every card](https://wisam-apps.github.io/portfolio/articles/brand-name-generator/): Pick your field and get nine brand name ideas. Each one comes with a logo on a card you can download free with no sign up. Then learn how to check the name.
+- [A free logo maker that draws your logo in front of you](https://wisam-apps.github.io/portfolio/articles/free-logo-maker/): Type your name and watch your logo draw itself. Download it as SVG, clear PNG or animated logo. Free with no sign up and no watermark.
+- [A QR code with your logo that never expires](https://wisam-apps.github.io/portfolio/articles/qr-code-with-logo/): Make a QR code with your logo for a link, WhatsApp or Wi-Fi. See if it still reads before you download it as PNG, SVG or video. Free with no sign up.
+- [Adhan app gone silent? Put prayer times in your calendar](https://wisam-apps.github.io/portfolio/articles/prayer-times-calendar/): Adhan app not working? Open three settings and it rings again. Or download 30 days of prayer times for your city as a free calendar file with no app.

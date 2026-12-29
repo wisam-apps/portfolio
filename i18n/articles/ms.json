@@ -1,0 +1,416 @@
+{
+ "ui": {
+  "skip": "Terus ke artikel",
+  "logo": "Wisam",
+  "lang": "Pilih bahasa",
+  "arts": "Artikel",
+  "idxT": "Artikel dan alat percuma daripada Wisam Asim",
+  "idxD": "Artikel pendek tentang reka bentuk, jenama dan kod. Setiap satu menerangkan dengan gerakan dan memberi alat percuma: logo, nama brand, QR code dan lagi.",
+  "idxH": "Artikel yang memberi anda sesuatu untuk dibawa pulang",
+  "idxL": "Setiap artikel menerangkan satu perkara dengan gerakan dan memberi alat percuma yang boleh terus digunakan",
+  "all": "Semua artikel",
+  "by": "Oleh Wisam Asim",
+  "date": "29 Disember 2026",
+  "dl": "Muat turun",
+  "copied": "Disalin",
+  "fields": [
+   "Kopi",
+   "Minyak wangi",
+   "Fesyen",
+   "Makanan",
+   "Kecantikan",
+   "Teknologi",
+   "Kanak-kanak",
+   "Kedai"
+  ],
+  "faq": "Jawapan ringkas",
+  "src": "Sumber",
+  "more": "Baca seterusnya",
+  "ask": "Ada soalan lagi atau mahu berbual dengan saya?",
+  "go": "Buka laman saya",
+  "ga": "Lawatan dikira dengan <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>"
+ },
+ "a": {
+  "fix": {
+   "t": "Tulisan Arab terbalik atau terpisah? Betulkan percuma",
+   "d": "Tampal tulisan Arab yang terbalik atau hurufnya terpisah dan salin yang betul untuk CapCut, Word, After Effects dan Premiere. Atau simpan sebagai PNG.",
+   "h": "Tulisan Arab terbalik atau rosak? Betulkan di sini",
+   "p": "Tulisan Arab rosak apabila perisian menyusun huruf dari kiri dan tidak menyambungnya. Hidupkan sokongan bahasa Timur Tengah dan tetapkan jarak huruf kepada sifar. Jika perisian anda tidak menyokong Arab tampal teks di bawah dan ambil yang sudah siap",
+   "b": "Betulkan teks saya",
+   "th": "Pembetul tulisan Arab",
+   "c": [
+    "Perisian menyusun huruf dari sisi yang salah",
+    "Tulisan Arab bermula dari kanan dan setiap huruf kembali ke tempatnya",
+    "Setiap huruf berubah bentuk dan memegang huruf sebelahnya",
+    "Jarak huruf mengoyakkan perkataan jadi biarkan sifar"
+   ],
+   "s": [
+    [
+     "Kenapa huruf Arab terpisah",
+     "Kebanyakan huruf Arab ada empat bentuk dan huruf di sebelah yang menentukan bentuknya",
+     "Perisian yang tidak tahu hal ini menulis setiap huruf sendirian dan bermula dari kiri",
+     "Perkataan itu masih ada tetapi tiada siapa boleh membacanya"
+    ],
+    [
+     "Cara betulkan di After Effects dan Premiere Pro",
+     [
+      "Buka Preferences kemudian Type di After Effects atau Graphics di Premiere Pro",
+      "Pilih South Asian and Middle Eastern sebagai enjin teks",
+      "Mulakan semula perisian dan buat lapisan teks baharu",
+      "Tetapkan tracking kepada sifar",
+      "Klik Reset Paragraph jika susunan masih salah"
+     ],
+     "Versi baharu mungkin tidak memaparkan pilihan ini kerana satu enjin kini menyokong semua tulisan",
+     "Sari kata Premiere Pro ada tetapan sendiri di dalam trek sari kata"
+    ],
+    [
+     "Cara betulkan di Word, CapCut dan yang lain",
+     "Di Word tekan butang perenggan kanan ke kiri sebelum mula menaip",
+     "Jika CapCut atau perisian lain masih merosakkan baris gunakan imej daripada alat ini",
+     "Imejnya tajam dan latarnya lutsinar jadi anda letak di atas video seperti logo"
+    ],
+    [
+     "Semak tulisan Arab walaupun anda tidak pandai membacanya",
+     [
+      "Baris bermula dari kanan",
+      "Huruf bersentuhan dalam kebanyakan perkataan",
+      "Noktah berada di hujung kiri",
+      "Nombor tetap dibaca dari kiri ke kanan"
+     ],
+     "Saya bertutur bahasa Arab dan membuat grafik bergerak dan inilah empat perkara yang saya lihat dahulu"
+    ]
+   ],
+   "q": [
+    [
+     "Kenapa tulisan Arab saya terbalik?",
+     "Perisian membacanya dari kiri ke kanan sedangkan Arab berjalan dari kanan ke kiri. Hidupkan sokongan bahasa Timur Tengah atau guna alat di halaman ini"
+    ],
+    [
+     "Butang mana perlu saya guna dahulu?",
+     "Mula dengan bersambung dan terbalik. Jika hasilnya songsang dalam perisian anda guna yang bersambung sahaja"
+    ],
+    [
+     "Boleh saya guna imej ini untuk kerja berbayar?",
+     "Boleh. Imej dibuat dengan Alexandria dan Almarai dan kedua-duanya fon terbuka"
+    ]
+   ],
+   "x": {
+    "in": "Tampal tulisan Arab anda",
+    "bad": "Beginilah rupanya dalam perisian yang silap",
+    "good": "Beginilah rupa yang betul",
+    "m1": "Salin bersambung dan terbalik",
+    "m2": "Salin bersambung sahaja",
+    "hint": "Guna teks yang disalin hanya dalam perisian yang merosakkan Arab. Di laman web dan telefon taip seperti biasa kerana enjin carian dan pembaca skrin sukar memahami huruf yang ditukar",
+    "png": "Ambil sebagai imej lutsinar"
+   }
+  },
+  "name": {
+   "t": "Idea nama brand yang unik: percuma bersama logo",
+   "d": "Pilih bidang dan dapatkan sembilan idea nama bisnes. Setiap nama datang dengan logo pada kad yang boleh dimuat turun percuma tanpa daftar.",
+   "h": "Idea nama brand dengan logo pada setiap kad",
+   "p": "Nama brand yang baik pendek dan mudah disebut dan belum dipakai sesiapa dalam bidang anda. Pilih bidang di bawah dan dapatkan sembilan nama setiap kali. Setiap nama datang dengan logo pada kad yang anda muat turun percuma",
+   "b": "Beri saya nama",
+   "th": "Penjana nama brand",
+   "c": [
+    "Semuanya bermula dengan orang yang anda mahu capai",
+    "Bunyi bertemu sehingga satu perkataan terasa kena",
+    "Sebut kuat-kuat dan dengar",
+    "Kemudian semak ia masih kosong dan jadikan milik anda"
+   ],
+   "s": [
+    [
+     "Apa yang membuat nama melekat di kepala",
+     "Dua atau tiga suku kata sudah cukup",
+     "Orang yang mendengarnya sekali patut boleh mengejanya",
+     "Nama yang tidak menerangkan semuanya memberi anda ruang untuk membesar",
+     "Kedai saya bernama Wamory. Ia menjual untuk ibu dan bayi dan namanya tidak pernah perlu menyebut hal itu"
+    ],
+    [
+     "Uji nama sebelum jatuh cinta",
+     [
+      "Sebut melalui telefon dan minta orang menulisnya",
+      "Tulis dengan huruf kecil tanpa jarak dan baca semula",
+      "Tanya maksudnya dalam bahasa pelanggan anda",
+      "Lihat dalam satu warna dan sekecil ikon aplikasi"
+     ]
+    ],
+    [
+     "Cara semak nama brand sudah diambil atau belum",
+     [
+      "Cari nama itu dalam tanda petikan di Google",
+      "Cari di Global Brand Database milik WIPO",
+      "Cari di pejabat cap dagangan negara anda seperti MyIPO",
+      "Semak domain dan akaun media sosial pada hari yang sama"
+     ],
+     "Alat ini mencampur bunyi jadi nama mungkin sudah dimiliki orang",
+     "Semak dahulu dan cetak kemudian"
+    ],
+    [
+     "Jika pelanggan anda bertutur dua bahasa",
+     "Tulis nama dalam kedua-dua tulisan dan minta orang membacanya",
+     "Arab tiada huruf untuk P atau V jadi bunyinya akan berubah",
+     "Nama yang sama bunyinya dalam dua bahasa patut disimpan"
+    ]
+   ],
+   "q": [
+    [
+     "Adakah alat nama ini percuma?",
+     "Ya. Tanpa akaun dan tanpa had dan semua kad boleh dimuat turun"
+    ],
+    [
+     "Boleh saya daftar nama dari sini?",
+     "Boleh cuba selepas anda pasti tiada siapa memilikinya di negara dan bidang anda. Alat ini tidak menyemak cap dagangan untuk anda"
+    ],
+    [
+     "Berapa panjang nama brand yang sesuai?",
+     "Dua atau tiga suku kata. Ia muat pada ikon kecil dan orang mengulangnya tanpa silap"
+    ]
+   ],
+   "x": {
+    "field": "Apa yang anda jual?",
+    "word": "Perkataan yang anda suka (pilihan)",
+    "go": "Nama baharu",
+    "logo": "Buat logonya",
+    "find": "Sudah diambil?"
+   }
+  },
+  "logo": {
+   "t": "Buat logo percuma tanpa daftar: SVG dan PNG",
+   "d": "Tulis nama dan lihat logo melukis dirinya sendiri. Muat turun SVG, PNG lutsinar atau logo bergerak. Percuma tanpa daftar dan tanpa tera air.",
+   "h": "Buat logo percuma yang melukis dirinya di depan anda",
+   "p": "Tulis nama di bawah dan pilih logo yang anda suka. Muat turun sebagai SVG atau PNG lutsinar atau logo yang melukis dirinya sendiri. Percuma tanpa daftar dan tanpa tera air",
+   "b": "Buat logo saya",
+   "th": "Pembuat logo",
+   "c": [
+    "Setiap logo bermula di atas grid",
+    "Bentuknya terisi dan warna datang paling akhir",
+    "Kemudian ia perlu hidup dalam semua saiz dan warna",
+    "Dan nampak kena pada papan tanda dan cawan dan telefon"
+   ],
+   "s": [
+    [
+     "Tujuh ujian untuk logo yang baik",
+     [
+      "Kecilkan sehingga saiz ikon pelayar",
+      "Cetak dengan hitam sahaja",
+      "Letak pada latar gelap kemudian pada gambar",
+      "Lihat tiga saat dan lukis daripada ingatan",
+      "Terbalikkan dan semak keseimbangannya",
+      "Letak di sebelah pesaing",
+      "Lihat dari hujung bilik"
+     ],
+     "Jika gagal satu ujian betulkan bentuk sebelum menyentuh warna"
+    ],
+    [
+     "SVG atau PNG dan bila gunanya",
+     "SVG dibina daripada garisan dan kekal tajam pada cop dan papan iklan. Itulah yang anda hantar kepada pencetak",
+     "PNG ialah imej berlatar lutsinar. Guna untuk hantaran dan dokumen",
+     "Fail bergerak terbuka dalam semua pelayar dan boleh diletak di laman web anda"
+    ],
+    [
+     "Bila logo percuma sudah cukup",
+     "Ia cukup untuk menguji idea atau membuka halaman kecil",
+     "Alat ini membina bentuk dengan peraturan jadi orang lain mungkin dapat yang serupa dan sukar untuk melindunginya",
+     "Apabila orang mula membayar anda tibalah masanya untuk identiti yang tiada pada orang lain"
+    ],
+    [
+     "Warna datang paling akhir",
+     "Bentuk yang lemah bersembunyi di sebalik warna cantik jadi mula dengan hitam putih",
+     "Apabila saya membina jenama saya bertanya tentang pelanggan dahulu",
+     "Kemudian saya melukis sehingga satu idea enggan pergi dan barulah saya buka warna"
+    ]
+   ],
+   "q": [
+    [
+     "Boleh saya guna logo untuk bisnes?",
+     "Boleh. Ia percuma untuk kegunaan peribadi dan perniagaan. Semak dahulu tiada yang serupa dalam bidang anda"
+    ],
+    [
+     "Ada tera air?",
+     "Tiada. Anda terima logo yang bersih tanpa tambahan"
+    ],
+    [
+     "Boleh guna tulisan Jawi dan tulisan lain?",
+     "Boleh. Huruf disimpan sebagai bentuk jadi logo sama pada semua peranti"
+    ]
+   ],
+   "x": {
+    "nm": "Nama brand anda",
+    "more": "Tunjuk lagi",
+    "tests": "Logo anda di lima tempat",
+    "anim": "SVG bergerak",
+    "again": "Lukis semula",
+    "hint": "Kotak kecil menunjukkan logo dalam warnanya sendiri dan hitam dan putih dan warna terbalik dan akhirnya sekecil ikon pelayar"
+   }
+  },
+  "qr": {
+   "t": "QR code dengan logo: percuma dan tiada tarikh luput",
+   "d": "Buat QR code dengan logo di tengah untuk pautan, WhatsApp atau Wi-Fi. Semak ia boleh diimbas sebelum muat turun PNG, SVG atau video. Percuma.",
+   "h": "QR code dengan logo anda yang tidak akan luput",
+   "p": "Tampal pautan atau nombor WhatsApp di bawah dan tambah logo anda. Alat ini memberitahu sama ada kod masih boleh dibaca sebelum anda memuat turun. Pautan anda ditulis di dalam kod itu sendiri jadi ia tiada tarikh luput",
+   "b": "Buat kod saya",
+   "th": "Pembuat QR code",
+   "c": [
+    "Setiap petak kecil membawa sebahagian pautan anda",
+    "Logo menutup bahagian tengah dan kod membaiki yang hilang",
+    "Letak rata dan biarkan tepi putih kosong",
+    "Telefon membacanya dan membuka halaman anda"
+   ],
+   "s": [
+    [
+     "Berapa besar logo boleh diletak?",
+     "Pada tahap tertinggi QR code boleh memulihkan kira-kira 30% datanya",
+     "Sebab itu ia masih boleh dibaca walaupun ada logo di tengah",
+     "Bar pada alat menunjukkan berapa banyak yang sudah anda guna",
+     "Kekal dalam hijau dan simpan selebihnya untuk calar dan cahaya malap"
+    ],
+    [
+     "Kenapa QR code tidak boleh diimbas",
+     [
+      "Warnanya terlalu cerah jadi guna gelap di atas putih",
+      "Tiada tepi jadi biarkan empat petak kosong di setiap sisi",
+      "Cetakan terlalu kecil jadi mula dengan lebar dua sentimeter",
+      "Pautan terlalu panjang dan petak menjadi halus",
+      "Permukaannya melengkung atau berkilat"
+     ],
+     "Imbas dengan dua telefon berbeza sebelum mencetak"
+    ],
+    [
+     "Kod untuk WhatsApp dan Wi-Fi",
+     "Untuk WhatsApp tulis nombor dengan kod negara dan mesej siap",
+     "Pelanggan mengimbas dan perbualan terbuka dengan teks yang sudah ditulis",
+     "Kod Wi-Fi turut membawa kata laluan jadi letak di tempat yang hanya tetamu anda nampak",
+     "Kod WhatsApp saya tergantung pada lencana di halaman utama saya"
+    ],
+    [
+     "Kenapa sesetengah kod percuma berhenti berfungsi",
+     "Sesetengah laman meletakkan pautan pendek mereka sendiri di dalam kod anda",
+     "Apabila pautan itu mati semua yang anda cetak turut mati",
+     "Di sini kod membawa pautan anda sendiri dan tiada apa yang melalui saya",
+     "Jika pautan mungkin berubah halakan kod ke halaman di laman web anda sendiri"
+    ]
+   ],
+   "q": [
+    [
+     "Adakah QR code ini akan luput?",
+     "Tidak. Ia berfungsi selagi halaman yang dipautkan masih ada"
+    ],
+    [
+     "Adakah anda simpan pautan atau logo saya?",
+     "Tidak. Kod dibuat dalam pelayar anda dan tiada apa dimuat naik"
+    ],
+    [
+     "PNG atau SVG untuk cetakan?",
+     "SVG kerana ia tajam pada semua saiz. Guna PNG untuk skrin dan hantaran"
+    ]
+   ],
+   "x": {
+    "link": "Pautan",
+    "phone": "Nombor dengan kod negara",
+    "msg": "Mesej siap (pilihan)",
+    "ssid": "Nama rangkaian",
+    "pass": "Kata laluan",
+    "shape": "Bentuk",
+    "color": "Warna",
+    "logo": "Logo anda",
+    "size": "Saiz logo",
+    "video": "Video",
+    "again": "Main semula",
+    "ok": "Mudah dibaca",
+    "much": "Logo menutup terlalu banyak. Kecilkan",
+    "pale": "Warna ini terlalu cerah untuk diimbas",
+    "long": "Teks ini terlalu panjang. Pendekkan"
+   }
+  },
+  "adhan": {
+   "t": "Kalendar waktu solat 30 hari untuk telefon, percuma",
+   "d": "Muat turun waktu solat 30 hari untuk bandar anda sebagai fail kalendar percuma. Dan tiga tetapan jika azan tidak berbunyi di telefon anda.",
+   "h": "Azan tidak berbunyi? Masukkan waktu solat ke kalendar",
+   "p": "Azan tidak berbunyi biasanya kerana telefon menidurkan aplikasi untuk menjimatkan bateri. Benarkan pemberitahuan dan penggera tepat dan tetapkan bateri tanpa had. Atau muat turun 30 hari akan datang di bawah dan biar kalendar mengingatkan anda",
+   "b": "Lihat waktu solat saya",
+   "th": "Waktu solat untuk kalendar anda",
+   "c": [
+    "Matahari menentukan waktu setiap solat",
+    "Telefon menjimatkan bateri dan menidurkan aplikasi",
+    "Buka tiga tetapan dan ia terjaga",
+    "Atau simpan waktu dalam kalendar tanpa sebarang aplikasi"
+   ],
+   "s": [
+    [
+     "Kenapa aplikasi azan senyap di Android",
+     "Saya membina Yabqa iaitu aplikasi percuma untuk Al-Quran dan waktu solat dan inilah bahagian yang telefon buat jadi susah",
+     "Android mengehadkan aplikasi yang sudah lama tidak anda buka",
+     "Sejak Android 14 aplikasi yang baru dipasang mungkin perlu kebenaran anda untuk berbunyi tepat pada minitnya",
+     "Sesetengah jenama menambah penjimat bateri sendiri"
+    ],
+    [
+     "Tiga tetapan yang menghidupkannya semula",
+     [
+      "Buka maklumat aplikasi dan benarkan pemberitahuan",
+      "Pergi ke Akses khas aplikasi kemudian Penggera dan peringatan dan benarkan aplikasi",
+      "Buka Bateri dalam maklumat aplikasi dan pilih Tanpa had"
+     ],
+     "Namanya berbeza sedikit mengikut telefon",
+     "Samsung dan Xiaomi dan Oppo dan Huawei mungkin menyembunyikan satu lagi suis dan laman Don't kill my app menunjukkan tempatnya"
+    ],
+    [
+     "Masukkan waktu ke dalam kalendar",
+     [
+      "Pilih bandar dan kaedah yang diikuti masjid anda",
+      "Muat turun fail",
+      "Di iPhone buka fail dan tambah semua ke kalendar baharu",
+      "Untuk Android buka Google Calendar di komputer kemudian Tetapan dan Import",
+      "Hidupkan pemberitahuan untuk kalendar itu"
+     ],
+     "Fail ini cukup untuk 30 hari jadi datang semula untuk yang berikutnya"
+    ],
+    [
+     "Kenapa dua aplikasi menunjukkan waktu berbeza",
+     "Subuh dan Isyak bergantung pada sejauh mana matahari di bawah ufuk",
+     "Setiap pihak berkuasa memakai sudut sendiri dan bezanya boleh beberapa minit",
+     "Di Malaysia ikut waktu rasmi JAKIM untuk zon anda",
+     "Jika masjid anda menyebut waktu lain ikutlah masjid anda"
+    ]
+   ],
+   "q": [
+    [
+     "Adakah fail ini memainkan azan?",
+     "Tidak. Ia memberi peringatan kalendar biasa dengan nama solat"
+    ],
+    [
+     "Adakah anda simpan lokasi saya?",
+     "Tidak. Waktu dikira pada peranti anda dan tiada apa dihantar kepada saya"
+    ],
+    [
+     "Bagaimana jika saya bermusafir?",
+     "Muat turun fail untuk bandar baharu dan padam kalendar lama"
+    ]
+   ],
+   "x": {
+    "city": "Bandar",
+    "mine": "Guna lokasi saya",
+    "method": "Kaedah",
+    "asr": "Asar",
+    "asr1": "Standard",
+    "asr2": "Hanafi",
+    "when": "Ingatkan saya",
+    "w0": "Tepat pada waktunya",
+    "w5": "5 minit sebelum",
+    "w10": "10 minit sebelum",
+    "ics": "Muat turun 30 hari",
+    "hint": "Waktu ini dikira dan mungkin berbeza beberapa minit daripada masjid anda",
+    "month": "Lihat semua 30 hari",
+    "names": [
+     "Subuh",
+     "Syuruk",
+     "Zohor",
+     "Asar",
+     "Maghrib",
+     "Isyak"
+    ],
+    "cal": "Waktu solat",
+    "no": "Lokasi dimatikan"
+   }
+  }
+ }
+}

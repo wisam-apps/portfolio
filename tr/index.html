@@ -5,7 +5,7 @@
 <script>
 (r=>{r.classList.add('js');let b=r.lang!=='en';window.BASE=b?'../':'';let l=b?r.lang:new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
 window.LG=/^(ar|de|es|fr|it|ja|ms|nl|no|pt|ru|sv|tr|zh)$/.test(l)?l:'en';
-if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500)}window.LP=fetch(BASE+'i18n/'+LG+'.json?w1229e1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
+if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500)}window.LP=fetch(BASE+'i18n/'+LG+'.json?w1229f1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="title">Wisam Asim | Marka yöneticisi, motion tasarımcısı ve yazılımcı</title>
@@ -13,7 +13,7 @@ if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('
 <meta name="theme-color" content="#5d5d66">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0d0d'/%3E%3Cpath d='M12 18h8l5 22 6-22h6l6 22 5-22h8l-9 30h-8l-5-19-5 19h-8z' fill='%23d4ff3f'/%3E%3C/svg%3E">
 <link rel="preload" as="image" href="../img/me-cut.webp" fetchpriority="high">
-<script src="../app.js?w1229e1" defer></script>
+<script src="../app.js?w1229f1" defer></script>
 <!--seo-->
 <link rel="canonical" href="https://wisam-apps.github.io/portfolio/tr/">
 <meta property="og:type" content="profile">
@@ -345,6 +345,11 @@ html[lang=ar] .edu h3{font-size:1.45rem}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary::after{content:"+";font-weight:500;flex:none;transition:rotate .3s}
 .faq [open] summary::after{rotate:45deg}
+.arts{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:clamp(26px,3vw,44px) clamp(16px,2vw,28px);margin:clamp(34px,5vw,64px) 0 clamp(34px,4vw,54px)}
+.arts a{grid-column:span 2;text-decoration:none;color:inherit}.arts a:nth-child(-n+2){grid-column:span 3}
+.arts img{width:100%;height:auto;border-radius:clamp(16px,2vw,26px);transition:scale .6s var(--ease)}.arts a:hover img{scale:1.02}
+.arts h3{margin-top:16px;font-size:clamp(1.15rem,1.7vw,1.6rem);line-height:1.25}.arts a:hover h3{color:var(--lime)}[lang=ar] .arts h3{line-height:1.5}
+@media(max-width:760px){.arts a:nth-child(n){grid-column:1/-1}}
 .faq p{padding:0 0 24px;max-width:62ch;color:var(--muted-cream)}
 
 /* contact */
@@ -769,6 +774,7 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
       <a href="#work" data-i18n="n2">İşler</a>
       <a href="#path" data-i18n="pTag">Deneyim</a>
       <a href="#services" data-i18n="n5">Hizmetler</a>
+      <a href="#articles" data-i18n="arN">Yazılar</a>
       <a href="#contact" data-i18n="n4">İletişim</a>
     </nav>
     <button class="lang" id="lang" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langs" aria-label="Dil seçin" data-i18n-aria="langL"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span id="langC">EN</span></button>
@@ -1087,6 +1093,22 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
       <details><summary data-i18n="q4">İş veya serbest projeler için uygun mu?</summary><p data-i18n="a4">Evet, şu an müsaitim. Büyümek isteyen ekiplere katılıyor ve dünyanın her yerinden proje alıyorum</p></details>
       <details><summary data-i18n="q5">Wisam’a nasıl ulaşırım?</summary><p data-i18n="a5">WhatsApp’tan +971 50 883 5020 numarasına veya wesamasim09@gmail.com adresine Arapça ya da İngilizce yazın. Genelde aynı gün cevap veririm</p></details>
     </div>
+  </div>
+</section>
+
+<section class="pad cv" id="articles">
+  <div class="wrap">
+    <span class="tag rv" data-i18n="arN">Yazılar</span>
+    <h2 class="big rv" style="margin:18px 0 22px" data-i18n="arH">Elin boş dönmeyeceğin yazılar</h2>
+    <p class="lead rv" data-i18n="arL">Her yazı tek bir şeyi hareketle anlatır ve hemen kullanacağın ücretsiz bir araç verir</p>
+    <div class="arts">
+      <a class="rv" href="articles/arabic-text-fixer/"><img src="../art/og-fix-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar0">Arapça yazı ters mi çıkıyor? Burada düzelt</h3></a>
+      <a class="rv" href="articles/brand-name-generator/"><img src="../art/og-name-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar1">Marka ismi bulma ve yanında hazır logo</h3></a>
+      <a class="rv" href="articles/free-logo-maker/"><img src="../art/og-logo-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar2">Ücretsiz logo yap ve kendini çizmesini izle</h3></a>
+      <a class="rv" href="articles/qr-code-with-logo/"><img src="../art/og-qr-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar3">Logonla süresi hiç dolmayan QR kod</h3></a>
+      <a class="rv" href="articles/prayer-times-calendar/"><img src="../art/og-adhan-s.webp" width="640" height="336" loading="lazy" alt=""><h3 data-i18n="ar4">Ezan uygulaması çalmıyor mu? Vakitleri takvimine ekle</h3></a>
+    </div>
+    <a class="btn lime mag rv" href="articles/"><span data-i18n="arGo">Tüm yazılar</span></a>
   </div>
 </section>
 

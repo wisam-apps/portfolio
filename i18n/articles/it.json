@@ -1,0 +1,416 @@
+{
+ "ui": {
+  "skip": "Vai all’articolo",
+  "logo": "Wisam",
+  "lang": "Scegli la lingua",
+  "arts": "Articoli",
+  "idxT": "Articoli e strumenti gratis di Wisam Asim",
+  "idxD": "Articoli brevi su design, marchi e codice. Ognuno spiega con il movimento e ti regala uno strumento: logo, nomi per brand, QR code e altro.",
+  "idxH": "Articoli da cui porti via qualcosa",
+  "idxL": "Ognuno spiega una cosa sola in movimento e ti dà uno strumento gratis da usare subito",
+  "all": "Tutti gli articoli",
+  "by": "Di Wisam Asim",
+  "date": "29 dicembre 2026",
+  "dl": "Scarica",
+  "copied": "Copiato",
+  "fields": [
+   "Caffè",
+   "Profumi",
+   "Moda",
+   "Cibo",
+   "Bellezza",
+   "Tecnologia",
+   "Bambini",
+   "Negozio"
+  ],
+  "faq": "Risposte veloci",
+  "src": "Fonti",
+  "more": "Leggi anche",
+  "ask": "Hai altre domande o vuoi parlare con me?",
+  "go": "Apri il mio sito",
+  "ga": "Le visite sono contate con <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>"
+ },
+ "a": {
+  "fix": {
+   "t": "Testo arabo al contrario o staccato? Correggilo gratis",
+   "d": "Incolla il testo arabo che esce al contrario o con lettere staccate e copialo corretto per After Effects, Premiere, CapCut e Word. O salvalo in PNG.",
+   "h": "Testo arabo al contrario o spezzato? Sistemalo qui",
+   "p": "L’arabo si spezza quando un programma mette le lettere da sinistra e non le unisce. Attiva il supporto per le lingue del Medio Oriente e porta la spaziatura a zero. Se il tuo programma non gestisce l’arabo incolla il testo qui sotto e prendilo pronto",
+   "b": "Sistema il testo",
+   "th": "Correttore di testo arabo",
+   "c": [
+    "Il programma mette le lettere dal lato sbagliato",
+    "L’arabo parte da destra e ogni lettera torna al suo posto",
+    "Ogni lettera cambia forma e si tiene alla vicina",
+    "La spaziatura strappa la parola quindi lasciala a zero"
+   ],
+   "s": [
+    [
+     "Perché le lettere arabe escono staccate",
+     "Quasi tutte le lettere arabe hanno quattro forme e sono le vicine a decidere quale serve",
+     "Un programma che non lo sa scrive ogni lettera da sola e parte da sinistra",
+     "La parola c’è ancora ma nessuno riesce a leggerla"
+    ],
+    [
+     "Come fare in After Effects e Premiere Pro",
+     [
+      "Apri le preferenze e poi Type in After Effects o Graphics in Premiere Pro",
+      "Scegli South Asian and Middle Eastern come motore di testo",
+      "Riavvia il programma e crea un nuovo livello di testo",
+      "Porta il tracking a zero",
+      "Clicca Reset Paragraph se l’ordine è ancora sbagliato"
+     ],
+     "Nelle versioni nuove questa scelta può mancare perché un solo motore ora gestisce tutte le scritture",
+     "I sottotitoli di Premiere Pro hanno un’impostazione propria nella loro traccia"
+    ],
+    [
+     "Come fare in Word, CapCut e tutti gli altri",
+     "In Word premi il pulsante del paragrafo da destra a sinistra prima di scrivere",
+     "Se CapCut o un altro programma spezza ancora la riga usa l’immagine dello strumento",
+     "È nitida con sfondo trasparente e la metti sul video come un logo"
+    ],
+    [
+     "Controlla l’arabo anche se non sai leggerlo",
+     [
+      "La riga parte da destra",
+      "Le lettere si toccano in quasi tutte le parole",
+      "Il punto finale sta a sinistra",
+      "I numeri si leggono da sinistra a destra"
+     ],
+     "Parlo arabo e faccio motion design e queste sono le prime quattro cose che guardo"
+    ]
+   ],
+   "q": [
+    [
+     "Perché il mio testo arabo appare al contrario?",
+     "Il programma lo legge da sinistra a destra mentre l’arabo va da destra a sinistra. Attiva il supporto per le lingue del Medio Oriente o usa lo strumento in questa pagina"
+    ],
+    [
+     "Quale pulsante uso per primo?",
+     "Parti da unito e invertito. Se nel tuo programma esce al contrario usa solo unito"
+    ],
+    [
+     "Posso usare l’immagine in un lavoro pagato?",
+     "Sì. È fatta con Alexandria e Almarai e sono due font liberi"
+    ]
+   ],
+   "x": {
+    "in": "Incolla il testo arabo",
+    "bad": "Come lo mostra un programma che sbaglia",
+    "good": "Come deve apparire",
+    "m1": "Copia unito e invertito",
+    "m2": "Copia solo unito",
+    "hint": "Usa il testo copiato solo nei programmi che spezzano l’arabo. Su siti e telefoni scrivi normalmente perché i motori di ricerca e i lettori di schermo non capiscono bene le lettere convertite",
+    "png": "Prendilo come immagine trasparente"
+   }
+  },
+  "name": {
+   "t": "Nomi per brand: generatore gratis con logo",
+   "d": "Scegli il settore e ricevi nove nomi per brand. Ogni nome arriva con il logo su una scheda da scaricare gratis e senza registrazione.",
+   "h": "Nomi per brand con il logo su ogni scheda",
+   "p": "Un buon nome è corto e facile da dire e nel tuo settore non lo usa nessuno. Scegli il settore qui sotto e ricevi nove nomi alla volta. Ognuno arriva con un logo su una scheda che scarichi gratis",
+   "b": "Dammi dei nomi",
+   "th": "Generatore di nomi per brand",
+   "c": [
+    "Si parte dalle persone che vuoi raggiungere",
+    "I suoni si incontrano finché una parola suona giusta",
+    "Dilla ad alta voce e ascoltala",
+    "Poi controlla che sia libera e falla tua"
+   ],
+   "s": [
+    [
+     "Cosa fa restare in testa un nome",
+     "Bastano due o tre sillabe",
+     "Chi lo sente una volta dovrebbe saperlo scrivere",
+     "Un nome che non spiega tutto ti lascia spazio per crescere",
+     "Il mio negozio si chiama Wamory. Vende per mamme e bambini e il nome non ha mai dovuto dirlo"
+    ],
+    [
+     "Prova il nome prima di innamorartene",
+     [
+      "Dillo al telefono e chiedi di scriverlo",
+      "Scrivilo in minuscolo senza spazi e rileggilo",
+      "Chiedi cosa significa nelle lingue dei tuoi clienti",
+      "Guardalo in un solo colore e grande come un’icona"
+     ]
+    ],
+    [
+     "Come sapere se un nome è già preso",
+     [
+      "Cerca il nome tra virgolette su Google",
+      "Cercalo nel Global Brand Database della WIPO",
+      "Cerca nel registro marchi del tuo paese",
+      "Controlla dominio e profili social lo stesso giorno"
+     ],
+     "Lo strumento mescola suoni e un nome può già essere di qualcuno",
+     "Prima controlla e poi stampa"
+    ],
+    [
+     "Se i tuoi clienti parlano due lingue",
+     "Scrivi il nome in tutte e due le scritture e fallo leggere",
+     "In arabo non c’è una lettera per la P né per la V quindi il suono cambierà",
+     "Un nome che suona uguale in tutte e due le lingue va tenuto stretto"
+    ]
+   ],
+   "q": [
+    [
+     "Il generatore è gratis?",
+     "Sì. Senza account e senza limiti e puoi scaricare ogni scheda"
+    ],
+    [
+     "Posso registrare un nome trovato qui?",
+     "Puoi provarci dopo aver controllato che nessuno lo possieda nel tuo paese e nel tuo settore. Lo strumento non controlla i marchi per te"
+    ],
+    [
+     "Quanto deve essere lungo un nome?",
+     "Due o tre sillabe. Sta su un’icona piccola e la gente lo ripete senza errori"
+    ]
+   ],
+   "x": {
+    "field": "Cosa vendi?",
+    "word": "Una parola che ami (facoltativa)",
+    "go": "Nuovi nomi",
+    "logo": "Crea il logo",
+    "find": "È già preso?"
+   }
+  },
+  "logo": {
+   "t": "Creare logo gratis senza registrazione: SVG e PNG",
+   "d": "Scrivi il nome e guarda il tuo logo disegnarsi da solo. Scaricalo in SVG, PNG trasparente o animato. Gratis, senza registrazione e senza filigrana.",
+   "h": "Crea un logo gratis che si disegna davanti a te",
+   "p": "Scrivi il nome qui sotto e scegli il logo che ti piace. Scaricalo in SVG o in PNG trasparente o come logo che si disegna da solo. È gratis senza registrazione e senza filigrana",
+   "b": "Crea il mio logo",
+   "th": "Creatore di loghi",
+   "c": [
+    "Ogni logo nasce su una griglia",
+    "La forma si riempie e il colore arriva per ultimo",
+    "Poi deve vivere in ogni misura e in ogni colore",
+    "E stare bene su un’insegna e un bicchiere e un telefono"
+   ],
+   "s": [
+    [
+     "Sette prove per un buon logo",
+     [
+      "Rimpiccioliscilo come l’icona del browser",
+      "Stampalo solo in nero",
+      "Mettilo su uno sfondo scuro e poi su una foto",
+      "Guardalo tre secondi e disegnalo a memoria",
+      "Capovolgilo e controlla l’equilibrio",
+      "Mettilo accanto ai concorrenti",
+      "Guardalo dall’altra parte della stanza"
+     ],
+     "Se ne sbaglia una correggi la forma prima di toccare il colore"
+    ],
+    [
+     "SVG o PNG e quando usarli",
+     "L’SVG è fatto di linee e resta nitido su un timbro e su un cartellone. È quello che mandi in tipografia",
+     "Il PNG è un’immagine con sfondo trasparente. Usalo in post e documenti",
+     "Il file animato si apre in ogni browser e puoi metterlo sul tuo sito"
+    ],
+    [
+     "Quando basta un logo gratis",
+     "Basta per provare un’idea o aprire una piccola pagina",
+     "Lo strumento crea forme con delle regole e un altro può averne uno simile quindi è difficile da proteggere",
+     "Quando la gente inizia a pagarti serve un’identità che non ha nessun altro"
+    ],
+    [
+     "Il colore arriva per ultimo",
+     "Una forma debole si nasconde dietro un bel colore quindi parti in bianco e nero",
+     "Quando costruisco un marchio chiedo prima dei clienti",
+     "Poi disegno finché un’idea non vuole più andarsene e solo allora apro i colori"
+    ]
+   ],
+   "q": [
+    [
+     "Posso usare il logo per la mia attività?",
+     "Sì. È gratis per uso personale e commerciale. Controlla prima che nessuno nel tuo settore ne abbia uno simile"
+    ],
+    [
+     "C’è una filigrana?",
+     "No. Ricevi il logo pulito e non viene aggiunto nulla"
+    ],
+    [
+     "Funziona con accenti e altre scritture?",
+     "Sì. Le lettere sono salvate come forme e il logo è uguale su ogni dispositivo"
+    ]
+   ],
+   "x": {
+    "nm": "Il nome del tuo brand",
+    "more": "Mostrane altri",
+    "tests": "Il tuo logo in cinque posti",
+    "anim": "SVG animato",
+    "again": "Disegna di nuovo",
+    "hint": "I riquadri piccoli mostrano il logo nei suoi colori poi in nero poi in bianco poi invertito e infine grande come l’icona del browser"
+   }
+  },
+  "qr": {
+   "t": "QR code con logo gratis e senza scadenza",
+   "d": "Crea un QR code con logo al centro per link, WhatsApp o Wi-Fi. Controlla che si legga prima di scaricarlo in PNG, SVG o video. Gratis senza registrazione.",
+   "h": "Un QR code con il tuo logo che non scade mai",
+   "p": "Incolla il link o il numero WhatsApp qui sotto e aggiungi il logo. Lo strumento ti dice se il codice si legge ancora prima di scaricarlo. Il link è scritto dentro il codice stesso e quindi non ha scadenza",
+   "b": "Crea il codice",
+   "th": "Creatore di QR code",
+   "c": [
+    "Ogni quadratino porta un pezzo del tuo link",
+    "Il logo copre il centro e il codice ripara quello che manca",
+    "Mettilo in piano e lascia vuoto il bordo bianco",
+    "Un telefono lo legge e apre la tua pagina"
+   ],
+   "s": [
+    [
+     "Quanto può essere grande il logo?",
+     "Al livello più alto un QR code recupera circa il 30% dei suoi dati",
+     "Per questo si legge anche con un logo al centro",
+     "La barra dello strumento mostra quanto ne hai già usato",
+     "Resta nel verde e tieni il resto per graffi e poca luce"
+    ],
+    [
+     "Perché un QR code non si legge",
+     [
+      "Il colore è troppo chiaro quindi usa scuro su bianco",
+      "Manca il bordo quindi lascia quattro quadrati vuoti per lato",
+      "È troppo piccolo quindi parti da due centimetri di larghezza",
+      "Il link è troppo lungo e i quadrati diventano minuscoli",
+      "La superficie è curva o lucida"
+     ],
+     "Prova con due telefoni diversi prima di stampare"
+    ],
+    [
+     "Codici per WhatsApp e Wi-Fi",
+     "Per WhatsApp scrivi il numero con il prefisso del paese e un messaggio pronto",
+     "Il cliente lo inquadra e la chat si apre con il testo già scritto",
+     "Un codice Wi-Fi contiene anche la password quindi mettilo dove lo vedono solo i tuoi ospiti",
+     "Il mio codice WhatsApp è appeso al badge nella mia pagina iniziale"
+    ],
+    [
+     "Perché alcuni codici gratis smettono di funzionare",
+     "Alcuni siti mettono il loro link breve dentro il tuo codice",
+     "Quando quel link si ferma si ferma tutto quello che hai stampato",
+     "Qui il codice contiene il tuo link e nulla passa da me",
+     "Se il link può cambiare punta il codice a una pagina del tuo sito"
+    ]
+   ],
+   "q": [
+    [
+     "Il QR code scade?",
+     "No. Funziona finché la pagina collegata è online"
+    ],
+    [
+     "Conservi il mio link o il mio logo?",
+     "No. Il codice nasce nel tuo browser e non viene caricato nulla"
+    ],
+    [
+     "PNG o SVG per la stampa?",
+     "SVG perché resta nitido a ogni misura. Usa PNG per schermi e post"
+    ]
+   ],
+   "x": {
+    "link": "Link",
+    "phone": "Numero con prefisso del paese",
+    "msg": "Messaggio pronto (facoltativo)",
+    "ssid": "Nome della rete",
+    "pass": "Password",
+    "shape": "Forma",
+    "color": "Colore",
+    "logo": "Il tuo logo",
+    "size": "Misura del logo",
+    "video": "Video",
+    "again": "Rivedi",
+    "ok": "Si legge bene",
+    "much": "Il logo copre troppo. Rimpiccioliscilo",
+    "pale": "Questo colore è troppo chiaro per la lettura",
+    "long": "Il testo è troppo lungo. Accorcialo"
+   }
+  },
+  "adhan": {
+   "t": "Orari di preghiera nel calendario del telefono, gratis",
+   "d": "Orari di preghiera islamica per 30 giorni nella tua città in un file calendario gratis. E tre impostazioni se l’app dell’adhan non suona più.",
+   "h": "L’app dell’adhan non suona? Metti gli orari nel calendario",
+   "p": "L’app dell’adhan spesso tace perché il telefono la addormenta per risparmiare batteria. Consenti le notifiche e le sveglie esatte e togli i limiti alla batteria. Oppure scarica qui sotto i prossimi 30 giorni e lascia che ti avvisi il calendario",
+   "b": "Vedi gli orari",
+   "th": "Orari di preghiera per il calendario",
+   "c": [
+    "Il sole decide l’ora di ogni preghiera",
+    "Il telefono risparmia batteria e addormenta l’app",
+    "Apri tre impostazioni e si sveglia",
+    "O tieni gli orari nel calendario senza nessuna app"
+   ],
+   "s": [
+    [
+     "Perché l’app dell’adhan si ferma su Android",
+     "Ho creato Yabqa un’app gratuita per Corano e orari di preghiera e questa è la parte che i telefoni rendono difficile",
+     "Android limita le app che non apri da un po’",
+     "Da Android 14 un’app appena installata può aver bisogno del tuo permesso per suonare al minuto esatto",
+     "Alcune marche aggiungono un loro risparmio batteria"
+    ],
+    [
+     "Tre impostazioni che la riportano",
+     [
+      "Apri le informazioni dell’app e consenti le notifiche",
+      "Vai in Accesso speciale per le app poi Sveglie e promemoria e consenti l’app",
+      "Apri Batteria nelle informazioni dell’app e scegli Senza limitazioni"
+     ],
+     "I nomi cambiano un po’ da un telefono all’altro",
+     "Samsung e Xiaomi e Oppo e Huawei possono nascondere un altro interruttore e il sito Don't kill my app mostra dove"
+    ],
+    [
+     "Aggiungi gli orari al calendario",
+     [
+      "Scegli la città e il metodo della tua moschea",
+      "Scarica il file",
+      "Su iPhone aprilo e aggiungi tutti gli eventi a un nuovo calendario",
+      "Su Android apri Google Calendar da un computer poi Impostazioni poi Importa",
+      "Attiva le notifiche di quel calendario"
+     ],
+     "Il file copre 30 giorni quindi torna per i successivi"
+    ],
+    [
+     "Perché due app mostrano orari diversi",
+     "Fajr e Isha dipendono da quanto il sole è sotto l’orizzonte",
+     "Ogni autorità usa il suo angolo e la differenza può essere di molti minuti",
+     "Per Asr ci sono due opinioni e l’ora hanafita arriva più tardi",
+     "Se la tua moschea dice altro segui la tua moschea"
+    ]
+   ],
+   "q": [
+    [
+     "Il file fa sentire l’adhan?",
+     "No. Ti dà un normale promemoria con il nome della preghiera"
+    ],
+    [
+     "Conservi la mia posizione?",
+     "No. Gli orari sono calcolati sul tuo dispositivo e a me non arriva nulla"
+    ],
+    [
+     "E se viaggio?",
+     "Scarica il file della nuova città ed elimina il vecchio calendario"
+    ]
+   ],
+   "x": {
+    "city": "Città",
+    "mine": "Usa la mia posizione",
+    "method": "Metodo",
+    "asr": "Asr",
+    "asr1": "Standard",
+    "asr2": "Hanafita",
+    "when": "Avvisami",
+    "w0": "All’ora esatta",
+    "w5": "5 minuti prima",
+    "w10": "10 minuti prima",
+    "ics": "Scarica 30 giorni",
+    "hint": "Sono orari calcolati e possono variare di qualche minuto rispetto alla tua moschea",
+    "month": "Vedi tutti i 30 giorni",
+    "names": [
+     "Fajr",
+     "Alba",
+     "Dhuhr",
+     "Asr",
+     "Maghrib",
+     "Isha"
+    ],
+    "cal": "Orari di preghiera",
+    "no": "Posizione disattivata"
+   }
+  }
+ }
+}

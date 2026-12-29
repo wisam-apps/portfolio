@@ -1,0 +1,416 @@
+{
+ "ui": {
+  "skip": "Yazıya geç",
+  "logo": "Wisam",
+  "lang": "Dil seç",
+  "arts": "Yazılar",
+  "idxT": "Wisam Asim'den yazılar ve ücretsiz araçlar",
+  "idxD": "Tasarım, marka ve kod üzerine kısa yazılar. Her biri hareketle anlatır ve sana ücretsiz bir araç verir: logo, marka ismi, QR kod ve daha fazlası.",
+  "idxH": "Elin boş dönmeyeceğin yazılar",
+  "idxL": "Her yazı tek bir şeyi hareketle anlatır ve hemen kullanacağın ücretsiz bir araç verir",
+  "all": "Tüm yazılar",
+  "by": "Yazan Wisam Asim",
+  "date": "29 Aralık 2026",
+  "dl": "İndir",
+  "copied": "Kopyalandı",
+  "fields": [
+   "Kahve",
+   "Parfüm",
+   "Moda",
+   "Yemek",
+   "Güzellik",
+   "Teknoloji",
+   "Çocuk",
+   "Mağaza"
+  ],
+  "faq": "Kısa cevaplar",
+  "src": "Kaynaklar",
+  "more": "Sıradaki yazılar",
+  "ask": "Başka soruların mı var ya da benimle konuşmak mı istiyorsun?",
+  "go": "Sitemi aç",
+  "ga": "Ziyaretler <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a> ile sayılır"
+ },
+ "a": {
+  "fix": {
+   "t": "Arapça yazı ters mi çıkıyor? Ücretsiz düzelt",
+   "d": "Ters çıkan ya da harfleri ayrılan Arapça yazıyı yapıştır ve After Effects, Premiere, CapCut ve Word için doğru kopyala. İstersen şeffaf PNG olarak al.",
+   "h": "Arapça yazı ters mi çıkıyor? Burada düzelt",
+   "p": "Program harfleri soldan dizip birleştirmediğinde Arapça yazı bozulur. Orta Doğu dilleri desteğini aç ve harf aralığını sıfır yap. Programın Arapça desteklemiyorsa yazını aşağıya yapıştır ve hazır halini al",
+   "b": "Yazımı düzelt",
+   "th": "Arapça yazı düzeltici",
+   "c": [
+    "Program harfleri yanlış taraftan diziyor",
+    "Arapça sağdan başlar ve her harf yerine döner",
+    "Her harf şekil değiştirir ve yanındakine tutunur",
+    "Harf aralığı kelimeyi koparır o yüzden sıfırda bırak"
+   ],
+   "s": [
+    [
+     "Arapça harfler neden ayrı çıkıyor",
+     "Arapça harflerin çoğunun dört şekli var ve hangisinin geleceğine komşu harfler karar verir",
+     "Bunu bilmeyen program her harfi tek başına yazar ve soldan başlar",
+     "Kelime hâlâ orada ama kimse okuyamaz"
+    ],
+    [
+     "After Effects ve Premiere Pro'da nasıl düzelir",
+     [
+      "Tercihleri aç ve After Effects'te Type bölümüne ya da Premiere Pro'da Graphics bölümüne gir",
+      "Metin motoru olarak South Asian and Middle Eastern seç",
+      "Programı yeniden başlat ve yeni bir metin katmanı aç",
+      "Tracking değerini sıfır yap",
+      "Sıra hâlâ yanlışsa Reset Paragraph seçeneğine tıkla"
+     ],
+     "Yeni sürümlerde bu seçenek görünmeyebilir çünkü artık tek motor bütün yazıları destekliyor",
+     "Premiere Pro altyazılarının ayarı altyazı kanalının içinde ayrıca durur"
+    ],
+    [
+     "Word, CapCut ve diğerlerinde nasıl düzelir",
+     "Word'de yazmaya başlamadan önce sağdan sola paragraf düğmesine bas",
+     "CapCut ya da başka bir program satırı yine bozuyorsa araçtaki görseli kullan",
+     "Görsel net ve arka planı şeffaf yani videonun üstüne logo gibi koyarsın"
+    ],
+    [
+     "Okuyamasan bile Arapçayı kontrol et",
+     [
+      "Satır sağdan başlar",
+      "Kelimelerin çoğunda harfler birbirine değer",
+      "Nokta en solda durur",
+      "Sayılar yine soldan sağa okunur"
+     ],
+     "Arapça konuşuyorum ve hareketli grafik yapıyorum ve ilk baktığım dört şey bunlar"
+    ]
+   ],
+   "q": [
+    [
+     "Arapça yazım neden ters çıkıyor?",
+     "Program yazıyı soldan sağa okuyor ama Arapça sağdan sola gider. Orta Doğu dilleri desteğini aç ya da bu sayfadaki aracı kullan"
+    ],
+    [
+     "Önce hangi düğmeyi kullanayım?",
+     "Birleşik ve ters olanla başla. Programında yazı tersine dönerse sadece birleşik olanı kullan"
+    ],
+    [
+     "Görseli ücretli işte kullanabilir miyim?",
+     "Evet. Görsel Alexandria ve Almarai ile hazırlanır ve ikisi de açık lisanslı yazı tipi"
+    ]
+   ],
+   "x": {
+    "in": "Arapça yazını yapıştır",
+    "bad": "Bozuk programda böyle görünür",
+    "good": "Böyle görünmeli",
+    "m1": "Birleşik ve ters kopyala",
+    "m2": "Sadece birleşik kopyala",
+    "hint": "Kopyaladığın yazıyı sadece Arapçayı bozan programlarda kullan. Web sitesinde ve telefonda normal yaz çünkü arama motorları ve ekran okuyucular dönüştürülmüş harfleri iyi anlamaz",
+    "png": "Şeffaf görsel olarak al"
+   }
+  },
+  "name": {
+   "t": "Marka ismi bulma aracı: ücretsiz ve logolu",
+   "d": "Alanını seç ve dokuz marka ismi fikri al. Her isim logosuyla birlikte bir kartta gelir ve kartı ücretsiz indirirsin. Üyelik yok.",
+   "h": "Marka ismi bulma ve yanında hazır logo",
+   "p": "İyi bir marka ismi kısadır ve kolay söylenir ve senin alanında kimse onu kullanmaz. Aşağıdan alanını seç ve her seferinde dokuz isim al. Her isim ücretsiz indireceğin bir kartta logosuyla gelir",
+   "b": "Bana isim ver",
+   "th": "Marka ismi bulucu",
+   "c": [
+    "Her şey ulaşmak istediğin insanlarla başlar",
+    "Sesler buluşur ve sonunda bir kelime yerine oturur",
+    "Yüksek sesle söyle ve dinle",
+    "Sonra boşta mı diye bak ve onu senin yap"
+   ],
+   "s": [
+    [
+     "Bir marka ismini akılda tutan ne",
+     "İki ya da üç hece yeter",
+     "Bir kere duyan onu yazabilmeli",
+     "Her şeyi anlatmayan isim sana büyüyecek yer bırakır",
+     "Benim mağazamın adı Wamory. Annelere ve bebeklere satış yapıyor ve isim bunu hiç söylemek zorunda kalmadı"
+    ],
+    [
+     "İsme âşık olmadan önce onu dene",
+     [
+      "Telefonda söyle ve karşındakinden yazmasını iste",
+      "Küçük harfle ve boşluksuz yaz ve bir daha oku",
+      "Müşterilerinin dillerinde ne demek olduğunu sor",
+      "Tek renkte ve uygulama simgesi kadar küçükken bak"
+     ]
+    ],
+    [
+     "Marka ismi alınmış mı nasıl anlarsın",
+     [
+      "İsmi tırnak içinde Google'da ara",
+      "WIPO Global Brand Database içinde ara",
+      "Kendi ülkendeki marka sicilinde ara",
+      "Alan adına ve sosyal medya hesaplarına aynı gün bak"
+     ],
+     "Araç sesleri karıştırır yani çıkan isim zaten birinin olabilir",
+     "Önce kontrol et sonra bastır"
+    ],
+    [
+     "Müşterilerin iki dil konuşuyorsa",
+     "İsmi iki alfabeyle yaz ve insanlara okut",
+     "Arapçada P ve V için harf yok o yüzden söylenirken ses değişir",
+     "İki dilde aynı duyulan ismi elinden bırakma"
+    ]
+   ],
+   "q": [
+    [
+     "İsim bulma aracı ücretsiz mi?",
+     "Evet. Hesap ve sınır yok ve bütün kartları indirebilirsin"
+    ],
+    [
+     "Buradan aldığım ismi tescil ettirebilir miyim?",
+     "Ülkende ve alanında kimsenin olmadığını gördükten sonra başvurabilirsin. Araç senin yerine marka kontrolü yapmaz"
+    ],
+    [
+     "Marka ismi ne kadar uzun olmalı?",
+     "İki ya da üç hece. Küçük simgeye sığar ve insanlar onu yanlışsız tekrar eder"
+    ]
+   ],
+   "x": {
+    "field": "Ne satıyorsun?",
+    "word": "Sevdiğin bir kelime (isteğe bağlı)",
+    "go": "Yeni isimler",
+    "logo": "Logosunu yap",
+    "find": "Alınmış mı?"
+   }
+  },
+  "logo": {
+   "t": "Ücretsiz logo yapma: üyeliksiz SVG ve PNG indir",
+   "d": "İsmini yaz ve logonun kendini çizmesini izle. SVG, şeffaf PNG ya da hareketli logo olarak indir. Ücretsiz, üyeliksiz ve filigransız.",
+   "h": "Ücretsiz logo yap ve kendini çizmesini izle",
+   "p": "Aşağıya ismini yaz ve sevdiğin logoyu seç. SVG ya da şeffaf PNG olarak ya da kendini çizen logo olarak indir. Ücretsiz ve üyelik ya da filigran yok",
+   "b": "Logomu yap",
+   "th": "Logo yapma aracı",
+   "c": [
+    "Her logo bir ızgarada başlar",
+    "Şekil dolar ve renk en son gelir",
+    "Sonra her boyda ve her renkte yaşaması gerekir",
+    "Tabelada ve bardakta ve telefonda da iyi durmalı"
+   ],
+   "s": [
+    [
+     "İyi bir logo için yedi test",
+     [
+      "Tarayıcı simgesi kadar küçült",
+      "Sadece siyahla bastır",
+      "Koyu zemine koy sonra bir fotoğrafın üstüne koy",
+      "Üç saniye bak ve ezberden çiz",
+      "Ters çevir ve dengesine bak",
+      "Rakiplerinin yanına koy",
+      "Odanın öbür ucundan bak"
+     ],
+     "Birinden kalırsa renge dokunmadan önce şekli düzelt"
+    ],
+    [
+     "SVG mi PNG mi ve hangisi ne zaman",
+     "SVG çizgilerden oluşur ve kaşede de billboardda da net kalır. Matbaaya bunu gönderirsin",
+     "PNG arka planı şeffaf bir görseldir. Paylaşımlarda ve belgelerde kullan",
+     "Hareketli dosya her tarayıcıda açılır ve sitene koyabilirsin"
+    ],
+    [
+     "Ücretsiz logo ne zaman yeter",
+     "Bir fikri denemek ya da küçük bir sayfa açmak için yeter",
+     "Araç şekilleri kurallarla kurar yani başkasına benzeri çıkabilir ve bu yüzden korumak zordur",
+     "İnsanlar sana para ödemeye başladığında kimsede olmayan bir kimliğin zamanı gelmiştir"
+    ],
+    [
+     "Renk en son gelir",
+     "Zayıf şekil güzel rengin arkasına saklanır o yüzden siyah beyaz başla",
+     "Bir marka kurarken önce müşterileri sorarım",
+     "Sonra bir fikir gitmemekte direnene kadar çizerim ve renkleri ancak o zaman açarım"
+    ]
+   ],
+   "q": [
+    [
+     "Logoyu işimde kullanabilir miyim?",
+     "Evet. Kişisel ve ticari kullanım ücretsiz. Önce alanında benzeri olan var mı diye bak"
+    ],
+    [
+     "Üstünde filigran var mı?",
+     "Hayır. Logoyu temiz alırsın ve hiçbir şey eklenmez"
+    ],
+    [
+     "Türkçe harfler ve başka alfabeler çalışır mı?",
+     "Evet. Harfler şekil olarak kaydedilir ve logo her cihazda aynı görünür"
+    ]
+   ],
+   "x": {
+    "nm": "Markanın adı",
+    "more": "Daha fazla göster",
+    "tests": "Logon beş yerde",
+    "anim": "Hareketli SVG",
+    "again": "Yeniden çiz",
+    "hint": "Küçük kutular logonu kendi renklerinde sonra siyah sonra beyaz sonra ters renkte ve en son tarayıcı simgesi boyunda gösterir"
+   }
+  },
+  "qr": {
+   "t": "Logolu QR kod oluşturma: ücretsiz ve süresiz",
+   "d": "Link, WhatsApp ya da Wi-Fi için ortası logolu QR kod oluştur. İndirmeden önce okunup okunmadığını gör. PNG, SVG ya da video. Ücretsiz ve üyeliksiz.",
+   "h": "Logonla süresi hiç dolmayan QR kod",
+   "p": "Linkini ya da WhatsApp numaranı aşağıya yapıştır ve logonu ekle. Araç indirmeden önce kodun hâlâ okunup okunmadığını söyler. Linkin kodun kendi içinde yazılı ve bu yüzden son kullanma tarihi yok",
+   "b": "Kodumu oluştur",
+   "th": "QR kod oluşturucu",
+   "c": [
+    "Her küçük kare linkinin bir parçasını taşır",
+    "Logo ortayı kapatır ve kod eksik kalanı onarır",
+    "Düz koy ve beyaz kenarı boş bırak",
+    "Telefon okur ve sayfanı açar"
+   ],
+   "s": [
+    [
+     "Logo ne kadar büyük olabilir?",
+     "En yüksek seviyede QR kod verisinin yaklaşık %30'unu geri getirebilir",
+     "Ortasında logo varken de bu sayede okunur",
+     "Araçtaki çubuk bunun ne kadarını harcadığını gösterir",
+     "Yeşilde kal ve gerisini çiziklere ve kötü ışığa sakla"
+    ],
+    [
+     "QR kod neden okunmaz",
+     [
+      "Renk çok açık o yüzden beyaz üstüne koyu kullan",
+      "Kenar yok o yüzden her yanda dört boş kare bırak",
+      "Baskı çok küçük o yüzden en az iki santimetre genişlik ver",
+      "Link çok uzun ve kareler minicik kalıyor",
+      "Yüzey eğri ya da parlak"
+     ],
+     "Bastırmadan önce iki farklı telefonla okut"
+    ],
+    [
+     "WhatsApp ve Wi-Fi için kodlar",
+     "WhatsApp için ülke koduyla numaranı ve hazır bir mesaj yaz",
+     "Müşterin okutur ve sohbet yazılmış mesajla açılır",
+     "Wi-Fi kodu şifreyi de taşır o yüzden sadece misafirlerinin göreceği yere as",
+     "Benim WhatsApp kodum ana sayfamdaki yaka kartında asılı"
+    ],
+    [
+     "Bazı ücretsiz kodlar neden durur",
+     "Bazı siteler koduna kendi kısa linkini koyar",
+     "O link kapanınca bastırdığın her şey de kapanır",
+     "Burada kod senin linkini taşır ve hiçbir şey benden geçmez",
+     "Linkin değişebilirse kodu kendi sitendeki bir sayfaya yönlendir"
+    ]
+   ],
+   "q": [
+    [
+     "QR kodun süresi dolar mı?",
+     "Hayır. Açtığı sayfa yayında olduğu sürece çalışır"
+    ],
+    [
+     "Linkimi ya da logomu saklıyor musun?",
+     "Hayır. Kod tarayıcında oluşur ve hiçbir şey yüklenmez"
+    ],
+    [
+     "Baskı için PNG mi SVG mi?",
+     "SVG çünkü her boyda net kalır. PNG ekranlar ve paylaşımlar için"
+    ]
+   ],
+   "x": {
+    "link": "Link",
+    "phone": "Ülke koduyla numara",
+    "msg": "Hazır mesaj (isteğe bağlı)",
+    "ssid": "Ağın adı",
+    "pass": "Şifre",
+    "shape": "Şekil",
+    "color": "Renk",
+    "logo": "Logon",
+    "size": "Logo boyu",
+    "video": "Video",
+    "again": "Yeniden oynat",
+    "ok": "Rahat okunur",
+    "much": "Logo çok yer kaplıyor. Küçült",
+    "pale": "Bu renk okunmak için çok açık",
+    "long": "Bu yazı çok uzun. Kısalt"
+   }
+  },
+  "adhan": {
+   "t": "Ezan vakti takvimi: 30 gün telefonunda, ücretsiz",
+   "d": "Şehrinin 30 günlük ezan vakitlerini ücretsiz takvim dosyası olarak indir. Ezan uygulaması çalmıyorsa düzelten üç ayar da burada.",
+   "h": "Ezan uygulaması çalmıyor mu? Vakitleri takvimine ekle",
+   "p": "Ezan uygulaması çoğu zaman telefon pil için onu uyuttuğunda susar. Bildirimlere ve tam zamanlı alarmlara izin ver ve pili kısıtlamasız yap. Ya da aşağıdan önümüzdeki 30 günü indir ve takvimin sana hatırlatsın",
+   "b": "Vakitleri göster",
+   "th": "Takvimin için ezan vakitleri",
+   "c": [
+    "Her namazın vaktini güneş belirler",
+    "Telefon pili korur ve uygulamayı uyutur",
+    "Üç ayarı aç ve uygulama uyanır",
+    "Ya da vakitleri uygulama olmadan takviminde tut"
+   ],
+   "s": [
+    [
+     "Ezan uygulaması Android'de neden susar",
+     "Kur'an ve namaz vakitleri için ücretsiz Yabqa uygulamasını yaptım ve telefonların en zorlaştırdığı yer burası",
+     "Android bir süredir açmadığın uygulamaları kısar",
+     "Android 14'ten beri yeni kurulan bir uygulama dakikasında çalmak için iznini isteyebilir",
+     "Bazı markalar üstüne kendi pil tasarrufunu da ekler"
+    ],
+    [
+     "Uygulamayı geri getiren üç ayar",
+     [
+      "Uygulama bilgilerini aç ve bildirimlere izin ver",
+      "Özel uygulama erişimi sonra Alarmlar ve hatırlatıcılar bölümüne git ve uygulamaya izin ver",
+      "Uygulama bilgilerinde Pil bölümünü aç ve Kısıtlanmamış seç"
+     ],
+     "İsimler telefona göre biraz değişir",
+     "Samsung ve Xiaomi ve Oppo ve Huawei bir düğme daha saklayabilir ve Don't kill my app sitesi yerini gösterir"
+    ],
+    [
+     "Vakitleri takvimine ekle",
+     [
+      "Şehrini ve camiinin uyduğu yöntemi seç",
+      "Dosyayı indir",
+      "iPhone'da dosyayı aç ve hepsini yeni bir takvime ekle",
+      "Android'de Google Takvim'i bilgisayarda aç sonra Ayarlar ve İçe aktar",
+      "O takvimin bildirimlerini aç"
+     ],
+     "Dosya 30 gün yeter sonra yenisi için buraya dön"
+    ],
+    [
+     "İki uygulama neden farklı vakit gösterir",
+     "İmsak ve yatsı güneşin ufkun ne kadar altında olduğuna bağlı",
+     "Her kurum kendi açısını kullanır ve fark dakikalarca olabilir",
+     "İkindi için iki görüş var ve Hanefi asr-ı sani vakti daha geç gelir",
+     "Camiin farklı bir vakit söylüyorsa camiine uy"
+    ]
+   ],
+   "q": [
+    [
+     "Dosya ezan okur mu?",
+     "Hayır. Namazın adıyla normal bir takvim hatırlatması verir"
+    ],
+    [
+     "Konumumu saklıyor musun?",
+     "Hayır. Vakitler cihazında hesaplanır ve bana hiçbir şey gelmez"
+    ],
+    [
+     "Seyahate çıkarsam ne yapayım?",
+     "Yeni şehir için dosya indir ve eski takvimi sil"
+    ]
+   ],
+   "x": {
+    "city": "Şehir",
+    "mine": "Konumumu kullan",
+    "method": "Yöntem",
+    "asr": "İkindi",
+    "asr1": "Standart",
+    "asr2": "Hanefi",
+    "when": "Hatırlat",
+    "w0": "Tam vaktinde",
+    "w5": "5 dakika önce",
+    "w10": "10 dakika önce",
+    "ics": "30 günü indir",
+    "hint": "Bu vakitler hesaplanmıştır ve camiinden birkaç dakika farklı olabilir",
+    "month": "30 günün hepsini gör",
+    "names": [
+     "İmsak",
+     "Güneş",
+     "Öğle",
+     "İkindi",
+     "Akşam",
+     "Yatsı"
+    ],
+    "cal": "Ezan vakitleri",
+    "no": "Konum kapalı"
+   }
+  }
+ }
+}
