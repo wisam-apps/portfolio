@@ -1,5 +1,5 @@
 // Page: the network gets a third of a second, then the saved copy answers. Everything else: saved copy first, refreshed behind.
-const NAME = 'wisam-w1229c1';
+const NAME = 'wisam-w1229d1';
 const save = (req, res) => { if (res.ok || res.type === 'opaque') { const c = res.clone(); caches.open(NAME).then(x => x.put(req, c)); } return res; };
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(x => x !== NAME).map(x => caches.delete(x)))).then(() => self.clients.claim())));
