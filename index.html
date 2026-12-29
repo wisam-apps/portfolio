@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <script>
-(r=>{r.classList.add('js');let l=new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
+(r=>{r.classList.add('js');let b=r.lang!=='en';window.BASE=b?'../':'';let l=b?r.lang:new URLSearchParams(location.search).get('lang');try{l=l||localStorage.getItem('lang')}catch(e){}
 window.LG=/^(ar|de|es|fr|it|ja|ms|nl|no|pt|ru|sv|tr|zh)$/.test(l)?l:'en';
-if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500);window.LP=fetch('i18n/'+LG+'.json?w1228d1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
+if(LG!=='en'){if(!b){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),1500)}window.LP=fetch(BASE+'i18n/'+LG+'.json?w1229a1').then(x=>x.json()).catch(()=>null)}})(document.documentElement)
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title data-i18n="title">Wisam Asim | Brand manager, motion designer and developer</title>
@@ -13,23 +13,36 @@ if(LG!=='en'){r.classList.add('hold');setTimeout(()=>r.classList.remove('hold'),
 <meta name="theme-color" content="#5d5d66">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230d0d0d'/%3E%3Cpath d='M12 18h8l5 22 6-22h6l6 22 5-22h8l-9 30h-8l-5-19-5 19h-8z' fill='%23d4ff3f'/%3E%3C/svg%3E">
 <link rel="preload" as="image" href="img/me-cut.webp" fetchpriority="high">
-<script src="app.js?w1228d1" defer></script>
+<script src="app.js?w1229a1" defer></script>
+<!--seo-->
+<link rel="canonical" href="https://wisam-apps.github.io/portfolio/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Wisam Asim">
+<meta property="og:title" content="Wisam Asim | Brand manager, motion designer and developer">
+<meta property="og:description" content="I build brands, make them move and write the code behind them. Founder of Wamory, maker of the Yabqa app, marketing lead at KUN Academy. Open to work anywhere.">
+<meta property="og:url" content="https://wisam-apps.github.io/portfolio/">
+<meta property="og:image" content="https://wisam-apps.github.io/portfolio/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="alternate" hreflang="en" href="https://wisam-apps.github.io/portfolio/">
-<link rel="alternate" hreflang="ar" href="https://wisam-apps.github.io/portfolio/?lang=ar">
-<link rel="alternate" hreflang="de" href="https://wisam-apps.github.io/portfolio/?lang=de">
-<link rel="alternate" hreflang="es" href="https://wisam-apps.github.io/portfolio/?lang=es">
-<link rel="alternate" hreflang="fr" href="https://wisam-apps.github.io/portfolio/?lang=fr">
-<link rel="alternate" hreflang="it" href="https://wisam-apps.github.io/portfolio/?lang=it">
-<link rel="alternate" hreflang="ja" href="https://wisam-apps.github.io/portfolio/?lang=ja">
-<link rel="alternate" hreflang="ms" href="https://wisam-apps.github.io/portfolio/?lang=ms">
-<link rel="alternate" hreflang="nl" href="https://wisam-apps.github.io/portfolio/?lang=nl">
-<link rel="alternate" hreflang="no" href="https://wisam-apps.github.io/portfolio/?lang=no">
-<link rel="alternate" hreflang="pt" href="https://wisam-apps.github.io/portfolio/?lang=pt">
-<link rel="alternate" hreflang="ru" href="https://wisam-apps.github.io/portfolio/?lang=ru">
-<link rel="alternate" hreflang="sv" href="https://wisam-apps.github.io/portfolio/?lang=sv">
-<link rel="alternate" hreflang="tr" href="https://wisam-apps.github.io/portfolio/?lang=tr">
-<link rel="alternate" hreflang="zh" href="https://wisam-apps.github.io/portfolio/?lang=zh">
+<link rel="alternate" hreflang="ar" href="https://wisam-apps.github.io/portfolio/ar/">
+<link rel="alternate" hreflang="de" href="https://wisam-apps.github.io/portfolio/de/">
+<link rel="alternate" hreflang="es" href="https://wisam-apps.github.io/portfolio/es/">
+<link rel="alternate" hreflang="fr" href="https://wisam-apps.github.io/portfolio/fr/">
+<link rel="alternate" hreflang="it" href="https://wisam-apps.github.io/portfolio/it/">
+<link rel="alternate" hreflang="ja" href="https://wisam-apps.github.io/portfolio/ja/">
+<link rel="alternate" hreflang="ms" href="https://wisam-apps.github.io/portfolio/ms/">
+<link rel="alternate" hreflang="nl" href="https://wisam-apps.github.io/portfolio/nl/">
+<link rel="alternate" hreflang="no" href="https://wisam-apps.github.io/portfolio/no/">
+<link rel="alternate" hreflang="pt" href="https://wisam-apps.github.io/portfolio/pt/">
+<link rel="alternate" hreflang="ru" href="https://wisam-apps.github.io/portfolio/ru/">
+<link rel="alternate" hreflang="sv" href="https://wisam-apps.github.io/portfolio/sv/">
+<link rel="alternate" hreflang="tr" href="https://wisam-apps.github.io/portfolio/tr/">
+<link rel="alternate" hreflang="zh" href="https://wisam-apps.github.io/portfolio/zh/">
 <link rel="alternate" hreflang="x-default" href="https://wisam-apps.github.io/portfolio/">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"ProfilePage","@id":"https://wisam-apps.github.io/portfolio/","url":"https://wisam-apps.github.io/portfolio/","name":"Wisam Asim | Brand manager, motion designer and developer","description":"I build brands, make them move and write the code behind them. Founder of Wamory, maker of the Yabqa app, marketing lead at KUN Academy. Open to work anywhere.","inLanguage":"en","mainEntity":{"@id":"https://wisam-apps.github.io/portfolio/#wisam"},"isPartOf":{"@id":"https://wisam-apps.github.io/portfolio/#site"}},{"@type":"WebSite","@id":"https://wisam-apps.github.io/portfolio/#site","url":"https://wisam-apps.github.io/portfolio/","name":"Wisam Asim","alternateName":"وسام عاصم","publisher":{"@id":"https://wisam-apps.github.io/portfolio/#wisam"}},{"@type":"Person","@id":"https://wisam-apps.github.io/portfolio/#wisam","name":"Wisam Asim","givenName":"Wisam","familyName":"Asim","alternateName":["وسام عاصم","Wesam Asim"],"url":"https://wisam-apps.github.io/portfolio/","image":"https://wisam-apps.github.io/portfolio/img/og.jpg","jobTitle":"Brand manager, motion designer and developer","description":"Wisam Asim is a brand manager, motion designer and developer with more than 10 years in design and marketing. Founder of Wamory, maker of the Yabqa app and marketing lead at KUN Academy in the UAE","worksFor":{"@type":"Organization","name":"KUN Academy"},"knowsLanguage":["ar","en"],"knowsAbout":["Branding","Motion and code","Websites","Apps","Launch and growth"],"sameAs":["https://www.linkedin.com/in/wisam-asim-647594336","https://github.com/wisam-apps","https://www.instagram.com/wisam_app7/","https://www.facebook.com/wisam.app7"]},{"@type":"Organization","name":"Wamory","alternateName":"واموري","url":"https://wamory.com","founder":{"@id":"https://wisam-apps.github.io/portfolio/#wisam"}},{"@type":"MobileApplication","name":"Yabqa","alternateName":"يبقى","url":"https://wisam-apps.github.io/yabqa/","operatingSystem":"Android","applicationCategory":"LifestyleApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@id":"https://wisam-apps.github.io/portfolio/#wisam"}},{"@type":"FAQPage","@id":"https://wisam-apps.github.io/portfolio/#faq","inLanguage":"en","mainEntity":[{"@type":"Question","name":"Who is Wisam Asim?","acceptedAnswer":{"@type":"Answer","text":"Wisam Asim is a brand manager, motion designer and developer with more than 10 years in design and marketing. Founder of Wamory, maker of the Yabqa app and marketing lead at KUN Academy in the UAE"}},{"@type":"Question","name":"What can Wisam do for my business?","acceptedAnswer":{"@type":"Answer","text":"Brand identity, motion graphics, websites, apps and campaigns on Meta, Google and TikTok. I do all of it myself, from the first idea to reading the numbers"}},{"@type":"Question","name":"Which brands has Wisam worked with?","acceptedAnswer":{"@type":"Answer","text":"KUN Academy, Focus Academy, Almasa Environmental, Noir, Toptal, Slovenka, Det Hanseatiske Hotell in Norway and more"}},{"@type":"Question","name":"Is Wisam open to jobs and freelance work?","acceptedAnswer":{"@type":"Answer","text":"Yes. I am looking for a brand or marketing role in any country and I am ready to relocate with visa sponsorship. Freelance projects are welcome too"}},{"@type":"Question","name":"How do I reach Wisam?","acceptedAnswer":{"@type":"Answer","text":"On WhatsApp at +971 50 883 5020 or by email at wesamasim09@gmail.com, in Arabic or English. I usually reply the same day"}}]}]}</script>
+<!--/seo-->
 <style>
 @font-face{font-family:Archivo;font-weight:400 900;font-stretch:70% 125%;font-display:swap;src:url(font/archivo.woff2) format('woff2');unicode-range:U+20-7E,U+A0,U+A9,U+B0,U+B7,U+D7,U+2013-2014,U+2018-2019,U+201C-201D,U+2022,U+2026}
 @font-face{font-family:Archivo;font-weight:400 900;font-stretch:70% 125%;font-display:swap;src:url(font/archivo-x.woff2) format('woff2');unicode-range:U+A1-A8,U+AA-AF,U+B1-B6,U+B8-D6,U+D8-17F,U+2C6,U+2DA,U+2DC,U+20AC,U+2122,U+1E9E}
@@ -330,6 +343,13 @@ html[lang=ar] .edu h3{font-size:1.45rem}
 .edu ul{margin:12px 0 0;padding:0;list-style:none}
 .edu li{padding:10px 0;border-bottom:1px solid var(--cream-2)}
 .edu li:last-child{border:0}
+.faq{margin-top:clamp(30px,5vw,50px);max-width:900px}
+.faq details{border-top:1px solid #cfc9bb}
+.faq summary{cursor:pointer;padding:20px 0;font-weight:700;font-size:clamp(1.1rem,1.8vw,1.35rem);list-style:none;display:flex;justify-content:space-between;gap:20px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-weight:500;flex:none;transition:rotate .3s}
+.faq [open] summary::after{rotate:45deg}
+.faq p{padding:0 0 24px;max-width:62ch;color:var(--muted-cream)}
 
 /* contact */
 .contact{background:var(--lime);color:var(--ink);overflow:hidden}
@@ -751,7 +771,7 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
     <button class="lang" id="lang" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="langs" aria-label="Choose a language" data-i18n-aria="langL"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.2" ry="9.5"/><path d="M2.5 12h19"/></svg><span id="langC">EN</span></button>
   </div>
 </header>
-<nav class="langs" id="langs" aria-label="Choose a language" data-i18n-aria="langL"><a href="?lang=en" lang="en" data-l="en">English</a><a href="?lang=ar" lang="ar" data-l="ar">العربية</a><a href="?lang=de" lang="de" data-l="de">Deutsch</a><a href="?lang=es" lang="es" data-l="es">Español</a><a href="?lang=fr" lang="fr" data-l="fr">Français</a><a href="?lang=ms" lang="ms" data-l="ms">Bahasa Melayu</a><a href="?lang=nl" lang="nl" data-l="nl">Nederlands</a><a href="?lang=pt" lang="pt" data-l="pt">Português</a><a href="?lang=tr" lang="tr" data-l="tr">Türkçe</a><a href="?lang=it" lang="it" data-l="it">Italiano</a><a href="?lang=no" lang="no" data-l="no">Norsk</a><a href="?lang=sv" lang="sv" data-l="sv">Svenska</a><a href="?lang=ja" lang="ja" data-l="ja">日本語</a><a href="?lang=ru" lang="ru" data-l="ru">Русский</a><a href="?lang=zh" lang="zh" data-l="zh">中文</a></nav>
+<nav class="langs" id="langs" aria-label="Choose a language" data-i18n-aria="langL"><a href="./" lang="en" data-l="en">English</a><a href="ar/" lang="ar" data-l="ar">العربية</a><a href="de/" lang="de" data-l="de">Deutsch</a><a href="es/" lang="es" data-l="es">Español</a><a href="fr/" lang="fr" data-l="fr">Français</a><a href="ms/" lang="ms" data-l="ms">Bahasa Melayu</a><a href="nl/" lang="nl" data-l="nl">Nederlands</a><a href="pt/" lang="pt" data-l="pt">Português</a><a href="tr/" lang="tr" data-l="tr">Türkçe</a><a href="it/" lang="it" data-l="it">Italiano</a><a href="no/" lang="no" data-l="no">Norsk</a><a href="sv/" lang="sv" data-l="sv">Svenska</a><a href="ja/" lang="ja" data-l="ja">日本語</a><a href="ru/" lang="ru" data-l="ru">Русский</a><a href="zh/" lang="zh" data-l="zh">中文</a></nav>
 
 <main id="main">
 
@@ -1053,6 +1073,19 @@ html[lang=ar] .sl h3{font-size:1.9rem;line-height:1.4}
       <div class="pk rv" style="--c:var(--rose);--f:#2b1d1a;grid-column:1/-1"><h3 data-i18n="pkm">Launch and growth</h3><div class="chips"><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm0">Launch campaign</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm1">Ads on Meta, Google and TikTok</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm2">Content calendar</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm3">Posters and videos</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm4">Email and WhatsApp messages</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm5">Smart replies for customers</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm6">Monthly reports</span></button><button type="button" class="pick" aria-pressed="false"><i aria-hidden="true"></i><span data-i18n="pkm7">Donor and impact reports</span></button></div></div>
     </div>
     <div class="sum" id="sum"><div><b id="sumN" aria-live="polite"></b><span id="sumL"></span></div><a class="btn lime mag" id="sumGo" href="https://wa.me/971508835020"><span data-i18n="pkGo">Send my list on WhatsApp</span></a></div>
+  </div>
+</section>
+
+<section class="cream pad cv" id="faq" style="padding-top:0">
+  <div class="wrap">
+    <h2 class="big rv" data-i18n="qH">Questions people ask me</h2>
+    <div class="faq rv">
+      <details open><summary data-i18n="q1">Who is Wisam Asim?</summary><p data-i18n="a1">Wisam Asim is a brand manager, motion designer and developer with more than 10 years in design and marketing. Founder of Wamory, maker of the Yabqa app and marketing lead at KUN Academy in the UAE</p></details>
+      <details><summary data-i18n="q2">What can Wisam do for my business?</summary><p data-i18n="a2">Brand identity, motion graphics, websites, apps and campaigns on Meta, Google and TikTok. I do all of it myself, from the first idea to reading the numbers</p></details>
+      <details><summary data-i18n="q3">Which brands has Wisam worked with?</summary><p data-i18n="a3">KUN Academy, Focus Academy, Almasa Environmental, Noir, Toptal, Slovenka, Det Hanseatiske Hotell in Norway and more</p></details>
+      <details><summary data-i18n="q4">Is Wisam open to jobs and freelance work?</summary><p data-i18n="a4">Yes. I am looking for a brand or marketing role in any country and I am ready to relocate with visa sponsorship. Freelance projects are welcome too</p></details>
+      <details><summary data-i18n="q5">How do I reach Wisam?</summary><p data-i18n="a5">On WhatsApp at +971 50 883 5020 or by email at wesamasim09@gmail.com, in Arabic or English. I usually reply the same day</p></details>
+    </div>
   </div>
 </section>
 

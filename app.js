@@ -25,7 +25,7 @@ function splitHeads(){
 /* statement is split into words, never letters, so Arabic stays joined */
 function splitWords(){const s=$('#stmt'); [...s.children].forEach(l=>{l.innerHTML=l.textContent.trim().split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(' ');});}
 
-async function getLang(l){ if(!(l in DICT)) DICT[l]=await (l===LG&&window.LP||fetch('i18n/'+l+'.json?w1228d1').then(r=>r.json())); if(!DICT[l]&&l!=='en'){delete DICT[l]; throw 0;} return DICT[l]; }
+async function getLang(l){ if(!(l in DICT)) DICT[l]=await (l===LG&&window.LP||fetch(BASE+'i18n/'+l+'.json?w1229a1').then(r=>r.json())); if(!DICT[l]&&l!=='en'){delete DICT[l]; throw 0;} return DICT[l]; }
 
 function setLang(lang,dict){
   const ar=lang==='ar'; T=dict;
@@ -107,7 +107,7 @@ let studio;
   const start=()=>{ if(on&&w){cancelAnimationFrame(id); last=performance.now(); todo=2; id=requestAnimationFrame(frame);} };
   new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting; if(!on)document.body.classList.remove('in-world'); start();}).observe(pin); addEventListener('resize',()=>{if(w)fit();}); cv.addEventListener('webglcontextlost',fail);
   /* its code waits in the background once the page is open, and the studio is built with the first scroll */
-  let went; const lib=()=>import(new URL('brand.js?w1228d1',document.baseURI).href), begin=()=>{ if(went)return; went=1; removeEventListener('scroll',begin); near2.disconnect();
+  let went; const lib=()=>import(new URL(BASE+'brand.js?w1229a1',document.baseURI).href), begin=()=>{ if(went)return; went=1; removeEventListener('scroll',begin); near2.disconnect();
     lib().then(async x=>{ m=x; await document.fonts.load('900 expanded 40px Archivo').catch(()=>{}); const b=await x.brand(cv,{phone,latin:'Archivo,sans-serif',arabic:'Alexandria,"Segoe UI",Tahoma,sans-serif'}); w=b; await again(); fit(); build.classList.add('ready'); start(); }).catch(fail); }, near2=new IntersectionObserver(e=>{ if(e.some(x=>x.isIntersecting)) begin(); });
   near2.observe(build); addEventListener('scroll',begin,{passive:true}); if(!navigator.connection?.saveData) addEventListener('load',()=>setTimeout(()=>lib().catch(()=>{}),3500));
 }
@@ -222,7 +222,7 @@ let pushY=scrollY; if(!reduce) addEventListener('scroll',()=>{const d=scrollY-pu
 /* pencil sketch: the pointer paints the real picture, then it fades back to pencil */
 { const fig=$('#sketch'), cv=fig.querySelector('canvas'), g=cv.getContext('2d'), mk=document.createElement('canvas'), k=mk.getContext('2d'), W=720, H=725; mk.width=W/4; mk.height=H/4;
   const pic=document.createElement('canvas'), pg=pic.getContext('2d'); pic.width=W; pic.height=H;
-  const old=new Image(), ready=new Promise(ok=>new IntersectionObserver((e,o)=>{if(e.some(v=>v.isIntersecting)){o.disconnect(); old.src='img/me-old-cut.webp'; old.decode().then(ok,()=>{});}},{rootMargin:'80% 0px'}).observe(fig)).then(()=>{ pg.fillStyle='#d4ff3f';pg.fillRect(0,0,W,H); pg.fillStyle='#4d2cf0';pg.beginPath();pg.arc(W/2,H*.44,H*.37,0,7);pg.fill(); pg.drawImage(old,0,0,W,H); if(reduce)g.drawImage(pic,0,0); });
+  const old=new Image(), ready=new Promise(ok=>new IntersectionObserver((e,o)=>{if(e.some(v=>v.isIntersecting)){o.disconnect(); old.src=BASE+'img/me-old-cut.webp'; old.decode().then(ok,()=>{});}},{rootMargin:'80% 0px'}).observe(fig)).then(()=>{ pg.fillStyle='#d4ff3f';pg.fillRect(0,0,W,H); pg.fillStyle='#4d2cf0';pg.beginPath();pg.arc(W/2,H*.44,H*.37,0,7);pg.fill(); pg.drawImage(old,0,0,W,H); if(reduce)g.drawImage(pic,0,0); });
   let x=W/2,y=H*.35,tx=x,ty=y,t=0,idle=9;
   const go=e=>{const r=cv.getBoundingClientRect(); tx=(e.clientX-r.left)/r.width*W; ty=(e.clientY-r.top)/r.height*H; idle=0;};
   fig.addEventListener('pointermove',go); fig.addEventListener('pointerdown',go);
@@ -322,6 +322,7 @@ document.addEventListener('click',e=>{if(!langs.contains(e.target)) openLangs(fa
 addEventListener('keydown',e=>{if(e.key==='Escape'&&langs.classList.contains('open')){openLangs(false);langB.focus();}});
 async function goLang(l){
   openLangs(false); if(l===root.lang)return;
+  if(BASE){ try{localStorage.setItem('lang',l)}catch(e){} location.href=BASE+(l==='en'?'':l+'/'); return; } /* a baked language page has no English to switch back to */
   let d; try{d=await getLang(l)}catch(e){location.search='?lang='+l;return;}
   try{localStorage.setItem('lang',l)}catch(e){} history.replaceState(null,'',l==='en'?location.pathname:'?lang='+l);
   const cu=$('#curtain'), n=$('#curtainT');
@@ -378,7 +379,7 @@ langs.addEventListener('click',e=>{const a=e.target.closest('a'); if(a){e.preven
   const start=()=>{ if(on&&w){cancelAnimationFrame(id); last=performance.now(); id=requestAnimationFrame(frame);} };
   new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting; if(!on)document.body.classList.remove('in-world'); start();}).observe(pin); addEventListener('resize',()=>{if(w)fit();}); cv.addEventListener('webglcontextlost',fail);
   new IntersectionObserver((e,o)=>{ if(!e.some(x=>x.isIntersecting))return; o.disconnect();
-    const src=new URL('world.js?w1228d1',document.baseURI).href;
+    const src=new URL(BASE+'world.js?w1229a1',document.baseURI).href;
     import(src).then(async m=>{ const x=await m.world(cv,{phone}); fly=m.flight; w=x; fit(); w.draw({...fly(0),p:0,t:0,scale,fade:0}); /* the slow first frame, before anyone looks */ if(flat)still(); start(); const s=await fetch(src).then(r=>r.text()); $('#worldKB').textContent=Math.round(new Blob([s]).size/1024)+' KB'; idle(()=>{code.innerHTML=paint(s.slice(0,15000));}); }).catch(fail);
   },{rootMargin:'250% 0px'}).observe(sec);
 }
@@ -389,4 +390,4 @@ else getLang(LG).then(d=>setLang(LG,d)).catch(()=>{splitWords(); sum(); onScroll
 const fresh=()=>{hangSize();pendSize();onScroll();};  addEventListener('load',()=>{const next=()=>{const e=$('.cv'); if(!e){fresh();return;} e.classList.remove('cv'); idle(next);}; (document.fonts?.ready||Promise.resolve()).then(()=>idle(next));});
 const lay=()=>$$('.cv').forEach(e=>e.classList.remove('cv')); if(location.hash)lay(); document.addEventListener('click',e=>{if(e.target.closest('a[href^="#"]'))lay();},true);
 /* second visit opens from this device, even without a connection */
-if('serviceWorker' in navigator&&location.protocol==='https:') addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{})); document.fonts?.addEventListener('loadingdone',fresh);
+if('serviceWorker' in navigator&&location.protocol==='https:') addEventListener('load',()=>navigator.serviceWorker.register(BASE+'sw.js').catch(()=>{})); document.fonts?.addEventListener('loadingdone',fresh);
