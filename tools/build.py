@@ -35,7 +35,7 @@ def head(lang):
         {'@type': 'Person', **me, 'name': 'Wisam Asim', 'givenName': 'Wisam', 'familyName': 'Asim', 'alternateName': ['وسام عاصم', 'Wesam Asim'],
          'url': SITE, 'image': SITE + 'img/og.jpg', 'jobTitle': text(w('kick')), 'description': text(w('a1')),
          'worksFor': [{'@type': 'Organization', 'name': n} for n in ('Focus Academy', 'Focus Behaviour', 'KUN Academy')], 'knowsLanguage': ['ar', 'en'],
-         'knowsAbout': [text(w(k)) for k in ('pkb', 'pkv', 'pkw', 'pka', 'pkc', 'pkm')],
+         'knowsAbout': [text(w(k)) for k in ('pkb', 'pkv', 'pkw', 'pka', 'pkc', 'mkH')],
          'sameAs': ['https://www.linkedin.com/in/wisam-asim-647594336', 'https://github.com/wisam-apps', 'https://www.instagram.com/wisam_app7/', 'https://www.facebook.com/wisam.app7']},
         {'@type': 'Organization', 'name': 'Wamory', 'alternateName': 'واموري', 'url': 'https://wamory.com', 'founder': me},
         {'@type': 'MobileApplication', 'name': 'Yabqa', 'alternateName': 'يبقى', 'url': 'https://wisam-apps.github.io/yabqa/', 'operatingSystem': 'Android', 'applicationCategory': 'LifestyleApplication', 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'author': me},
