@@ -40,7 +40,7 @@ name(){
   const tries=rtl?['سدرة','رشفة','تبلدي']:['Solvena','Mokari','Tabaldi'];
   return(x,s,p,t,W,H)=>{
     glow(x,W/2,H/2,W*.45,s==3?'#8aa81a':VIO,.55);const R=Math.min(W,H)*.4,ry=t*.35;x.textAlign='center';x.textBaseline='middle';
-    const wi=s==1?Math.min(1,p*2|0):2,words=s==1?pts(tries[wi],W,H):pts(tries[2],W,H),lp=s==1?p*2%1:p;
+    let fz=0;const wi=s==1?Math.min(1,p*2|0):2,words=s==1?pts(tries[wi],W,H):pts(tries[2],W,H),lp=s==1?p*2%1:p;
     ps.forEach((q,i)=>{
       const cx=Math.cos(ry),sn=Math.sin(ry),X=q.x*cx+q.z*sn,Zz=q.z*cx-q.x*sn,k=1/(1.900-Zz*.6),sx=W/2+X*R*k*1.900,sy=H/2+q.y*R*k*1.900;
       let a=sx,b=sy,al=.25+.75*(Zz+1)/2,z=1.600+k*1.300,col=q.h<.1?LIME:CREAM;
@@ -48,7 +48,7 @@ name(){
       if(s==1){const e=io(seg(lp,q.d*.25,.35+q.d*.25)),l=io(seg(lp,.82,1))*(wi?0:1),w=words[i];const f=wi&&lp<.3?pts(tries[0],W,H)[i]:[sx,sy];a=mix(wi?f[0]:sx,w[0],e);b=mix(wi?f[1]:sy,w[1],e)-Math.sin(e*Math.PI)*8*(q.d-.5);al=mix(al,1,e);z=mix(z,1.900,e)}
       if(s==2){const w=pts(tries[1],W,H)[i],v=wave(),e=io(seg(p,q.d*.1,.25+q.d*.1)),l=io(seg(p,.72,.95));a=mix(mix(w[0],v[0],e),words[i][0],l);b=mix(mix(w[1],v[1],e),words[i][1],l);al=1;z=2;col=l>.5||i%5==0?LIME:CREAM}
       if(s==3){a=words[i][0];b=words[i][1]+Math.sin(t*2+a*.12)*.7;al=1-seg(p,.15,.4);z=2;col=LIME}
-      if(al<=0)return;x.globalAlpha=al;x.fillStyle=col;x.font=`700 ${z}px ${FH}`;x.fillText(q.c,a,b);
+      if(al<=0)return;z=Math.round(z*2)/2;x.globalAlpha=al;x.fillStyle=col;if(z!==fz)x.font=`700 ${fz=z}px ${FH}`;x.fillText(q.c,a,b); // few sizes: a new one per letter per frame crashed Google's renderer
     });x.globalAlpha=1;
     if(s==3){const e=back(seg(p,.15,.5));let z=H*.42;x.font=`800 ${z}px ${FH}`;z*=Math.min(1,W*.8/x.measureText(brand).width);x.font=`800 ${z}px ${FH}`;x.save();x.translate(W/2,H*.47);x.scale(e,e);if(e>0)thick(x,brand,0,0,LIME,'#5d7a00',12,.24);x.restore();
       ['Aa','www','@'].forEach((c,i)=>{const f=out(seg(p,.5+i*.12,.65+i*.12)),a=W/2+(i-1)*W*.2,b=H*.83;if(!f)return;x.globalAlpha=f;rr(x,a-W*.085,b-5,W*.17,10,5);x.fillStyle='#22222a';x.fill();x.font='700 4.500px Archivo';x.fillStyle=CREAM;x.fillText(c,a-W*.03,b+.3);tick(x,a+W*.04,b,5,seg(p,.6+i*.12,.75+i*.12),LIME);x.globalAlpha=1})}
