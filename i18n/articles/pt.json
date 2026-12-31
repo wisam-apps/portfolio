@@ -5,15 +5,16 @@
   "lang": "Escolher idioma",
   "arts": "Artigos",
   "idxT": "Artigos e ferramentas grátis de Wisam Asim",
-  "idxD": "Artigos curtos sobre design, marcas e código. Cada um explica com movimento e dá uma ferramenta grátis: logo, nomes para marca, QR code e mais.",
+  "idxD": "Artigos curtos sobre design, marcas e código. Cada um explica com animação e dá uma ferramenta grátis: logo, nomes para marca, QR code e mais.",
   "idxH": "Artigos que deixam algo na sua mão",
-  "idxL": "Cada um explica uma coisa em movimento e dá uma ferramenta grátis para usar agora",
+  "idxL": "Cada um explica uma coisa com animação e dá uma ferramenta grátis para usar agora",
   "all": "Ver todos os artigos",
   "by": "Por Wisam Asim",
   "date": "29 de dezembro de 2026",
   "date2": "31 de dezembro de 2026",
   "copy": "Copiar",
   "dl": "Baixar",
+  "dlf": "Baixar {f}",
   "copied": "Copiado",
   "fields": [
    "Café",
@@ -37,21 +38,21 @@
    "t": "Texto árabe invertido ou separado? Corrija grátis",
    "d": "Cole o texto árabe que sai invertido ou com letras soltas e copie certo para After Effects, Premiere, CapCut e Word. Ou salve em PNG transparente.",
    "h": "Texto árabe invertido ou quebrado? Conserte aqui",
-   "p": "O árabe quebra quando um programa põe as letras a partir da esquerda e não as une. Ative o suporte a idiomas do Oriente Médio e deixe o espaço entre letras em zero. Se o seu programa não aceita árabe cole o texto abaixo e leve pronto",
+   "p": "O árabe quebra quando um programa põe as letras a partir da esquerda e não as une. Ative o suporte a idiomas do Oriente Médio e deixe o espaço entre letras em zero. Se o seu programa não aceita árabe, cole o texto abaixo e leve pronto",
    "b": "Consertar meu texto",
    "th": "Corretor de texto árabe",
    "c": [
     "O programa põe as letras pelo lado errado",
     "O árabe começa na direita e cada letra volta ao seu lugar",
     "Cada letra muda de forma e segura a vizinha",
-    "O espaço entre letras rasga a palavra então deixe em zero"
+    "O espaço entre letras rasga a palavra, então deixe em zero"
    ],
    "s": [
     [
      "Por que as letras árabes saem separadas",
      "Quase toda letra árabe tem quatro formas e as vizinhas decidem qual usar",
      "Um programa que não sabe disso escreve cada letra sozinha e começa pela esquerda",
-     "A palavra continua ali mas ninguém consegue ler"
+     "A palavra continua ali, mas ninguém consegue ler"
     ],
     [
      "Como resolver no After Effects e no Premiere Pro",
@@ -67,8 +68,8 @@
     ],
     [
      "Como resolver no Word, no CapCut e nos outros",
-     "No Word clique no botão de parágrafo da direita para a esquerda antes de digitar",
-     "Se o CapCut ou outro programa ainda quebrar a linha use a imagem da ferramenta",
+     "No Word, clique no botão de parágrafo da direita para a esquerda antes de digitar",
+     "Se o CapCut ou outro programa ainda quebrar a linha, use a imagem da ferramenta",
      "Ela é nítida com fundo transparente e você coloca sobre o vídeo como um logo"
     ],
     [
@@ -79,7 +80,7 @@
       "O ponto final fica na ponta esquerda",
       "Os números são lidos da esquerda para a direita"
      ],
-     "Eu falo árabe e faço motion design e essas são as quatro coisas que olho primeiro"
+     "Eu falo árabe, faço motion design e essas são as quatro coisas que olho primeiro"
     ]
    ],
    "q": [
@@ -89,7 +90,7 @@
     ],
     [
      "Qual botão uso primeiro?",
-     "Comece por unido e invertido. Se sair ao contrário no seu programa use só unido"
+     "Comece por unido e invertido. Se sair ao contrário no seu programa, use só unido"
     ],
     [
      "Posso usar a imagem em trabalho pago?",
@@ -102,7 +103,7 @@
     "good": "Como deve aparecer",
     "m1": "Copiar unido e invertido",
     "m2": "Copiar só unido",
-    "hint": "Use o texto copiado só em programas que quebram o árabe. Em sites e no celular escreva normalmente porque buscadores e leitores de tela não entendem bem as letras convertidas",
+    "hint": "Use o texto copiado só em programas que quebram o árabe. Em sites e no celular, escreva normalmente porque buscadores e leitores de tela não entendem bem as letras convertidas",
     "png": "Leve como imagem transparente"
    }
   },
@@ -110,7 +111,7 @@
    "t": "Gerador de nomes para marcas grátis com logo",
    "d": "Escolha seu ramo e receba nove nomes para marca. Cada nome vem com logo em um cartão para baixar grátis e sem cadastro.",
    "h": "Nomes para marca com logo em cada cartão",
-   "p": "Um bom nome é curto e fácil de falar e ninguém do seu ramo usa. Escolha seu ramo abaixo e receba nove nomes por vez. Cada um vem com um logo em um cartão que você baixa grátis",
+   "p": "Um bom nome é curto, fácil de falar e ninguém do seu ramo usa. Escolha seu ramo abaixo e receba nove nomes por vez. Cada um vem com um logo em um cartão que você baixa grátis",
    "b": "Quero nomes",
    "th": "Gerador de nomes para marcas",
    "c": [
@@ -125,7 +126,7 @@
      "Duas ou três sílabas bastam",
      "Quem ouve uma vez deve conseguir escrever",
      "Um nome que não explica tudo deixa espaço para crescer",
-     "Minha loja se chama Wamory. Ela vende para mães e bebês e o nome nunca precisou dizer isso"
+     "Minha loja se chama Wamory. Ela vende para mães e bebês, e o nome nunca precisou dizer isso"
     ],
     [
      "Teste o nome antes de se apaixonar",
@@ -144,20 +145,20 @@
       "Busque no registro de marcas do seu país",
       "Confira domínio e redes sociais no mesmo dia"
      ],
-     "A ferramenta mistura sons e um nome já pode ser de alguém",
+     "A ferramenta mistura sons, então um nome já pode ser de alguém",
      "Primeiro confira e depois imprima"
     ],
     [
      "Se seus clientes falam dois idiomas",
      "Escreva o nome nas duas escritas e peça para lerem",
-     "O árabe não tem letra para P nem para V então o som vai mudar na boca das pessoas",
+     "O árabe não tem letra para P nem para V, então o som vai mudar na boca das pessoas",
      "Um nome que soa igual nos dois idiomas vale a pena guardar"
     ]
    ],
    "q": [
     [
      "O gerador de nomes é grátis?",
-     "Sim. Sem conta e sem limite e você pode baixar todos os cartões"
+     "Sim. Sem conta e sem limite, e você pode baixar todos os cartões"
     ],
     [
      "Posso registrar um nome daqui?",
@@ -180,14 +181,14 @@
    "t": "Criar logo grátis online e baixar em SVG e PNG",
    "d": "Digite seu nome e veja seu logo se desenhar. Baixe em SVG, PNG transparente ou logo animado. Grátis, sem cadastro e sem marca d’água.",
    "h": "Crie um logo grátis que se desenha na sua frente",
-   "p": "Digite seu nome abaixo e escolha o logo que mais gostar. Baixe em SVG ou em PNG transparente ou como logo que se desenha sozinho. É grátis sem cadastro e sem marca d’água",
+   "p": "Digite seu nome abaixo e escolha o logo que mais gostar. Baixe em SVG, em PNG transparente ou como logo animado que se desenha sozinho. É grátis, sem cadastro e sem marca d’água",
    "b": "Criar meu logo",
    "th": "Criador de logo",
    "c": [
     "Todo logo começa em uma grade",
-    "A forma se enche e a cor vem por último",
-    "Depois ele precisa viver em qualquer tamanho e cor",
-    "E ficar bem em uma placa e um copo e um celular"
+    "A forma é preenchida e a cor vem por último",
+    "Depois ele precisa funcionar em qualquer tamanho e cor",
+    "E ficar bem em uma placa, em um copo e em um celular"
    ],
    "s": [
     [
@@ -201,10 +202,10 @@
       "Ponha ao lado dos concorrentes",
       "Olhe do outro lado da sala"
      ],
-     "Se falhar em algum corrija a forma antes de mexer na cor"
+     "Se falhar em algum, corrija a forma antes de mexer na cor"
     ],
     [
-     "SVG ou PNG e quando usar cada um",
+     "SVG ou PNG: quando usar cada um",
      "O SVG é feito de linhas e fica nítido no carimbo e no outdoor. É ele que vai para a gráfica",
      "O PNG é uma imagem com fundo transparente. Use em posts e documentos",
      "O arquivo animado abre em qualquer navegador e pode ir para o seu site"
@@ -212,14 +213,14 @@
     [
      "Quando um logo grátis basta",
      "Basta para testar uma ideia ou abrir uma página pequena",
-     "A ferramenta cria formas com regras e outra pessoa pode receber um parecido então é difícil de proteger",
-     "Quando as pessoas começam a pagar você é hora de ter uma identidade que ninguém mais tem"
+     "A ferramenta cria formas com regras e outra pessoa pode receber um parecido, então é difícil de proteger",
+     "Quando as pessoas começam a pagar você, é hora de ter uma identidade que ninguém mais tem"
     ],
     [
      "A cor vem por último",
-     "Uma forma fraca se esconde atrás de uma cor bonita então comece em preto e branco",
-     "Quando crio uma marca pergunto primeiro sobre os clientes",
-     "Depois desenho até uma ideia se recusar a ir embora e só então abro as cores"
+     "Uma forma fraca se esconde atrás de uma cor bonita, então comece em preto e branco",
+     "Quando crio uma marca, pergunto primeiro sobre os clientes",
+     "Depois desenho até uma ideia não sair mais da minha cabeça e só então parto para as cores"
     ]
    ],
    "q": [
@@ -242,7 +243,7 @@
     "tests": "Seu logo em cinco lugares",
     "anim": "SVG animado",
     "again": "Desenhar de novo",
-    "hint": "Os quadrinhos mostram seu logo nas próprias cores e em preto e em branco e invertido e por último do tamanho do ícone do navegador"
+    "hint": "Os quadrinhos mostram seu logo nas próprias cores, em preto, em branco, invertido e por último do tamanho do ícone do navegador"
    }
   },
   "qr": {
@@ -251,7 +252,7 @@
    "h": "Um QR code com seu logo que nunca expira",
    "p": "Cole seu link ou número do WhatsApp abaixo e adicione seu logo. A ferramenta diz se o código ainda é lido antes de você baixar. Seu link fica escrito dentro do próprio código e por isso ele não tem validade",
    "b": "Criar meu código",
-   "th": "Criador de QR code",
+   "th": "Gerador de QR code",
    "c": [
     "Cada quadradinho leva um pedaço do seu link",
     "O logo cobre o meio e o código conserta o que falta",
@@ -261,7 +262,7 @@
    "s": [
     [
      "Qual pode ser o tamanho do logo?",
-     "No nível mais alto um QR code recupera cerca de 30% dos dados",
+     "No nível mais alto, um QR code recupera cerca de 30% dos dados",
      "Por isso ele é lido mesmo com um logo no meio",
      "A barra da ferramenta mostra quanto disso você já usou",
      "Fique no verde e guarde o resto para riscos e pouca luz"
@@ -269,9 +270,9 @@
     [
      "Por que o QR code não é lido",
      [
-      "A cor é clara demais então use escuro sobre branco",
-      "Falta a borda então deixe quatro quadrados vazios de cada lado",
-      "Está pequeno demais então comece com dois centímetros de largura",
+      "A cor é clara demais, então use escuro sobre branco",
+      "Falta a borda, então deixe quatro quadrados vazios de cada lado",
+      "Está pequeno demais, então comece com dois centímetros de largura",
       "O link é longo demais e os quadrados ficam minúsculos",
       "A superfície é curva ou brilhante"
      ],
@@ -279,17 +280,17 @@
     ],
     [
      "Códigos para WhatsApp e Wi-Fi",
-     "Para WhatsApp escreva seu número com o código do país e uma mensagem pronta",
+     "Para WhatsApp, escreva seu número com o código do país e uma mensagem pronta",
      "O cliente aponta a câmera e a conversa abre com o texto já escrito",
-     "O código de Wi-Fi também leva a senha então ponha onde só seus convidados vejam",
+     "O código de Wi-Fi também leva a senha, então ponha onde só seus convidados vejam",
      "Meu próprio código do WhatsApp fica no crachá da minha página inicial"
     ],
     [
      "Por que alguns códigos grátis param de funcionar",
      "Alguns sites põem o link curto deles dentro do seu código",
-     "Quando esse link para tudo o que você imprimiu para junto",
+     "Quando esse link sai do ar, tudo o que você imprimiu para de funcionar",
      "Aqui o código leva o seu link e nada passa por mim",
-     "Se o link pode mudar aponte o código para uma página do seu próprio site"
+     "Se o link pode mudar, aponte o código para uma página do seu próprio site"
     ]
    ],
    "q": [
@@ -340,38 +341,38 @@
    "s": [
     [
      "Por que o app do adhan para no Android",
-     "Eu criei o Yabqa um app grátis de Alcorão e horários de oração e esta é a parte que os celulares dificultam",
+     "Eu criei o Yabqa, um app grátis de Alcorão e horários de oração, e esta é a parte que os celulares dificultam",
      "O Android limita apps que você não abre há algum tempo",
-     "Desde o Android 14 um app recém-instalado pode precisar da sua permissão para tocar no minuto exato",
+     "Desde o Android 14, um app recém-instalado pode precisar da sua permissão para tocar no minuto exato",
      "Algumas marcas ainda somam uma economia de bateria própria"
     ],
     [
-     "Três ajustes que trazem o app de volta",
+     "Três ajustes para o app voltar a tocar",
      [
       "Abra as informações do app e permita as notificações",
       "Vá em Acesso especial a apps e depois Alarmes e lembretes e permita o app",
       "Abra Bateria nas informações do app e escolha Sem restrições"
      ],
      "Os nomes mudam um pouco de um celular para outro",
-     "Samsung e Xiaomi e Oppo e Huawei podem esconder mais uma chave e o site Don't kill my app mostra onde"
+     "Samsung, Xiaomi, Oppo e Huawei podem esconder mais uma opção e o site Don't kill my app mostra onde"
     ],
     [
      "Ponha os horários no seu calendário",
      [
       "Escolha sua cidade e o método da sua mesquita",
       "Baixe o arquivo",
-      "No iPhone abra e adicione tudo a um novo calendário",
-      "No Android abra o Google Agenda em um computador e depois Configurações e Importar",
+      "No iPhone, abra o arquivo e adicione tudo a um novo calendário",
+      "No Android, abra o Google Agenda em um computador, vá em Configurações e depois em Importar",
       "Ative as notificações desse calendário"
      ],
-     "O arquivo cobre 30 dias então volte para pegar os próximos"
+     "O arquivo cobre 30 dias, então volte para pegar os próximos"
     ],
     [
      "Por que dois apps mostram horários diferentes",
      "Fajr e Isha dependem de quanto o sol está abaixo do horizonte",
      "Cada autoridade usa o próprio ângulo e a diferença pode ser de muitos minutos",
      "Para o Asr há duas opiniões e o horário hanafi vem mais tarde",
-     "Se a sua mesquita disser outra coisa siga a sua mesquita"
+     "Se a sua mesquita disser outra coisa, siga a sua mesquita"
     ]
    ],
    "q": [
@@ -418,7 +419,7 @@
    "t": "Remover diacríticos árabes (tashkeel) online grátis",
    "d": "Cole um texto árabe e remova o tashkeel com um clique. Copie, baixe ou leve o código para JavaScript, Python e Google Sheets. Grátis e sem cadastro.",
    "h": "Remova os diacríticos árabes e deixe seu texto fácil de buscar",
-   "p": "Cole seu texto árabe na ferramenta e veja os sinais caírem. Copie o texto limpo ou baixe como arquivo. Se você programa pode levar a linha que faz o mesmo em JavaScript, Python ou Google Sheets",
+   "p": "Cole seu texto árabe na ferramenta e veja os sinais caírem. Copie o texto limpo ou baixe como arquivo. Se você programa, pode levar a linha que faz o mesmo em JavaScript, Python ou Google Sheets",
    "b": "Limpar meu texto",
    "th": "Remover diacríticos árabes",
    "c": [
@@ -432,7 +433,7 @@
      "Por que a busca não vê uma palavra que está ali",
      "Cada sinal é um caractere separado que vem depois da letra",
      "Por isso uma palavra com sinais é mais longa do que a mesma sem eles",
-     "Uma pessoa lê as duas igual e uma busca simples compara caractere por caractere"
+     "Uma pessoa lê as duas igual, mas uma busca simples compara caractere por caractere"
     ],
     [
      "Faça isso no seu site ou app",
@@ -494,25 +495,25 @@
    "t": "Como aparecer no ChatGPT: arquivos grátis para seu site",
    "d": "Veja se o seu robots.txt bloqueia a busca do ChatGPT. Preencha seus dados e leve schema, robots.txt e llms.txt prontos para o seu site. Grátis.",
    "h": "Como aparecer no ChatGPT quando perguntam pelo seu trabalho",
-   "p": "O ChatGPT só pode citar uma página que consegue abrir e entender. Deixe o robô de busca entrar e escreva com clareza quem você é e o que faz. Preencha a ferramenta e leve três arquivos prontos. Eles ajudam na compreensão mas ninguém pode prometer um lugar na resposta",
+   "p": "O ChatGPT só pode citar uma página que consegue abrir e entender. Deixe o robô de busca entrar e escreva com clareza quem você é e o que faz. Preencha o formulário e leve três arquivos prontos. Eles ajudam a IA a entender você, mas ninguém pode prometer um lugar na resposta",
    "b": "Criar meus arquivos",
    "th": "Arquivos que apresentam você à IA",
    "c": [
     "Alguém procura uma pessoa que faz o que você faz",
     "O robô chega ao seu site e encontra a porta fechada",
-    "Abra a porta e deixe fatos claros atrás dela",
+    "Abra a porta e deixe informações claras atrás dela",
     "Agora a resposta pode citar seu nome e sua página"
    ],
    "s": [
     [
      "Comece pela porta",
      "A busca do ChatGPT usa um robô chamado OAI-SearchBot",
-     "Se o seu robots.txt bloqueia esse robô suas páginas não aparecem nas respostas de busca",
+     "Se o seu robots.txt bloqueia esse robô, suas páginas não aparecem nas respostas de busca",
      "O GPTBot é outro robô que coleta páginas para treino. Você pode bloquear e continuar na busca",
      "A OpenAI diz que uma mudança no arquivo pode levar cerca de um dia"
     ],
     [
-     "Escreva fatos que uma máquina consegue repetir",
+     "Escreva informações que uma máquina consegue repetir",
      [
       "Diga quem você é e o que faz nas duas primeiras linhas",
       "Cite sua cidade e para quem você trabalha",
@@ -525,14 +526,14 @@
      "O que cada arquivo faz",
      "O bloco schema diz aos buscadores que este nome, este trabalho e estas contas são de uma só pessoa",
      "O arquivo robots.txt diz quem pode entrar",
-     "O arquivo llms.txt é um resumo curto que algumas ferramentas leem. O Google diz que não precisa dele então veja como um extra"
+     "O arquivo llms.txt é um resumo curto que algumas ferramentas leem. O Google diz que não precisa dele, então veja como um extra"
     ],
     [
      "Faça outros sites falarem de você",
      "Sua página é só uma voz",
      "Complete seu perfil no LinkedIn e ligue ao seu site",
      "Peça a clientes e parceiros uma menção com link",
-     "Coloquei estes mesmos arquivos neste site porque também quero ser encontrado"
+     "Coloquei estes mesmos arquivos neste site porque também quero que me encontrem"
     ]
    ],
    "q": [
@@ -565,12 +566,12 @@
      "São Paulo",
      "Sara fotografa casamentos pequenos e entrega o álbum em duas semanas"
     ],
-    "hint": "Cole o bloco schema dentro do head da página inicial e ponha os dois arquivos de texto na pasta principal. Se você já tem um robots.txt acrescente as linhas e não substitua",
+    "hint": "Cole o bloco schema dentro do head da página inicial e ponha os dois arquivos de texto na pasta principal. Se você já tem um robots.txt, acrescente as linhas sem substituir o arquivo",
     "ask": "Faça estas perguntas ao ChatGPT e veja se ele conhece você",
     "asks": [
      "Quem é {n} em {c}?",
      "Preciso disto em {c}: {j}. Quem você indica?",
-     "Pelo que {n} é um nome conhecido? Mostre suas fontes"
+     "O nome {n} é conhecido por quê? Mostre suas fontes"
     ],
     "test": "Sua porta está aberta?",
     "paste": "Cole aqui o seu robots.txt. Ele fica em yoursite.com/robots.txt",
@@ -581,9 +582,9 @@
   },
   "draw": {
    "t": "Animar logo grátis online: vídeo ou SVG animado",
-   "d": "Envie seu logo e veja ele se desenhar linha por linha. Baixe em vídeo ou em SVG animado para o site. Grátis, sem cadastro e sem marca d'água.",
+   "d": "Envie seu logo e veja ele se desenhar linha por linha. Baixe em vídeo ou em SVG animado para o site. Grátis, sem cadastro e sem marca d’água.",
    "h": "Anime seu logo e veja ele se desenhar sozinho",
-   "p": "Envie seu logo para a ferramenta. Um ponto de luz percorre as bordas e depois chegam as cores. Baixe em vídeo para os seus posts ou em SVG animado para o site. É grátis, sem marca d'água e o logo não sai do seu aparelho",
+   "p": "Envie seu logo para a ferramenta. Um ponto de luz percorre as bordas e depois chegam as cores. Baixe em vídeo para os seus posts ou em SVG animado para o site. É grátis, sem marca d’água e o logo não sai do seu aparelho",
    "b": "Animar meu logo",
    "th": "Animador de logo",
    "c": [
@@ -621,14 +622,14 @@
      "Como o truque funciona no código",
      "Cada borda é uma linha tracejada e o traço tem o tamanho da borda",
      "Empurre o traço e a linha some. Traga de volta e ela se desenha",
-     "No CSS isso é stroke-dasharray com stroke-dashoffset",
-     "Quando animo uma marca começo pela ideia por trás do símbolo para o movimento dizer algo sobre ela"
+     "No CSS isso se faz com stroke-dasharray e stroke-dashoffset",
+     "Quando animo uma marca, começo pela ideia por trás do símbolo para o movimento dizer algo sobre ela"
     ]
    ],
    "q": [
     [
      "Animar o logo é grátis?",
-     "Sim. Sem conta e sem marca d'água e você pode usar em trabalho pago"
+     "Sim. Sem conta e sem marca d’água, e você pode usar em trabalho pago"
     ],
     [
      "Qual é o formato do vídeo?",
@@ -636,7 +637,7 @@
     ],
     [
      "Posso ter o fundo transparente?",
-     "O vídeo tem uma cor de fundo. Para ficar transparente abra o SVG em um editor e apague o primeiro retângulo"
+     "O vídeo tem uma cor de fundo. Para ficar transparente, abra o SVG em um editor e apague o primeiro retângulo"
     ]
    ],
    "x": {
@@ -658,11 +659,11 @@
    "t": "Cardápio WhatsApp grátis: crie sua página de pedidos",
    "d": "Adicione produtos e preços e baixe uma página de pedidos pronta. O cliente enche o carrinho e o pedido chega no seu WhatsApp em uma só mensagem.",
    "h": "Crie um cardápio de pedidos no WhatsApp para sua loja",
-   "p": "Adicione produtos e preços e veja sua página no celular ao lado. O cliente escolhe e com um toque abre o WhatsApp com o pedido todo escrito. Baixe a página em um só arquivo e coloque em qualquer hospedagem",
+   "p": "Adicione produtos e preços e veja sua página no celular ao lado. O cliente escolhe e com um toque o WhatsApp abre com o pedido todo escrito. Baixe a página em um só arquivo e coloque em qualquer hospedagem",
    "b": "Criar minha página",
    "th": "Página de pedidos no WhatsApp",
    "c": [
-    "Os pedidos chegam em pedaços e você repete as mesmas perguntas",
+    "Os pedidos chegam picados e você repete as mesmas perguntas",
     "Seus produtos vão para uma página organizada",
     "O cliente enche o carrinho sozinho",
     "Você recebe um pedido claro"
@@ -670,7 +671,7 @@
    "s": [
     [
      "Por que pedidos se perdem na conversa",
-     "O cliente pergunta o preço depois o tamanho depois a entrega",
+     "O cliente pergunta o preço, depois o tamanho, depois a entrega",
      "Cada pergunta é uma chance de se distrair e sair",
      "Uma página com fotos e preços responde antes"
     ],
@@ -698,7 +699,7 @@
      "Quando você precisa de uma loja completa",
      "Esta página não tem pagamento nem controle de estoque",
      "Serve para uma cozinha em casa, uma loja pequena ou uma ideia nova",
-     "Quando não der mais para acompanhar os pedidos à mão mude para uma loja completa"
+     "Quando não der mais para acompanhar os pedidos à mão, mude para uma loja completa"
     ]
    ],
    "q": [
@@ -712,7 +713,7 @@
     ],
     [
      "Posso mudar os preços depois?",
-     "O arquivo não volta para a ferramenta. Guarde suas fotos e crie a página de novo ou mude o texto dentro do arquivo"
+     "A ferramenta não consegue abrir o arquivo de novo. Guarde suas fotos e crie a página de novo ou mude o texto dentro do arquivo"
     ]
    ],
    "x": {
@@ -746,19 +747,19 @@
    "t": "Bússola qibla online: ache a direção também pelo sol",
    "d": "Ache a qibla da sua cidade com uma bússola online e confira pelo sol. Veja o ângulo e a distância até Meca. Grátis e sem instalar aplicativo.",
    "h": "Bússola qibla online e como conferir pelo sol",
-   "p": "Escolha sua cidade ou use sua localização e a ferramenta mostra a direção da Caaba. No celular a bússola gira com você. Se ela se confundir procure o sol e gire os graus que a ferramenta disser",
+   "p": "Escolha sua cidade ou use sua localização e a ferramenta mostra a direção da Caaba. No celular a bússola gira com você. Se ela se confundir, procure o sol e gire os graus que a ferramenta disser",
    "b": "Achar a qibla",
    "th": "Bússola qibla",
    "c": [
     "A qibla é o caminho mais curto até Meca pelo globo",
     "Metal e ímãs confundem a bússola do celular",
-    "O sol está sempre no lugar então meça a partir dele",
+    "O sol está sempre no lugar, então meça a partir dele",
     "Gire até a seta encontrar a Caaba"
    ],
    "s": [
     [
      "Por que a bússola do celular erra",
-     "O celular sente o campo magnético ao redor",
+     "O celular percebe o campo magnético ao redor",
      "Uma capa com ímã, um carro ou uma mesa de metal podem puxar a agulha",
      "Afaste-se do metal, mova o celular devagar em forma de oito e tente de novo"
     ],
@@ -782,7 +783,7 @@
      "Dias em que o sol mostra a qibla",
      "Perto de 27 e 28 de maio e de 15 e 16 de julho o sol fica quase em cima da Caaba",
      "Isso acontece às 12:18 em maio e às 12:27 em julho no horário de Meca",
-     "Se você vê o sol nesse momento a direção dele é a qibla"
+     "Se você vê o sol nesse momento, a direção dele é a qibla"
     ]
    ],
    "q": [
@@ -807,7 +808,7 @@
     "start": "Ligar a bússola",
     "flat": "Segure o celular na horizontal e longe de metal",
     "pic": "Salvar como imagem",
-    "hint": "O ângulo é exato para o lugar escolhido. A bússola do celular pode errar alguns graus então confira pelo sol ou com a sua mesquita",
+    "hint": "O ângulo é exato para o lugar escolhido. A bússola do celular pode errar alguns graus, então confira pelo sol ou com a sua mesquita",
     "nesw": [
      "N",
      "L",

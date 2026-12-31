@@ -5,15 +5,16 @@
   "lang": "Pilih bahasa",
   "arts": "Artikel",
   "idxT": "Artikel dan alat percuma daripada Wisam Asim",
-  "idxD": "Artikel pendek tentang reka bentuk, jenama dan kod. Setiap satu menerangkan dengan gerakan dan memberi alat percuma: logo, nama brand, QR code dan lagi.",
+  "idxD": "Artikel pendek tentang reka bentuk, jenama dan kod. Setiap satu menerangkan dengan animasi dan memberi alat percuma: logo, nama brand, QR code dan lagi.",
   "idxH": "Artikel yang memberi anda sesuatu untuk dibawa pulang",
-  "idxL": "Setiap artikel menerangkan satu perkara dengan gerakan dan memberi alat percuma yang boleh terus digunakan",
+  "idxL": "Setiap artikel menerangkan satu perkara dengan animasi dan memberi alat percuma yang boleh terus digunakan",
   "all": "Semua artikel",
   "by": "Oleh Wisam Asim",
   "date": "29 Disember 2026",
   "date2": "31 Disember 2026",
   "copy": "Salin",
   "dl": "Muat turun",
+  "dlf": "Muat turun {f}",
   "copied": "Disalin",
   "fields": [
    "Kopi",
@@ -37,21 +38,21 @@
    "t": "Tulisan Arab terbalik atau terpisah? Betulkan percuma",
    "d": "Tampal tulisan Arab yang terbalik atau hurufnya terpisah dan salin yang betul untuk CapCut, Word, After Effects dan Premiere. Atau simpan sebagai PNG.",
    "h": "Tulisan Arab terbalik atau rosak? Betulkan di sini",
-   "p": "Tulisan Arab rosak apabila perisian menyusun huruf dari kiri dan tidak menyambungnya. Hidupkan sokongan bahasa Timur Tengah dan tetapkan jarak huruf kepada sifar. Jika perisian anda tidak menyokong Arab tampal teks di bawah dan ambil yang sudah siap",
+   "p": "Tulisan Arab rosak apabila perisian menyusun huruf dari kiri dan tidak menyambungnya. Hidupkan sokongan bahasa Timur Tengah dan tetapkan jarak huruf kepada sifar. Jika perisian anda tidak menyokong tulisan Arab, tampal teks di bawah dan ambil yang sudah siap",
    "b": "Betulkan teks saya",
    "th": "Pembetul tulisan Arab",
    "c": [
     "Perisian menyusun huruf dari sisi yang salah",
     "Tulisan Arab bermula dari kanan dan setiap huruf kembali ke tempatnya",
     "Setiap huruf berubah bentuk dan memegang huruf sebelahnya",
-    "Jarak huruf mengoyakkan perkataan jadi biarkan sifar"
+    "Jarak huruf mengoyakkan perkataan, jadi biarkan sifar"
    ],
    "s": [
     [
      "Kenapa huruf Arab terpisah",
      "Kebanyakan huruf Arab ada empat bentuk dan huruf di sebelah yang menentukan bentuknya",
      "Perisian yang tidak tahu hal ini menulis setiap huruf sendirian dan bermula dari kiri",
-     "Perkataan itu masih ada tetapi tiada siapa boleh membacanya"
+     "Perkataan itu masih ada, tetapi tiada siapa boleh membacanya"
     ],
     [
      "Cara betulkan di After Effects dan Premiere Pro",
@@ -67,9 +68,9 @@
     ],
     [
      "Cara betulkan di Word, CapCut dan yang lain",
-     "Di Word tekan butang perenggan kanan ke kiri sebelum mula menaip",
-     "Jika CapCut atau perisian lain masih merosakkan baris gunakan imej daripada alat ini",
-     "Imejnya tajam dan latarnya lutsinar jadi anda letak di atas video seperti logo"
+     "Di Word, tekan butang perenggan kanan ke kiri sebelum mula menaip",
+     "Jika CapCut atau perisian lain masih merosakkan baris, gunakan imej daripada alat ini",
+     "Imejnya tajam dan latarnya lut sinar, jadi anda letak di atas video seperti logo"
     ],
     [
      "Semak tulisan Arab walaupun anda tidak pandai membacanya",
@@ -79,17 +80,17 @@
       "Noktah berada di hujung kiri",
       "Nombor tetap dibaca dari kiri ke kanan"
      ],
-     "Saya bertutur bahasa Arab dan membuat grafik bergerak dan inilah empat perkara yang saya lihat dahulu"
+     "Saya bertutur bahasa Arab dan membuat grafik bergerak. Inilah empat perkara yang saya lihat dahulu"
     ]
    ],
    "q": [
     [
      "Kenapa tulisan Arab saya terbalik?",
-     "Perisian membacanya dari kiri ke kanan sedangkan Arab berjalan dari kanan ke kiri. Hidupkan sokongan bahasa Timur Tengah atau guna alat di halaman ini"
+     "Perisian membacanya dari kiri ke kanan sedangkan tulisan Arab bergerak dari kanan ke kiri. Hidupkan sokongan bahasa Timur Tengah atau guna alat di halaman ini"
     ],
     [
      "Butang mana perlu saya guna dahulu?",
-     "Mula dengan bersambung dan terbalik. Jika hasilnya songsang dalam perisian anda guna yang bersambung sahaja"
+     "Mula dengan bersambung dan terbalik. Jika hasilnya songsang dalam perisian anda, guna yang bersambung sahaja"
     ],
     [
      "Boleh saya guna imej ini untuk kerja berbayar?",
@@ -102,30 +103,30 @@
     "good": "Beginilah rupa yang betul",
     "m1": "Salin bersambung dan terbalik",
     "m2": "Salin bersambung sahaja",
-    "hint": "Guna teks yang disalin hanya dalam perisian yang merosakkan Arab. Di laman web dan telefon taip seperti biasa kerana enjin carian dan pembaca skrin sukar memahami huruf yang ditukar",
-    "png": "Ambil sebagai imej lutsinar"
+    "hint": "Guna teks yang disalin hanya dalam perisian yang merosakkan tulisan Arab. Di laman web dan telefon, taip seperti biasa kerana enjin carian dan pembaca skrin sukar memahami huruf yang ditukar",
+    "png": "Ambil sebagai imej lut sinar"
    }
   },
   "name": {
    "t": "Idea nama brand yang unik: percuma bersama logo",
    "d": "Pilih bidang dan dapatkan sembilan idea nama bisnes. Setiap nama datang dengan logo pada kad yang boleh dimuat turun percuma tanpa daftar.",
    "h": "Idea nama brand dengan logo pada setiap kad",
-   "p": "Nama brand yang baik pendek dan mudah disebut dan belum dipakai sesiapa dalam bidang anda. Pilih bidang di bawah dan dapatkan sembilan nama setiap kali. Setiap nama datang dengan logo pada kad yang anda muat turun percuma",
+   "p": "Nama brand yang baik itu pendek, mudah disebut dan belum dipakai sesiapa dalam bidang anda. Pilih bidang di bawah dan dapatkan sembilan nama setiap kali. Setiap nama datang dengan logo pada kad yang anda muat turun percuma",
    "b": "Beri saya nama",
    "th": "Penjana nama brand",
    "c": [
     "Semuanya bermula dengan orang yang anda mahu capai",
     "Bunyi bertemu sehingga satu perkataan terasa kena",
     "Sebut kuat-kuat dan dengar",
-    "Kemudian semak ia masih kosong dan jadikan milik anda"
+    "Kemudian pastikan ia belum diambil dan jadikan milik anda"
    ],
    "s": [
     [
      "Apa yang membuat nama melekat di kepala",
      "Dua atau tiga suku kata sudah cukup",
      "Orang yang mendengarnya sekali patut boleh mengejanya",
-     "Nama yang tidak menerangkan semuanya memberi anda ruang untuk membesar",
-     "Kedai saya bernama Wamory. Ia menjual untuk ibu dan bayi dan namanya tidak pernah perlu menyebut hal itu"
+     "Nama yang tidak menerangkan semuanya memberi anda ruang untuk berkembang",
+     "Kedai saya bernama Wamory. Ia menjual barangan ibu dan bayi dan namanya tidak pernah perlu menyebut hal itu"
     ],
     [
      "Uji nama sebelum jatuh cinta",
@@ -144,20 +145,20 @@
       "Cari di pejabat cap dagangan negara anda seperti MyIPO",
       "Semak domain dan akaun media sosial pada hari yang sama"
      ],
-     "Alat ini mencampur bunyi jadi nama mungkin sudah dimiliki orang",
+     "Alat ini mencampur bunyi, jadi nama mungkin sudah dimiliki orang",
      "Semak dahulu dan cetak kemudian"
     ],
     [
      "Jika pelanggan anda bertutur dua bahasa",
      "Tulis nama dalam kedua-dua tulisan dan minta orang membacanya",
-     "Arab tiada huruf untuk P atau V jadi bunyinya akan berubah",
+     "Bahasa Arab tiada huruf untuk P atau V, jadi bunyinya akan berubah",
      "Nama yang sama bunyinya dalam dua bahasa patut disimpan"
     ]
    ],
    "q": [
     [
      "Adakah alat nama ini percuma?",
-     "Ya. Tanpa akaun dan tanpa had dan semua kad boleh dimuat turun"
+     "Ya. Tanpa akaun, tanpa had dan semua kad boleh dimuat turun"
     ],
     [
      "Boleh saya daftar nama dari sini?",
@@ -178,16 +179,16 @@
   },
   "logo": {
    "t": "Buat logo percuma tanpa daftar: SVG dan PNG",
-   "d": "Tulis nama dan lihat logo melukis dirinya sendiri. Muat turun SVG, PNG lutsinar atau logo bergerak. Percuma tanpa daftar dan tanpa tera air.",
+   "d": "Tulis nama dan lihat logo melukis dirinya sendiri. Muat turun SVG, PNG lut sinar atau logo bergerak. Percuma tanpa daftar dan tanpa tera air.",
    "h": "Buat logo percuma yang melukis dirinya di depan anda",
-   "p": "Tulis nama di bawah dan pilih logo yang anda suka. Muat turun sebagai SVG atau PNG lutsinar atau logo yang melukis dirinya sendiri. Percuma tanpa daftar dan tanpa tera air",
+   "p": "Tulis nama di bawah dan pilih logo yang anda suka. Muat turun sebagai SVG, PNG lut sinar atau logo bergerak yang melukis dirinya sendiri. Percuma tanpa daftar dan tanpa tera air",
    "b": "Buat logo saya",
    "th": "Pembuat logo",
    "c": [
     "Setiap logo bermula di atas grid",
     "Bentuknya terisi dan warna datang paling akhir",
-    "Kemudian ia perlu hidup dalam semua saiz dan warna",
-    "Dan nampak kena pada papan tanda dan cawan dan telefon"
+    "Kemudian ia perlu sesuai dalam semua saiz dan warna",
+    "Dan nampak kena pada papan tanda, cawan dan telefon"
    ],
    "s": [
     [
@@ -201,25 +202,25 @@
       "Letak di sebelah pesaing",
       "Lihat dari hujung bilik"
      ],
-     "Jika gagal satu ujian betulkan bentuk sebelum menyentuh warna"
+     "Jika gagal satu ujian, betulkan bentuk sebelum menyentuh warna"
     ],
     [
-     "SVG atau PNG dan bila gunanya",
+     "SVG atau PNG: bila guna yang mana",
      "SVG dibina daripada garisan dan kekal tajam pada cop dan papan iklan. Itulah yang anda hantar kepada pencetak",
-     "PNG ialah imej berlatar lutsinar. Guna untuk hantaran dan dokumen",
+     "PNG ialah imej berlatar lut sinar. Guna untuk hantaran dan dokumen",
      "Fail bergerak terbuka dalam semua pelayar dan boleh diletak di laman web anda"
     ],
     [
      "Bila logo percuma sudah cukup",
      "Ia cukup untuk menguji idea atau membuka halaman kecil",
-     "Alat ini membina bentuk dengan peraturan jadi orang lain mungkin dapat yang serupa dan sukar untuk melindunginya",
-     "Apabila orang mula membayar anda tibalah masanya untuk identiti yang tiada pada orang lain"
+     "Alat ini membina bentuk dengan peraturan, jadi orang lain mungkin dapat yang serupa dan sukar untuk melindunginya",
+     "Apabila orang mula membayar anda, tibalah masanya untuk identiti yang tiada pada orang lain"
     ],
     [
      "Warna datang paling akhir",
-     "Bentuk yang lemah bersembunyi di sebalik warna cantik jadi mula dengan hitam putih",
-     "Apabila saya membina jenama saya bertanya tentang pelanggan dahulu",
-     "Kemudian saya melukis sehingga satu idea enggan pergi dan barulah saya buka warna"
+     "Bentuk yang lemah bersembunyi di sebalik warna cantik, jadi mula dengan hitam putih",
+     "Apabila saya membina jenama, saya bertanya tentang pelanggan dahulu",
+     "Kemudian saya melukis sehingga satu idea melekat di kepala, barulah saya pilih warna"
     ]
    ],
    "q": [
@@ -233,7 +234,7 @@
     ],
     [
      "Boleh guna tulisan Jawi dan tulisan lain?",
-     "Boleh. Huruf disimpan sebagai bentuk jadi logo sama pada semua peranti"
+     "Boleh. Huruf disimpan sebagai bentuk, jadi logo sama pada semua peranti"
     ]
    ],
    "x": {
@@ -242,19 +243,19 @@
     "tests": "Logo anda di lima tempat",
     "anim": "SVG bergerak",
     "again": "Lukis semula",
-    "hint": "Kotak kecil menunjukkan logo dalam warnanya sendiri dan hitam dan putih dan warna terbalik dan akhirnya sekecil ikon pelayar"
+    "hint": "Kotak kecil menunjukkan logo dalam warnanya sendiri, hitam, putih, warna terbalik dan akhirnya sekecil ikon pelayar"
    }
   },
   "qr": {
    "t": "QR code dengan logo: percuma dan tiada tarikh luput",
    "d": "Buat QR code dengan logo di tengah untuk pautan, WhatsApp atau Wi-Fi. Semak ia boleh diimbas sebelum muat turun PNG, SVG atau video. Percuma.",
    "h": "QR code dengan logo anda yang tidak akan luput",
-   "p": "Tampal pautan atau nombor WhatsApp di bawah dan tambah logo anda. Alat ini memberitahu sama ada kod masih boleh dibaca sebelum anda memuat turun. Pautan anda ditulis di dalam kod itu sendiri jadi ia tiada tarikh luput",
+   "p": "Tampal pautan atau nombor WhatsApp di bawah dan tambah logo anda. Alat ini memberitahu sama ada kod masih boleh dibaca sebelum anda memuat turun. Pautan anda ditulis di dalam kod itu sendiri, jadi ia tiada tarikh luput",
    "b": "Buat kod saya",
    "th": "Pembuat QR code",
    "c": [
     "Setiap petak kecil membawa sebahagian pautan anda",
-    "Logo menutup bahagian tengah dan kod membaiki yang hilang",
+    "Logo menutup bahagian tengah dan kod memulihkan bahagian yang hilang",
     "Letak rata dan biarkan tepi putih kosong",
     "Telefon membacanya dan membuka halaman anda"
    ],
@@ -269,9 +270,9 @@
     [
      "Kenapa QR code tidak boleh diimbas",
      [
-      "Warnanya terlalu cerah jadi guna gelap di atas putih",
-      "Tiada tepi jadi biarkan empat petak kosong di setiap sisi",
-      "Cetakan terlalu kecil jadi mula dengan lebar dua sentimeter",
+      "Warnanya terlalu cerah, jadi guna gelap di atas putih",
+      "Tiada tepi, jadi biarkan empat petak kosong di setiap sisi",
+      "Cetakan terlalu kecil, jadi mula dengan lebar dua sentimeter",
       "Pautan terlalu panjang dan petak menjadi halus",
       "Permukaannya melengkung atau berkilat"
      ],
@@ -279,17 +280,17 @@
     ],
     [
      "Kod untuk WhatsApp dan Wi-Fi",
-     "Untuk WhatsApp tulis nombor dengan kod negara dan mesej siap",
+     "Untuk WhatsApp, tulis nombor dengan kod negara dan mesej siap",
      "Pelanggan mengimbas dan perbualan terbuka dengan teks yang sudah ditulis",
-     "Kod Wi-Fi turut membawa kata laluan jadi letak di tempat yang hanya tetamu anda nampak",
+     "Kod Wi-Fi turut membawa kata laluan, jadi letak di tempat yang hanya tetamu anda nampak",
      "Kod WhatsApp saya tergantung pada lencana di halaman utama saya"
     ],
     [
      "Kenapa sesetengah kod percuma berhenti berfungsi",
      "Sesetengah laman meletakkan pautan pendek mereka sendiri di dalam kod anda",
-     "Apabila pautan itu mati semua yang anda cetak turut mati",
+     "Apabila pautan itu mati, semua yang anda cetak turut mati",
      "Di sini kod membawa pautan anda sendiri dan tiada apa yang melalui saya",
-     "Jika pautan mungkin berubah halakan kod ke halaman di laman web anda sendiri"
+     "Jika pautan mungkin berubah, halakan kod ke halaman di laman web anda sendiri"
     ]
    ],
    "q": [
@@ -340,7 +341,7 @@
    "s": [
     [
      "Kenapa aplikasi azan senyap di Android",
-     "Saya membina Yabqa iaitu aplikasi percuma untuk Al-Quran dan waktu solat dan inilah bahagian yang telefon buat jadi susah",
+     "Saya membina Yabqa, aplikasi percuma untuk Al-Quran dan waktu solat, dan inilah bahagian yang disukarkan oleh telefon",
      "Android mengehadkan aplikasi yang sudah lama tidak anda buka",
      "Sejak Android 14 aplikasi yang baru dipasang mungkin perlu kebenaran anda untuk berbunyi tepat pada minitnya",
      "Sesetengah jenama menambah penjimat bateri sendiri"
@@ -353,25 +354,25 @@
       "Buka Bateri dalam maklumat aplikasi dan pilih Tanpa had"
      ],
      "Namanya berbeza sedikit mengikut telefon",
-     "Samsung dan Xiaomi dan Oppo dan Huawei mungkin menyembunyikan satu lagi suis dan laman Don't kill my app menunjukkan tempatnya"
+     "Samsung, Xiaomi, Oppo dan Huawei mungkin menyembunyikan satu lagi suis dan laman Don't kill my app menunjukkan tempatnya"
     ],
     [
      "Masukkan waktu ke dalam kalendar",
      [
       "Pilih bandar dan kaedah yang diikuti masjid anda",
       "Muat turun fail",
-      "Di iPhone buka fail dan tambah semua ke kalendar baharu",
-      "Untuk Android buka Google Calendar di komputer kemudian Tetapan dan Import",
+      "Di iPhone, buka fail dan tambah semua ke kalendar baharu",
+      "Untuk Android, buka Google Calendar di komputer, kemudian Tetapan dan Import",
       "Hidupkan pemberitahuan untuk kalendar itu"
      ],
-     "Fail ini cukup untuk 30 hari jadi datang semula untuk yang berikutnya"
+     "Fail ini cukup untuk 30 hari, jadi datang semula untuk yang berikutnya"
     ],
     [
      "Kenapa dua aplikasi menunjukkan waktu berbeza",
      "Subuh dan Isyak bergantung pada sejauh mana matahari di bawah ufuk",
      "Setiap pihak berkuasa memakai sudut sendiri dan bezanya boleh beberapa minit",
-     "Di Malaysia ikut waktu rasmi JAKIM untuk zon anda",
-     "Jika masjid anda menyebut waktu lain ikutlah masjid anda"
+     "Di Malaysia, ikut waktu rasmi JAKIM untuk zon anda",
+     "Jika masjid anda menyebut waktu lain, ikutlah masjid anda"
     ]
    ],
    "q": [
@@ -432,7 +433,7 @@
      "Kenapa carian terlepas perkataan yang ada di situ",
      "Setiap baris ialah aksara tersendiri yang datang selepas hurufnya",
      "Jadi perkataan berbaris lebih panjang daripada perkataan sama tanpa baris",
-     "Manusia membacanya sama tetapi carian biasa membandingkannya aksara demi aksara"
+     "Manusia membacanya sama, tetapi carian biasa membandingkannya aksara demi aksara"
     ],
     [
      "Buat di laman web atau aplikasi anda",
@@ -493,12 +494,12 @@
   "gpt": {
    "t": "Cara muncul di ChatGPT: fail percuma untuk laman anda",
    "d": "Semak sama ada robots.txt anda menyekat carian ChatGPT. Isi maklumat anda dan ambil schema, robots.txt dan llms.txt yang siap untuk laman anda.",
-   "h": "Cara muncul di ChatGPT bila orang mencari kerja anda",
-   "p": "ChatGPT hanya boleh memetik halaman yang boleh dibuka dan difahami. Benarkan robot cariannya masuk dan tulis dengan jelas siapa anda dan apa yang anda buat. Isi alat ini dan ambil tiga fail siap. Ia membantu AI memahami anda tetapi tiada siapa boleh menjanjikan tempat dalam jawapan",
+   "h": "Cara muncul di ChatGPT bila orang mencari khidmat anda",
+   "p": "ChatGPT hanya boleh memetik halaman yang boleh dibuka dan difahami. Benarkan robot cariannya masuk dan tulis dengan jelas siapa anda dan apa yang anda buat. Isi borang ini dan ambil tiga fail siap. Ia membantu AI memahami anda, tetapi tiada siapa boleh menjanjikan tempat dalam jawapan",
    "b": "Buat fail saya",
    "th": "Fail yang memperkenalkan anda kepada AI",
    "c": [
-    "Seseorang mencari orang yang membuat kerja anda",
+    "Seseorang mencari orang yang melakukan kerja seperti anda",
     "Robot tiba di laman anda dan pintunya tertutup",
     "Buka pintu dan letak fakta yang jelas di sebaliknya",
     "Kini jawapan boleh menyebut nama dan pautan anda"
@@ -507,7 +508,7 @@
     [
      "Mulakan dengan pintu",
      "Carian ChatGPT menggunakan robot bernama OAI-SearchBot",
-     "Jika robots.txt anda menyekatnya halaman anda tidak akan muncul dalam jawapan cariannya",
+     "Jika robots.txt anda menyekatnya, halaman anda tidak akan muncul dalam jawapan cariannya",
      "GPTBot ialah robot lain yang mengumpul halaman untuk latihan. Anda boleh menyekatnya dan masih muncul dalam carian",
      "OpenAI berkata perubahan pada fail ini boleh mengambil masa kira-kira sehari"
     ],
@@ -525,7 +526,7 @@
      "Apa yang dibuat oleh setiap fail",
      "Blok schema memberitahu enjin carian bahawa nama, kerja dan akaun ini milik seorang yang sama",
      "Fail robots.txt menyatakan siapa yang boleh masuk",
-     "Fail llms.txt ialah ringkasan pendek yang dibaca oleh sesetengah alat. Google berkata ia tidak memerlukannya jadi anggaplah ia tambahan"
+     "Fail llms.txt ialah ringkasan pendek yang dibaca oleh sesetengah alat. Google berkata ia tidak memerlukannya, jadi anggaplah ia tambahan"
     ],
     [
      "Biar laman lain bercakap tentang anda",
@@ -542,7 +543,7 @@
     ],
     [
      "Berapa lama masanya?",
-     "Tiada siapa boleh memberi tarikh. Buka pintu dahulu kemudian tanya tiga soalan dalam alat ini sebulan sekali dan catat perubahannya"
+     "Tiada siapa boleh memberi tarikh. Buka pintu dahulu, kemudian tanya tiga soalan dalam alat ini sebulan sekali dan catat perubahannya"
     ],
     [
      "Perlukah saya fail llms.txt?",
@@ -565,7 +566,7 @@
      "Kuala Lumpur",
      "Sara mengambil gambar majlis kecil dan menyerahkan album dalam dua minggu"
     ],
-    "hint": "Tampal blok schema dalam head halaman utama dan letak dua fail teks itu dalam folder utama laman. Jika anda sudah ada robots.txt tambah baris ini dan jangan gantikannya",
+    "hint": "Tampal blok schema dalam head halaman utama dan letak dua fail teks itu dalam folder utama laman. Jika anda sudah ada robots.txt, tambah baris ini tanpa menggantikan fail itu",
     "ask": "Tanya ChatGPT soalan ini dan lihat sama ada ia mengenali anda",
     "asks": [
      "Siapa {n} di {c}?",
@@ -590,7 +591,7 @@
     "Alat ini membaca logo anda dan mencari tepinya",
     "Satu titik cahaya melukis setiap garis",
     "Warna masuk pada saat yang sesuai",
-    "Kemudian ia bermain dalam video, laman web dan telefon anda"
+    "Kemudian ia dimainkan dalam video, laman web dan telefon anda"
    ],
    "s": [
     [
@@ -605,7 +606,7 @@
     [
      "Video atau SVG bergerak",
      "Guna video untuk reels dan permulaan klip anda",
-     "Guna SVG untuk laman web kerana ia dibuka dalam semua pelayar moden dan bermain sendiri",
+     "Guna SVG untuk laman web kerana ia dibuka dalam semua pelayar moden dan dimainkan secara automatik",
      "Garis dalam SVG kekal tajam dan logo akhirnya ialah imej lut sinar"
     ],
     [
@@ -619,16 +620,16 @@
     ],
     [
      "Bagaimana helah ini berfungsi dalam kod",
-     "Setiap tepi ialah garis sempang dan sempangnya sepanjang tepi itu",
+     "Setiap tepi ialah garis putus-putus dan satu sempangnya sepanjang tepi itu",
      "Tolak sempang itu dan garis hilang. Tarik semula dan garis melukis dirinya",
-     "Dalam CSS ia ialah stroke-dasharray dengan stroke-dashoffset",
-     "Bila saya menggerakkan jenama saya mulakan dengan idea di sebalik tandanya supaya gerakan itu bercerita tentangnya"
+     "Dalam CSS ia ialah stroke-dasharray dan stroke-dashoffset",
+     "Bila saya menggerakkan jenama, saya mulakan dengan idea di sebalik tandanya supaya gerakan itu bercerita tentangnya"
     ]
    ],
    "q": [
     [
      "Adakah animasi logo ini percuma?",
-     "Ya. Tanpa akaun dan tanpa tera air termasuk untuk kerja berbayar"
+     "Ya. Tanpa akaun dan tanpa tera air, termasuk untuk kerja berbayar"
     ],
     [
      "Apa format videonya?",
@@ -636,7 +637,7 @@
     ],
     [
      "Boleh latarnya lut sinar?",
-     "Video ada warna latar. Untuk latar lut sinar buka SVG dalam editor dan padam segi empat yang pertama"
+     "Video ada warna latar. Untuk latar lut sinar, buka SVG dalam editor dan padam segi empat yang pertama"
     ]
    ],
    "x": {
@@ -692,13 +693,13 @@
       "Letak produk paling laris di atas",
       "Guna nama yang pendek"
      ],
-     "Saya mengurus Wamory iaitu kedai dalam talian untuk ibu dan bayi. Gambar jelas dengan harga jelas ialah perkara pertama yang saya semak"
+     "Saya mengurus Wamory, kedai dalam talian untuk ibu dan bayi. Gambar jelas dengan harga jelas ialah perkara pertama yang saya semak"
     ],
     [
      "Bila anda perlukan kedai penuh",
-     "Halaman ini tiada bayaran dan tidak mengira stok",
+     "Halaman ini tiada sistem bayaran dan tidak mengira stok",
      "Ia sesuai untuk dapur di rumah, kedai kecil atau idea baharu",
-     "Bila pesanan tidak lagi terkejar dengan tangan beralihlah ke kedai penuh"
+     "Bila pesanan tidak lagi terkejar dengan tangan, beralihlah ke kedai penuh"
     ]
    ],
    "q": [
@@ -746,19 +747,19 @@
    "t": "Arah kiblat online tanpa aplikasi: kompas dan matahari",
    "d": "Cari arah kiblat dari bandar anda dengan kompas dalam talian dan semak dengan matahari. Lihat sudut dan jarak ke Makkah. Percuma tanpa aplikasi.",
    "h": "Arah kiblat online dan cara menyemaknya dengan matahari",
-   "p": "Pilih bandar anda atau guna lokasi anda dan alat ini menunjukkan arah Kaabah. Di telefon kompas berpusing bersama anda. Jika kompas keliru cari matahari dan pusing sebanyak darjah yang dinyatakan",
+   "p": "Pilih bandar anda atau guna lokasi anda dan alat ini menunjukkan arah Kaabah. Di telefon kompas berpusing bersama anda. Jika kompas keliru, cari matahari dan pusing sebanyak darjah yang dinyatakan",
    "b": "Cari kiblat",
    "th": "Kompas kiblat",
    "c": [
     "Kiblat ialah laluan terpendek ke Makkah di atas glob",
-    "Logam dan magnet mengelirukan kompas telefon",
-    "Matahari sentiasa di tempatnya jadi ukur daripadanya",
+    "Logam dan magnet mengganggu kompas telefon",
+    "Matahari sentiasa di tempatnya, jadi ukur daripadanya",
     "Pusing sehingga anak panah bertemu Kaabah"
    ],
    "s": [
     [
      "Kenapa kompas telefon boleh silap",
-     "Telefon merasai medan magnet di sekelilingnya",
+     "Telefon mengesan medan magnet di sekelilingnya",
      "Sarung bermagnet, kereta atau meja logam boleh menarik jarumnya",
      "Jauhkan diri daripada logam, gerakkan telefon perlahan membentuk angka lapan dan cuba lagi"
     ],
@@ -779,10 +780,10 @@
      "Cara ini juga boleh di komputer kerana tidak memerlukan kompas"
     ],
     [
-     "Hari matahari menunjukkan kiblat",
+     "Hari apabila matahari menunjukkan kiblat",
      "Sekitar 27 dan 28 Mei serta 15 dan 16 Julai matahari hampir tepat di atas Kaabah",
      "Ia berlaku jam 12:18 pada bulan Mei dan 12:27 pada bulan Julai waktu Makkah",
-     "Jika anda nampak matahari pada saat itu arahnya ialah kiblat"
+     "Jika anda nampak matahari pada saat itu, arahnya ialah kiblat"
     ]
    ],
    "q": [
@@ -807,7 +808,7 @@
     "start": "Mulakan kompas",
     "flat": "Pegang telefon mendatar dan jauh dari logam",
     "pic": "Simpan sebagai gambar",
-    "hint": "Sudut ini tepat untuk tempat yang anda pilih. Kompas telefon boleh tersasar beberapa darjah jadi semak dengan matahari atau masjid anda",
+    "hint": "Sudut ini tepat untuk tempat yang anda pilih. Kompas telefon boleh tersasar beberapa darjah, jadi semak dengan matahari atau masjid anda",
     "nesw": [
      "U",
      "T",

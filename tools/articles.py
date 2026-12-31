@@ -77,7 +77,7 @@ def build(site, langs):
         secs = ''
         for h2, *ps in a['s']:
             secs += f'<section><h2>{esc(h2)}</h2>' + ''.join('<ol>' + ''.join(f'<li><span>{esc(x)}</span></li>' for x in p) + '</ol>' if isinstance(p, list) else f'<p>{esc(p)}</p>' for p in ps) + '</section>'
-        S = json.dumps({'S': a['x'], 'U': {'dl': u['dl'], 'copy': u['copy'], 'copied': u['copied'], 'fields': u['fields']}}, ensure_ascii=False).replace('</', '<\\/')
+        S = json.dumps({'S': a['x'], 'U': {'dl': u['dl'], 'dlf': u['dlf'], 'copy': u['copy'], 'copied': u['copied'], 'fields': u['fields']}}, ensure_ascii=False).replace('</', '<\\/')
         return url, head + f'''<article>
 <div class="wrap hero"><h1>{esc(a['h'])}</h1><p class="lead">{esc(a['p'])}</p><a class="btn lime" href="#tool">{esc(a['b'])}</a><p class="by"><a href="{home}">{esc(u['by'])}</a> <time datetime="{DATES[key]}">{esc(u['date2' if key in NEW else 'date'])}</time></p></div>
 <div class="wrap"><figure class="film dk" data-film="{key}"><canvas role="img" aria-label="{esc(' '.join(a['c']))}"></canvas><ol>{''.join(f'<li><button type="button">{esc(c)}</button></li>' for c in a['c'])}</ol></figure></div>

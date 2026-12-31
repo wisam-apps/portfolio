@@ -5,15 +5,16 @@
   "lang": "Dil seç",
   "arts": "Yazılar",
   "idxT": "Wisam Asim'den yazılar ve ücretsiz araçlar",
-  "idxD": "Tasarım, marka ve kod üzerine kısa yazılar. Her biri hareketle anlatır ve sana ücretsiz bir araç verir: logo, marka ismi, QR kod ve daha fazlası.",
-  "idxH": "Elin boş dönmeyeceğin yazılar",
-  "idxL": "Her yazı tek bir şeyi hareketle anlatır ve hemen kullanacağın ücretsiz bir araç verir",
+  "idxD": "Tasarım, marka ve kod üzerine kısa yazılar. Her biri animasyonla anlatır ve sana ücretsiz bir araç verir: logo, marka ismi, QR kod ve daha fazlası.",
+  "idxH": "Seni eli boş göndermeyen yazılar",
+  "idxL": "Her yazı tek bir şeyi animasyonla anlatır ve hemen kullanabileceğin ücretsiz bir araç verir",
   "all": "Tüm yazılar",
-  "by": "Yazan Wisam Asim",
+  "by": "Yazan: Wisam Asim",
   "date": "29 Aralık 2026",
   "date2": "31 Aralık 2026",
   "copy": "Kopyala",
   "dl": "İndir",
+  "dlf": "{f} indir",
   "copied": "Kopyalandı",
   "fields": [
    "Kahve",
@@ -44,14 +45,14 @@
     "Program harfleri yanlış taraftan diziyor",
     "Arapça sağdan başlar ve her harf yerine döner",
     "Her harf şekil değiştirir ve yanındakine tutunur",
-    "Harf aralığı kelimeyi koparır o yüzden sıfırda bırak"
+    "Harf aralığı kelimeyi koparır, o yüzden sıfırda bırak"
    ],
    "s": [
     [
      "Arapça harfler neden ayrı çıkıyor",
      "Arapça harflerin çoğunun dört şekli var ve hangisinin geleceğine komşu harfler karar verir",
      "Bunu bilmeyen program her harfi tek başına yazar ve soldan başlar",
-     "Kelime hâlâ orada ama kimse okuyamaz"
+     "Kelime hâlâ orada, ama kimse okuyamaz"
     ],
     [
      "After Effects ve Premiere Pro'da nasıl düzelir",
@@ -69,7 +70,7 @@
      "Word, CapCut ve diğerlerinde nasıl düzelir",
      "Word'de yazmaya başlamadan önce sağdan sola paragraf düğmesine bas",
      "CapCut ya da başka bir program satırı yine bozuyorsa araçtaki görseli kullan",
-     "Görsel net ve arka planı şeffaf yani videonun üstüne logo gibi koyarsın"
+     "Görsel net ve arka planı şeffaf, yani videonun üstüne logo gibi koyarsın"
     ],
     [
      "Okuyamasan bile Arapçayı kontrol et",
@@ -79,13 +80,13 @@
       "Nokta en solda durur",
       "Sayılar yine soldan sağa okunur"
      ],
-     "Arapça konuşuyorum ve hareketli grafik yapıyorum ve ilk baktığım dört şey bunlar"
+     "Arapça konuşuyorum, hareketli grafik yapıyorum ve ilk baktığım dört şey bunlar"
     ]
    ],
    "q": [
     [
      "Arapça yazım neden ters çıkıyor?",
-     "Program yazıyı soldan sağa okuyor ama Arapça sağdan sola gider. Orta Doğu dilleri desteğini aç ya da bu sayfadaki aracı kullan"
+     "Program yazıyı soldan sağa okuyor, ama Arapça sağdan sola gider. Orta Doğu dilleri desteğini aç ya da bu sayfadaki aracı kullan"
     ],
     [
      "Önce hangi düğmeyi kullanayım?",
@@ -98,7 +99,7 @@
    ],
    "x": {
     "in": "Arapça yazını yapıştır",
-    "bad": "Bozuk programda böyle görünür",
+    "bad": "Hatalı programda böyle görünür",
     "good": "Böyle görünmeli",
     "m1": "Birleşik ve ters kopyala",
     "m2": "Sadece birleşik kopyala",
@@ -110,7 +111,7 @@
    "t": "Marka ismi bulma aracı: ücretsiz ve logolu",
    "d": "Alanını seç ve dokuz marka ismi fikri al. Her isim logosuyla birlikte bir kartta gelir ve kartı ücretsiz indirirsin. Üyelik yok.",
    "h": "Marka ismi bulma ve yanında hazır logo",
-   "p": "İyi bir marka ismi kısadır ve kolay söylenir ve senin alanında kimse onu kullanmaz. Aşağıdan alanını seç ve her seferinde dokuz isim al. Her isim ücretsiz indireceğin bir kartta logosuyla gelir",
+   "p": "İyi bir marka ismi kısadır, kolay söylenir ve alanında başka kimse kullanmaz. Aşağıdan alanını seç ve her seferinde dokuz isim al. Her isim ücretsiz indireceğin bir kartta logosuyla gelir",
    "b": "Bana isim ver",
    "th": "Marka ismi bulucu",
    "c": [
@@ -131,7 +132,7 @@
      "İsme âşık olmadan önce onu dene",
      [
       "Telefonda söyle ve karşındakinden yazmasını iste",
-      "Küçük harfle ve boşluksuz yaz ve bir daha oku",
+      "Küçük harfle ve boşluksuz yaz, sonra bir daha oku",
       "Müşterilerinin dillerinde ne demek olduğunu sor",
       "Tek renkte ve uygulama simgesi kadar küçükken bak"
      ]
@@ -144,24 +145,24 @@
       "Kendi ülkendeki marka sicilinde ara",
       "Alan adına ve sosyal medya hesaplarına aynı gün bak"
      ],
-     "Araç sesleri karıştırır yani çıkan isim zaten birinin olabilir",
+     "Araç sesleri karıştırır, yani çıkan isim zaten birinin olabilir",
      "Önce kontrol et sonra bastır"
     ],
     [
      "Müşterilerin iki dil konuşuyorsa",
      "İsmi iki alfabeyle yaz ve insanlara okut",
-     "Arapçada P ve V için harf yok o yüzden söylenirken ses değişir",
+     "Arapçada P ve V için harf yok, o yüzden söylenirken ses değişir",
      "İki dilde aynı duyulan ismi elinden bırakma"
     ]
    ],
    "q": [
     [
      "İsim bulma aracı ücretsiz mi?",
-     "Evet. Hesap ve sınır yok ve bütün kartları indirebilirsin"
+     "Evet. Hesap yok, sınır yok ve bütün kartları indirebilirsin"
     ],
     [
      "Buradan aldığım ismi tescil ettirebilir miyim?",
-     "Ülkende ve alanında kimsenin olmadığını gördükten sonra başvurabilirsin. Araç senin yerine marka kontrolü yapmaz"
+     "Ülkende ve alanında kimseye ait olmadığını gördükten sonra başvurabilirsin. Araç senin yerine marka kontrolü yapmaz"
     ],
     [
      "Marka ismi ne kadar uzun olmalı?",
@@ -180,14 +181,14 @@
    "t": "Ücretsiz logo yapma: üyeliksiz SVG ve PNG indir",
    "d": "İsmini yaz ve logonun kendini çizmesini izle. SVG, şeffaf PNG ya da hareketli logo olarak indir. Ücretsiz, üyeliksiz ve filigransız.",
    "h": "Ücretsiz logo yap ve kendini çizmesini izle",
-   "p": "Aşağıya ismini yaz ve sevdiğin logoyu seç. SVG ya da şeffaf PNG olarak ya da kendini çizen logo olarak indir. Ücretsiz ve üyelik ya da filigran yok",
+   "p": "Aşağıya ismini yaz ve sevdiğin logoyu seç. SVG, şeffaf PNG ya da kendini çizen hareketli logo olarak indir. Ücretsiz, üyeliksiz ve filigransız",
    "b": "Logomu yap",
    "th": "Logo yapma aracı",
    "c": [
     "Her logo bir ızgarada başlar",
     "Şekil dolar ve renk en son gelir",
-    "Sonra her boyda ve her renkte yaşaması gerekir",
-    "Tabelada ve bardakta ve telefonda da iyi durmalı"
+    "Sonra her boyda ve her renkte işe yaraması gerekir",
+    "Tabelada, bardakta ve telefonda da iyi durmalı"
    ],
    "s": [
     [
@@ -195,7 +196,7 @@
      [
       "Tarayıcı simgesi kadar küçült",
       "Sadece siyahla bastır",
-      "Koyu zemine koy sonra bir fotoğrafın üstüne koy",
+      "Koyu zemine koy, sonra bir fotoğrafın üstüne koy",
       "Üç saniye bak ve ezberden çiz",
       "Ters çevir ve dengesine bak",
       "Rakiplerinin yanına koy",
@@ -204,7 +205,7 @@
      "Birinden kalırsa renge dokunmadan önce şekli düzelt"
     ],
     [
-     "SVG mi PNG mi ve hangisi ne zaman",
+     "SVG mi PNG mi, hangisi ne zaman",
      "SVG çizgilerden oluşur ve kaşede de billboardda da net kalır. Matbaaya bunu gönderirsin",
      "PNG arka planı şeffaf bir görseldir. Paylaşımlarda ve belgelerde kullan",
      "Hareketli dosya her tarayıcıda açılır ve sitene koyabilirsin"
@@ -212,14 +213,14 @@
     [
      "Ücretsiz logo ne zaman yeter",
      "Bir fikri denemek ya da küçük bir sayfa açmak için yeter",
-     "Araç şekilleri kurallarla kurar yani başkasına benzeri çıkabilir ve bu yüzden korumak zordur",
+     "Araç şekilleri kurallarla kurar, yani başkasına benzeri çıkabilir ve bu yüzden korumak zordur",
      "İnsanlar sana para ödemeye başladığında kimsede olmayan bir kimliğin zamanı gelmiştir"
     ],
     [
      "Renk en son gelir",
-     "Zayıf şekil güzel rengin arkasına saklanır o yüzden siyah beyaz başla",
+     "Zayıf şekil güzel rengin arkasına saklanır, o yüzden siyah beyaz başla",
      "Bir marka kurarken önce müşterileri sorarım",
-     "Sonra bir fikir gitmemekte direnene kadar çizerim ve renkleri ancak o zaman açarım"
+     "Sonra bir fikir aklımdan çıkmaz olana kadar çizerim ve renklere ancak o zaman geçerim"
     ]
    ],
    "q": [
@@ -242,14 +243,14 @@
     "tests": "Logon beş yerde",
     "anim": "Hareketli SVG",
     "again": "Yeniden çiz",
-    "hint": "Küçük kutular logonu kendi renklerinde sonra siyah sonra beyaz sonra ters renkte ve en son tarayıcı simgesi boyunda gösterir"
+    "hint": "Küçük kutular logonu kendi renklerinde, siyah, beyaz, ters renkte ve en son tarayıcı simgesi boyunda gösterir"
    }
   },
   "qr": {
    "t": "Logolu QR kod oluşturma: ücretsiz ve süresiz",
    "d": "Link, WhatsApp ya da Wi-Fi için ortası logolu QR kod oluştur. İndirmeden önce okunup okunmadığını gör. PNG, SVG ya da video. Ücretsiz ve üyeliksiz.",
-   "h": "Logonla süresi hiç dolmayan QR kod",
-   "p": "Linkini ya da WhatsApp numaranı aşağıya yapıştır ve logonu ekle. Araç indirmeden önce kodun hâlâ okunup okunmadığını söyler. Linkin kodun kendi içinde yazılı ve bu yüzden son kullanma tarihi yok",
+   "h": "Süresi hiç dolmayan logolu QR kod",
+   "p": "Linkini ya da WhatsApp numaranı aşağıya yapıştır ve logonu ekle. Araç indirmeden önce kodun hâlâ okunup okunmadığını söyler. Linkin kodun kendi içinde yazılı, bu yüzden süresi hiç dolmaz",
    "b": "Kodumu oluştur",
    "th": "QR kod oluşturucu",
    "c": [
@@ -269,9 +270,9 @@
     [
      "QR kod neden okunmaz",
      [
-      "Renk çok açık o yüzden beyaz üstüne koyu kullan",
-      "Kenar yok o yüzden her yanda dört boş kare bırak",
-      "Baskı çok küçük o yüzden en az iki santimetre genişlik ver",
+      "Renk çok açık, o yüzden beyaz üstüne koyu kullan",
+      "Kenar yok, o yüzden her yanda dört boş kare bırak",
+      "Baskı çok küçük, o yüzden en az iki santimetre genişlik ver",
       "Link çok uzun ve kareler minicik kalıyor",
       "Yüzey eğri ya da parlak"
      ],
@@ -281,15 +282,15 @@
      "WhatsApp ve Wi-Fi için kodlar",
      "WhatsApp için ülke koduyla numaranı ve hazır bir mesaj yaz",
      "Müşterin okutur ve sohbet yazılmış mesajla açılır",
-     "Wi-Fi kodu şifreyi de taşır o yüzden sadece misafirlerinin göreceği yere as",
+     "Wi-Fi kodu şifreyi de taşır, o yüzden sadece misafirlerinin göreceği yere as",
      "Benim WhatsApp kodum ana sayfamdaki yaka kartında asılı"
     ],
     [
-     "Bazı ücretsiz kodlar neden durur",
+     "Bazı ücretsiz kodlar neden bir süre sonra çalışmaz",
      "Bazı siteler koduna kendi kısa linkini koyar",
-     "O link kapanınca bastırdığın her şey de kapanır",
-     "Burada kod senin linkini taşır ve hiçbir şey benden geçmez",
-     "Linkin değişebilirse kodu kendi sitendeki bir sayfaya yönlendir"
+     "O link kapanınca bastırdığın her şey de çöpe gider",
+     "Burada kod senin linkini taşır ve hiçbir şey benim üzerimden geçmez",
+     "Linkin ileride değişebilecekse kodu kendi sitendeki bir sayfaya yönlendir"
     ]
    ],
    "q": [
@@ -328,7 +329,7 @@
    "t": "Ezan vakti takvimi: 30 gün telefonunda, ücretsiz",
    "d": "Şehrinin 30 günlük ezan vakitlerini ücretsiz takvim dosyası olarak indir. Ezan uygulaması çalmıyorsa düzelten üç ayar da burada.",
    "h": "Ezan uygulaması çalmıyor mu? Vakitleri takvimine ekle",
-   "p": "Ezan uygulaması çoğu zaman telefon pil için onu uyuttuğunda susar. Bildirimlere ve tam zamanlı alarmlara izin ver ve pili kısıtlamasız yap. Ya da aşağıdan önümüzdeki 30 günü indir ve takvimin sana hatırlatsın",
+   "p": "Ezan uygulaması çoğu zaman telefon pil tasarrufu için onu uyuttuğunda susar. Bildirimlere ve tam zamanlı alarmlara izin ver ve pil kullanımını kısıtlanmamış yap. Ya da aşağıdan önümüzdeki 30 günü indir ve takvimin sana hatırlatsın",
    "b": "Vakitleri göster",
    "th": "Takvimin için ezan vakitleri",
    "c": [
@@ -341,37 +342,37 @@
     [
      "Ezan uygulaması Android'de neden susar",
      "Kur'an ve namaz vakitleri için ücretsiz Yabqa uygulamasını yaptım ve telefonların en zorlaştırdığı yer burası",
-     "Android bir süredir açmadığın uygulamaları kısar",
+     "Android bir süredir açmadığın uygulamaları kısıtlar",
      "Android 14'ten beri yeni kurulan bir uygulama dakikasında çalmak için iznini isteyebilir",
      "Bazı markalar üstüne kendi pil tasarrufunu da ekler"
     ],
     [
-     "Uygulamayı geri getiren üç ayar",
+     "Uygulamayı yeniden çaldıran üç ayar",
      [
       "Uygulama bilgilerini aç ve bildirimlere izin ver",
-      "Özel uygulama erişimi sonra Alarmlar ve hatırlatıcılar bölümüne git ve uygulamaya izin ver",
+      "Özel uygulama erişimi, sonra Alarmlar ve hatırlatıcılar bölümüne git ve uygulamaya izin ver",
       "Uygulama bilgilerinde Pil bölümünü aç ve Kısıtlanmamış seç"
      ],
      "İsimler telefona göre biraz değişir",
-     "Samsung ve Xiaomi ve Oppo ve Huawei bir düğme daha saklayabilir ve Don't kill my app sitesi yerini gösterir"
+     "Samsung, Xiaomi, Oppo ve Huawei bir düğme daha saklayabilir ve Don't kill my app sitesi yerini gösterir"
     ],
     [
      "Vakitleri takvimine ekle",
      [
-      "Şehrini ve camiinin uyduğu yöntemi seç",
+      "Şehrini ve mahallendeki caminin uyduğu yöntemi seç",
       "Dosyayı indir",
       "iPhone'da dosyayı aç ve hepsini yeni bir takvime ekle",
-      "Android'de Google Takvim'i bilgisayarda aç sonra Ayarlar ve İçe aktar",
+      "Android için Google Takvim'i bilgisayarda aç, sonra Ayarlar ve İçe aktar bölümüne gir",
       "O takvimin bildirimlerini aç"
      ],
-     "Dosya 30 gün yeter sonra yenisi için buraya dön"
+     "Dosya 30 gün yeter, sonra yenisi için buraya dön"
     ],
     [
      "İki uygulama neden farklı vakit gösterir",
      "İmsak ve yatsı güneşin ufkun ne kadar altında olduğuna bağlı",
      "Her kurum kendi açısını kullanır ve fark dakikalarca olabilir",
      "İkindi için iki görüş var ve Hanefi asr-ı sani vakti daha geç gelir",
-     "Camiin farklı bir vakit söylüyorsa camiine uy"
+     "Mahallendeki camide vakit farklıysa camiye uy"
     ]
    ],
    "q": [
@@ -400,7 +401,7 @@
     "w5": "5 dakika önce",
     "w10": "10 dakika önce",
     "ics": "30 günü indir",
-    "hint": "Bu vakitler hesaplanmıştır ve camiinden birkaç dakika farklı olabilir",
+    "hint": "Bu vakitler hesaplanmıştır ve mahallendeki camiden birkaç dakika farklı olabilir",
     "month": "30 günün hepsini gör",
     "names": [
      "İmsak",
@@ -418,7 +419,7 @@
    "t": "Arapça hareke silme: metni harekesiz yap, ücretsiz",
    "d": "Arapça metni yapıştır ve harekeleri tek tıkla sil. Kopyala, indir ya da JavaScript, Python ve Google Sheets için hazır kodu al. Ücretsiz.",
    "h": "Arapça harekeleri sil ve metnin aramada bulunsun",
-   "p": "Arapça metnini aşağıya yapıştır ve harekelerin düşüşünü izle. Temiz metni kopyala ya da dosya olarak indir. Kod yazıyorsan aynı işi JavaScript, Python veya Google Sheets içinde yapan satırı da alabilirsin",
+   "p": "Arapça metnini aşağıya yapıştır ve harekelerin dökülüşünü izle. Temiz metni kopyala ya da dosya olarak indir. Kod yazıyorsan aynı işi JavaScript, Python veya Google Sheets içinde yapan satırı da alabilirsin",
    "b": "Metnimi temizle",
    "th": "Arapça hareke silme",
    "c": [
@@ -432,7 +433,7 @@
      "Arama orada duran kelimeyi neden kaçırır",
      "Her hareke harfinden sonra gelen ayrı bir karakterdir",
      "Bu yüzden harekeli kelime harekesiz halinden daha uzundur",
-     "İnsan ikisini aynı okur ama basit arama onları karakter karakter karşılaştırır"
+     "İnsan ikisini aynı okur, ama basit arama onları karakter karakter karşılaştırır"
     ],
     [
      "Sitende ya da uygulamanda böyle yap",
@@ -494,7 +495,7 @@
    "t": "ChatGPT'de görünmek: siten için ücretsiz dosyalar",
    "d": "robots.txt dosyan ChatGPT aramasını engelliyor mu bak. Bilgilerini doldur ve siten için hazır schema, robots.txt ve llms.txt dosyalarını al.",
    "h": "Biri senin işini sorduğunda ChatGPT'de görünmek",
-   "p": "ChatGPT yalnızca açabildiği ve anlayabildiği bir sayfayı kaynak gösterebilir. Arama robotunu içeri al ve kim olduğunu ve ne yaptığını açıkça yaz. Aracı doldur ve üç hazır dosya al. Seni anlamasına yardım ederler ama kimse sana cevapta yer sözü veremez",
+   "p": "ChatGPT yalnızca açabildiği ve anlayabildiği bir sayfayı kaynak gösterebilir. Arama robotunu içeri al, kim olduğunu ve ne yaptığını açıkça yaz. Formu doldur ve üç hazır dosya al. Seni anlamasına yardım ederler, ama kimse sana cevapta yer sözü veremez",
    "b": "Dosyalarımı hazırla",
    "th": "Seni yapay zekaya tanıtan dosyalar",
    "c": [
@@ -531,7 +532,7 @@
      "Başka siteler de senden söz etsin",
      "Senin sayfan yalnızca bir ses",
      "LinkedIn profilini tamamla ve sitene bağla",
-     "Müşterilerinden ve ortaklarından bağlantılı bir söz iste",
+     "Müşterilerinden ve iş ortaklarından bağlantı vererek senden söz etmelerini iste",
      "Ben de bulunmak istediğim için aynı dosyaları bu siteye koydum"
     ]
    ],
@@ -565,7 +566,7 @@
      "İstanbul",
      "Sara küçük düğünleri çeker ve albümü iki hafta içinde teslim eder"
     ],
-    "hint": "Schema bloğunu ana sayfanın head bölümüne yapıştır ve iki metin dosyasını sitenin ana klasörüne koy. Zaten bir robots.txt varsa satırları ekle ve dosyayı değiştirme",
+    "hint": "Schema bloğunu ana sayfanın head bölümüne yapıştır ve iki metin dosyasını sitenin ana klasörüne koy. Zaten bir robots.txt dosyan varsa onu silme, satırları içine ekle",
     "ask": "ChatGPT'ye bu soruları sor ve seni tanıyor mu gör",
     "asks": [
      "{c} şehrindeki {n} kimdir?",
@@ -597,7 +598,7 @@
      "İyi bir logo animasyonu nasıl olur",
      [
       "Üç ya da dört saniyenin altında kal",
-      "Tek bir fikri oynat ve gerisini sakin tut",
+      "Tek bir şeyi oynat ve gerisini sabit tut",
       "Logonun tamamıyla bitir ve bir saniye beklet",
       "Sessiz dene çünkü birçok kişi öyle izler"
      ]
@@ -647,7 +648,7 @@
     "size": "Boyut",
     "bg": "Arka plan",
     "speed": "Süre",
-    "video": "video",
+    "video": "Video",
     "again": "Yeniden oynat",
     "wait": "Kaydediliyor...",
     "novid": "Tarayıcın video kaydedemiyor. SVG dosyasını al",
@@ -671,7 +672,7 @@
     [
      "Siparişler sohbette neden kaybolur",
      "Müşteri fiyatı sorar, sonra bedeni, sonra teslimatı",
-     "Her soru dikkatin dağılması ve gitmek için bir fırsattır",
+     "Her soruda müşterinin dikkati dağılabilir ve gidebilir",
      "Fotoğraflı ve fiyatlı bir sayfa sorulmadan cevap verir"
     ],
     [
@@ -732,7 +733,7 @@
     "price": "Fiyat",
     "del": "Kaldır",
     "get": "Sayfamı indir",
-    "qr": "Ona QR kod yap",
+    "qr": "Sayfa için QR kod yap",
     "prev": "Sayfanın önizlemesi",
     "hint": "Sayfan hazır. Paylaşmadan önce kendine bir deneme siparişi gönder",
     "need": "Sayfayı indirmek için WhatsApp numaranı ülke koduyla yaz",
@@ -752,7 +753,7 @@
    "c": [
     "Kıble dünya üzerinde Mekke'ye giden en kısa yoldur",
     "Metal ve mıknatıs telefon pusulasını şaşırtır",
-    "Güneş hep yerindedir, o halde ondan ölç",
+    "Güneş yanılmaz, ölçmeye ondan başla",
     "Ok Kâbe ile buluşana kadar dön"
    ],
    "s": [
@@ -807,15 +808,15 @@
     "start": "Pusulayı başlat",
     "flat": "Telefonu yatay ve metalden uzak tut",
     "pic": "Resim olarak kaydet",
-    "hint": "Açı seçtiğin yer için doğrudur. Telefon pusulası birkaç derece şaşabilir, bu yüzden güneşle ya da camine bakarak doğrula",
+    "hint": "Açı seçtiğin yer için doğrudur. Telefon pusulası birkaç derece şaşabilir, bu yüzden güneşle ya da mahallendeki camiyle doğrula",
     "nesw": [
      "K",
      "D",
      "G",
      "B"
     ],
-    "sunR": "Güneşe dön ve {n}° sağa dön",
-    "sunL": "Güneşe dön ve {n}° sola dön",
+    "sunR": "Yüzünü güneşe ver ve {n}° sağa dön",
+    "sunL": "Yüzünü güneşe ver ve {n}° sola dön",
     "sun0": "Şimdi güneşe dön. Kıble tam orada",
     "dark": "Güneş şu an batmış ya da çok yüksekte. Daha alçaktayken yeniden gel",
     "yes": "Kıble burası",
@@ -825,7 +826,7 @@
     "none": "Bu cihazda pusula yok. Güneşi kullan ya da sayfayı telefonunda aç",
     "no": "Konum kapalı",
     "here": "Konumum",
-    "title": "{c} için kıble"
+    "title": "{c}: kıble yönü"
    }
   }
  }

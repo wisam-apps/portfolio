@@ -5,15 +5,16 @@
   "lang": "Sprache wählen",
   "arts": "Artikel",
   "idxT": "Artikel und kostenlose Tools von Wisam Asim",
-  "idxD": "Kurze Artikel über Design, Marken und Code. Jeder erklärt mit Bewegung und schenkt dir ein Tool: Logo, Firmenname, QR-Code und mehr.",
+  "idxD": "Kurze Artikel über Design, Marken und Code. Jeder erklärt mit Animation und schenkt dir ein Tool: Logo, Firmenname, QR-Code und mehr.",
   "idxH": "Artikel, aus denen du etwas mitnimmst",
-  "idxL": "Jeder erklärt eine Sache in Bewegung und gibt dir ein kostenloses Tool, das du sofort nutzen kannst",
+  "idxL": "Jeder erklärt eine Sache mit einer Animation und gibt dir ein kostenloses Tool, das du sofort nutzen kannst",
   "all": "Alle Artikel",
   "by": "Von Wisam Asim",
   "date": "29. Dezember 2026",
   "date2": "31. Dezember 2026",
   "copy": "Kopieren",
   "dl": "Herunterladen",
+  "dlf": "{f} herunterladen",
   "copied": "Kopiert",
   "fields": [
    "Kaffee",
@@ -79,7 +80,7 @@
       "Der Punkt steht ganz links",
       "Zahlen liest man weiter von links nach rechts"
      ],
-     "Ich spreche Arabisch und gestalte Motion Design und genau diese vier Dinge schaue ich zuerst an"
+     "Ich spreche Arabisch und arbeite im Motion Design. Genau diese vier Dinge prüfe ich zuerst"
     ]
    ],
    "q": [
@@ -125,7 +126,7 @@
      "Zwei oder drei Silben reichen",
      "Wer ihn einmal hört, sollte ihn schreiben können",
      "Ein Name, der nicht alles erklärt, lässt dir Platz zum Wachsen",
-     "Mein eigener Shop heißt Wamory. Er verkauft für Mütter und Babys und der Name musste das nie sagen"
+     "Mein eigener Shop heißt Wamory. Er verkauft Produkte für Mütter und Babys und der Name musste das nie sagen"
     ],
     [
      "Teste den Namen, bevor du dich verliebst",
@@ -151,7 +152,7 @@
      "Wenn deine Kunden zwei Sprachen sprechen",
      "Schreib den Namen in beiden Schriften und lass ihn vorlesen",
      "Im Arabischen gibt es keinen Buchstaben für P oder V, also ändert sich dort der Klang",
-     "Ein Name, der in beiden Sprachen gleich klingt, ist es wert"
+     "Ein Name, der in beiden Sprachen gleich klingt, ist Gold wert"
     ]
    ],
    "q": [
@@ -186,7 +187,7 @@
    "c": [
     "Jedes Logo beginnt auf einem Raster",
     "Die Form füllt sich und die Farbe kommt zuletzt",
-    "Dann muss es in jeder Größe und jeder Farbe leben",
+    "Dann muss es in jeder Größe und jeder Farbe funktionieren",
     "Und auf Schild, Becher und Handy gut aussehen"
    ],
    "s": [
@@ -204,7 +205,7 @@
      "Fällt es irgendwo durch, dann ändere erst die Form und nicht die Farbe"
     ],
     [
-     "SVG oder PNG und wann du was brauchst",
+     "SVG oder PNG? Wann du was brauchst",
      "SVG besteht aus Linien und bleibt auf dem Stempel und auf dem Plakat scharf. Das schickst du der Druckerei",
      "PNG ist ein Bild mit transparentem Hintergrund. Gut für Beiträge und Dokumente",
      "Die animierte Datei öffnet jeder Browser und du kannst sie auf deine Website setzen"
@@ -212,14 +213,14 @@
     [
      "Wann ein kostenloses Logo reicht",
      "Es reicht, um eine Idee zu testen oder eine kleine Seite zu starten",
-     "Das Tool baut Formen nach Regeln, also kann jemand ein ähnliches bekommen und das macht den Schutz schwer",
+     "Das Tool baut Formen nach Regeln, also kann jemand ein ähnliches bekommen. Schützen lässt es sich deshalb kaum",
      "Sobald Leute dich bezahlen, wird es Zeit für eine Identität, die sonst niemand hat"
     ],
     [
      "Die Farbe kommt zuletzt",
      "Eine schwache Form versteckt sich gern hinter einer schönen Farbe, also beginne in Schwarz und Weiß",
      "Wenn ich eine Marke baue, frage ich zuerst nach den Kunden",
-     "Dann zeichne ich, bis eine Idee nicht mehr gehen will, und erst dann öffne ich die Farben"
+     "Dann zeichne ich, bis mich eine Idee nicht mehr loslässt, und erst dann kommen die Farben dazu"
     ]
    ],
    "q": [
@@ -229,7 +230,7 @@
     ],
     [
      "Gibt es ein Wasserzeichen?",
-     "Nein. Du bekommst das saubere Logo ohne Zusatz"
+     "Nein. Du bekommst das reine Logo ohne Zusätze"
     ],
     [
      "Klappt es mit Umlauten und anderen Schriften?",
@@ -239,7 +240,7 @@
    "x": {
     "nm": "Dein Markenname",
     "more": "Mehr zeigen",
-    "tests": "Dein Logo an fünf Orten",
+    "tests": "Dein Logo in fünf Situationen",
     "anim": "Animiertes SVG",
     "again": "Noch einmal zeichnen",
     "hint": "Die kleinen Felder zeigen dein Logo in seinen Farben, in Schwarz, in Weiß, umgekehrt und zuletzt so klein wie ein Browser-Symbol"
@@ -261,7 +262,7 @@
    "s": [
     [
      "Wie groß darf das Logo sein?",
-     "Auf der höchsten Stufe kann ein QR-Code rund 30% seiner Daten wiederherstellen",
+     "Auf der höchsten Stufe kann ein QR-Code rund 30 % seiner Daten wiederherstellen",
      "Darum ist er auch mit einem Logo in der Mitte lesbar",
      "Der Balken im Tool zeigt, wie viel davon du schon verbraucht hast",
      "Bleib im grünen Bereich und heb den Rest für Kratzer und schlechtes Licht auf"
@@ -269,9 +270,9 @@
     [
      "Warum sich ein QR-Code nicht scannen lässt",
      [
-      "Die Farbe ist zu hell, also dunkel auf weiß",
-      "Der Rand fehlt, also vier leere Quadrate auf jeder Seite",
-      "Der Druck ist zu klein, also mindestens zwei Zentimeter breit",
+      "Die Farbe ist zu hell, nimm Dunkel auf Weiß",
+      "Der Rand fehlt, lass auf jeder Seite vier Quadrate frei",
+      "Der Druck ist zu klein, nimm mindestens zwei Zentimeter Breite",
       "Der Link ist zu lang und die Quadrate werden winzig",
       "Die Fläche ist gebogen oder glänzt"
      ],
@@ -282,12 +283,12 @@
      "Für WhatsApp gibst du deine Nummer mit Ländervorwahl und eine fertige Nachricht ein",
      "Dein Kunde scannt und der Chat öffnet sich mit dem fertigen Text",
      "Ein WLAN-Code enthält auch das Passwort, also häng ihn nur dort auf, wo ihn deine Gäste sehen",
-     "Mein eigener WhatsApp-Code hängt am Ausweis auf meiner Startseite"
+     "Mein eigener WhatsApp-Code hängt am Namensschild auf meiner Startseite"
     ],
     [
-     "Warum manche kostenlosen Codes aufhören",
+     "Warum manche kostenlosen Codes plötzlich nicht mehr gehen",
      "Einige Websites schreiben ihren eigenen Kurzlink in deinen Code",
-     "Endet dieser Link, endet auch alles, was du gedruckt hast",
+     "Wird dieser Link abgeschaltet, ist alles Gedruckte wertlos",
      "Hier steht dein eigener Link im Code und nichts läuft über mich",
      "Ändert sich dein Link vielleicht später, dann verweise auf eine Seite deiner eigenen Website"
     ]
@@ -349,7 +350,7 @@
      "Drei Einstellungen, die den Adhan zurückbringen",
      [
       "Öffne die App-Info und erlaube Benachrichtigungen",
-      "Geh zu Spezieller App-Zugriff, dann Alarme und Erinnerungen und erlaube die App",
+      "Geh zu Spezieller App-Zugriff, dann Wecker und Erinnerungen und erlaube die App",
       "Öffne in der App-Info den Punkt Akku und wähle Uneingeschränkt"
      ],
      "Die Namen sind je nach Handy etwas anders",
@@ -368,7 +369,7 @@
     ],
     [
      "Warum zwei Apps verschiedene Zeiten zeigen",
-     "Fadschr und Ischa hängen davon ab, wie tief die Sonne unter dem Horizont steht",
+     "Fajr und Isha hängen davon ab, wie tief die Sonne unter dem Horizont steht",
      "Jede Behörde nutzt ihren eigenen Winkel und der Unterschied kann viele Minuten betragen",
      "Für Asr gibt es zwei Ansichten und die hanafitische Zeit liegt später",
      "Sagt deine Moschee etwas anderes, dann folge deiner Moschee"
@@ -403,12 +404,12 @@
     "hint": "Diese Zeiten sind berechnet und können um ein paar Minuten von deiner Moschee abweichen",
     "month": "Alle 30 Tage ansehen",
     "names": [
-     "Fadschr",
+     "Fajr",
      "Aufgang",
      "Dhuhr",
      "Asr",
      "Maghrib",
-     "Ischa"
+     "Isha"
     ],
     "cal": "Gebetszeiten",
     "no": "Standort ist aus"
@@ -437,7 +438,7 @@
     [
      "So geht es auf deiner Website oder in deiner App",
      [
-      "Lass den Originaltext wie er ist und zeige ihn den Menschen",
+      "Lass den Originaltext wie er ist und zeige ihn deinen Lesern",
       "Lege eine zweite Kopie ohne Vokalzeichen nur für die Suche an",
       "Säubere auch das, was Besucher eintippen",
       "Vergleiche die saubere Kopie mit der sauberen Eingabe"
@@ -447,14 +448,14 @@
     [
      "Buchstaben, die jeder anders tippt",
      "Viele schreiben Alif ohne Hamza oder beenden ein Wort mit Ha statt Ta marbuta",
-     "Die vier Optionen im Werkzeug führen diese Formen zusammen",
+     "Die vier Optionen im Tool führen diese Formen zusammen",
      "Nutze sie nur für die Suche, denn sie ändern die Schreibweise"
     ],
     [
      "Wann die Zeichen bleiben sollten",
      [
-      "Korantext, den Menschen lesen",
-      "Gedichte und Lektionen für Kinder",
+      "Korantext zum Lesen",
+      "Gedichte und Lerntexte für Kinder",
       "Ein Wort, das ohne sie etwas anderes bedeutet"
      ],
      "Entferne sie aus der Suchkopie und lass die Seite selbst unberührt"
@@ -471,7 +472,7 @@
     ],
     [
      "Kann ich eine ganze Datei säubern?",
-     "Ja. Öffne eine TXT-, CSV- oder SRT-Datei im Werkzeug und lade die saubere Kopie herunter"
+     "Ja. Öffne eine TXT-, CSV- oder SRT-Datei im Tool und lade die saubere Kopie herunter"
     ]
    ],
    "x": {
@@ -487,28 +488,28 @@
     ],
     "file": "Oder eine Datei öffnen",
     "hint": "Lass den Originaltext des Korans wie er ist und nutze die saubere Kopie nur für die Suche",
-    "code": "Nimm den Code"
+    "code": "Der fertige Code"
    }
   },
   "gpt": {
    "t": "In ChatGPT gefunden werden: Dateien für deine Website",
    "d": "Prüfe, ob deine robots.txt die ChatGPT-Suche blockiert. Trage deine Angaben ein und nimm Schema, robots.txt und llms.txt fertig mit. Kostenlos.",
    "h": "In ChatGPT gefunden werden, wenn jemand nach deiner Arbeit fragt",
-   "p": "ChatGPT kann nur eine Seite zitieren, die es öffnen und verstehen kann. Lass den Suchroboter hinein und schreibe klar, wer du bist und was du machst. Fülle das Werkzeug aus und nimm drei fertige Dateien mit. Sie helfen beim Verstehen, aber einen Platz in der Antwort kann niemand versprechen",
+   "p": "ChatGPT kann nur eine Seite zitieren, die es öffnen und verstehen kann. Lass den Suchbot hinein und schreibe klar, wer du bist und was du machst. Fülle das Formular aus und nimm drei fertige Dateien mit. Sie helfen beim Verstehen, aber einen Platz in der Antwort kann niemand versprechen",
    "b": "Meine Dateien erstellen",
    "th": "Dateien, die dich der KI vorstellen",
    "c": [
     "Jemand sucht einen Menschen, der macht, was du machst",
-    "Der Roboter erreicht deine Seite und die Tür ist zu",
+    "Der Bot erreicht deine Seite und die Tür ist zu",
     "Öffne die Tür und lass klare Fakten dahinter",
     "Jetzt kann die Antwort dich nennen und verlinken"
    ],
    "s": [
     [
      "Fang mit der Tür an",
-     "Die ChatGPT-Suche nutzt einen Roboter namens OAI-SearchBot",
+     "Die ChatGPT-Suche nutzt einen Bot namens OAI-SearchBot",
      "Blockiert ihn deine robots.txt, erscheinen deine Seiten nicht in den Suchantworten",
-     "GPTBot ist ein anderer Roboter, der Seiten für das Training sammelt. Du kannst ihn sperren und trotzdem in der Suche erscheinen",
+     "GPTBot ist ein anderer Bot, der Seiten für das Training sammelt. Du kannst ihn sperren und trotzdem in der Suche erscheinen",
      "Laut OpenAI kann es etwa einen Tag dauern, bis eine Änderung wirkt"
     ],
     [
@@ -518,14 +519,14 @@
       "Nenne deine Stadt und für wen du arbeitest",
       "Beantworte auf jeder Seite eine echte Frage",
       "Schreibe Belege als Text und nicht nur in Bilder",
-      "Nutze überall denselben Namen und Beruf"
+      "Nenne überall denselben Namen und Beruf"
      ]
     ],
     [
      "Was jede Datei macht",
      "Der Schema-Block sagt Suchmaschinen, dass Name, Beruf und Konten zu einer Person gehören",
      "Die robots.txt sagt, wer hinein darf",
-     "Die llms.txt ist eine kurze Zusammenfassung, die manche Werkzeuge lesen. Google sagt, dass es sie nicht braucht, also sieh sie als Zugabe"
+     "Die llms.txt ist eine kurze Zusammenfassung, die manche Tools lesen. Google sagt, dass es sie nicht braucht, also sieh sie als Zugabe"
     ],
     [
      "Lass andere Seiten über dich sprechen",
@@ -538,11 +539,11 @@
    "q": [
     [
      "Kann ich für einen Platz in den Antworten bezahlen?",
-     "Anzeigen sind von Antworten getrennt. Lass den Suchroboter hinein und schreibe nützliche Seiten, die andere erwähnen"
+     "Anzeigen sind von Antworten getrennt. Lass den Suchbot hinein und schreibe nützliche Seiten, die andere erwähnen"
     ],
     [
      "Wie lange dauert es?",
-     "Ein Datum kann dir niemand nennen. Öffne zuerst die Tür, stelle dann einmal im Monat die drei Fragen aus dem Werkzeug und notiere, was sich ändert"
+     "Ein Datum kann dir niemand nennen. Öffne zuerst die Tür, stelle dann einmal im Monat die drei Fragen aus dem Tool und notiere, was sich ändert"
     ],
     [
      "Brauche ich eine llms.txt?",
@@ -583,11 +584,11 @@
    "t": "Logo animieren kostenlos: als Video oder SVG",
    "d": "Lade dein Logo hoch und sieh zu, wie es sich Linie für Linie zeichnet. Als Video oder animiertes SVG herunterladen. Ohne Anmeldung und Wasserzeichen.",
    "h": "Logo animieren und zusehen, wie es sich selbst zeichnet",
-   "p": "Lade dein Logo unten hoch. Ein Lichtpunkt läuft an den Kanten entlang und dann kommen die Farben. Nimm es als Video für deine Beiträge oder als animiertes SVG für deine Website. Kostenlos, ohne Wasserzeichen und dein Logo verlässt dein Gerät nicht",
+   "p": "Lade dein Logo unten hoch. Ein Lichtpunkt läuft an den Konturen entlang und dann kommen die Farben. Nimm es als Video für deine Beiträge oder als animiertes SVG für deine Website. Kostenlos, ohne Wasserzeichen und dein Logo verlässt dein Gerät nicht",
    "b": "Mein Logo animieren",
    "th": "Logo-Animator",
    "c": [
-    "Das Werkzeug liest dein Logo und findet die Kanten",
+    "Das Tool liest dein Logo und findet die Konturen",
     "Ein Lichtpunkt zeichnet jede Linie",
     "Die Farben fließen im richtigen Moment hinein",
     "Dann läuft es in Videos, auf der Website und am Handy"
@@ -597,7 +598,7 @@
      "Was eine gute Logo-Animation ausmacht",
      [
       "Bleib unter drei oder vier Sekunden",
-      "Bewege eine Idee und lass den Rest ruhig",
+      "Bewege nur eine Sache und lass den Rest ruhig",
       "Ende mit dem ganzen Logo und halte es eine Sekunde",
       "Teste sie ohne Ton, denn viele schauen so"
      ]
@@ -619,9 +620,9 @@
     ],
     [
      "Wie der Trick im Code funktioniert",
-     "Jede Kante ist eine gestrichelte Linie und der Strich ist so lang wie die Kante",
+     "Jede Kontur ist eine gestrichelte Linie und der Strich ist so lang wie die Kontur",
      "Schieb den Strich weg und die Linie verschwindet, hol ihn zurück und sie zeichnet sich",
-     "In CSS heißt das stroke-dasharray mit stroke-dashoffset",
+     "In CSS heißt das stroke-dasharray und stroke-dashoffset",
      "Wenn ich eine Marke animiere, beginne ich mit der Idee hinter dem Zeichen, damit die Bewegung etwas darüber sagt"
     ]
    ],
@@ -658,12 +659,12 @@
    "t": "WhatsApp-Bestellung: Bestellseite kostenlos erstellen",
    "d": "Trage Produkte und Preise ein und lade eine fertige Bestellseite herunter. Kunden füllen den Warenkorb und die Bestellung kommt als eine WhatsApp-Nachricht.",
    "h": "Eine WhatsApp-Bestellseite für deinen Laden",
-   "p": "Trage unten Produkte und Preise ein und sieh deine Seite direkt daneben auf dem Handy. Deine Kunden wählen aus und ein Tipp öffnet WhatsApp mit der ganzen Bestellung. Lade die Seite als eine Datei herunter und stelle sie auf ein beliebiges Hosting",
+   "p": "Trage unten Produkte und Preise ein und sieh deine Seite direkt daneben auf dem Handy. Deine Kunden wählen aus und ein Tipp öffnet WhatsApp mit der ganzen Bestellung. Lade die Seite als eine Datei herunter und lege sie auf einen beliebigen Webspace",
    "b": "Meine Seite bauen",
    "th": "Bestellseite für WhatsApp",
    "c": [
-    "Bestellungen kommen in Stücken und du fragst immer dasselbe",
-    "Deine Produkte ziehen auf eine ordentliche Seite",
+    "Bestellungen kommen häppchenweise und du fragst immer dasselbe",
+    "Deine Produkte ziehen auf eine aufgeräumte Seite um",
     "Der Kunde füllt den Warenkorb allein",
     "Du bekommst eine klare Bestellung"
    ],
@@ -677,8 +678,8 @@
     [
      "Stell deine Seite online",
      [
-      "Lade die Seite aus dem Werkzeug herunter",
-      "Lade sie auf dein Hosting oder einen kostenlosen Dienst wie GitHub Pages",
+      "Lade die Seite aus dem Tool herunter",
+      "Lade sie auf deinen Webspace oder zu einem kostenlosen Dienst wie GitHub Pages hoch",
       "Öffne den Link am Handy und schick dir eine Testbestellung",
       "Setze den Link in deine Instagram-Bio und dein WhatsApp-Profil",
       "Drucke ihn als QR-Code für die Theke"
@@ -696,7 +697,7 @@
     ],
     [
      "Wann du einen richtigen Shop brauchst",
-     "Diese Seite hat keine Zahlung und keine Lagerzählung",
+     "Diese Seite hat keine Bezahlfunktion und zählt keinen Lagerbestand",
      "Sie passt zu einer Küche zu Hause, einem kleinen Laden oder einer neuen Idee",
      "Wenn du die Bestellungen nicht mehr von Hand schaffst, wechsle zu einem Shop"
     ]
@@ -712,7 +713,7 @@
     ],
     [
      "Kann ich die Preise später ändern?",
-     "Die Datei lässt sich nicht wieder ins Werkzeug laden. Behalte deine Fotos und baue die Seite neu oder ändere den Text in der Datei"
+     "Die Datei lässt sich nicht wieder ins Tool laden. Behalte deine Fotos und baue die Seite neu oder ändere den Text in der Datei"
     ]
    ],
    "x": {
@@ -746,32 +747,32 @@
    "t": "Qibla-Kompass online: Richtung auch mit der Sonne",
    "d": "Finde die Qibla von deiner Stadt mit einem Online-Kompass und prüfe sie mit der Sonne. Mit Grad und Entfernung nach Mekka. Kostenlos und ohne App.",
    "h": "Qibla-Kompass online und wie du ihn mit der Sonne prüfst",
-   "p": "Wähle deine Stadt oder nutze deinen Standort und das Werkzeug zeigt die Richtung der Kaaba. Am Handy dreht sich der Kompass mit. Ist der Kompass verwirrt, such die Sonne und dreh dich um so viele Grad, wie das Werkzeug sagt",
+   "p": "Wähle deine Stadt oder nutze deinen Standort und das Tool zeigt die Richtung der Kaaba. Am Handy dreht sich der Kompass mit. Spinnt der Kompass, such die Sonne und dreh dich um so viele Grad, wie das Tool sagt",
    "b": "Qibla finden",
    "th": "Qibla-Kompass",
    "c": [
     "Die Qibla ist der kürzeste Weg nach Mekka über die Erdkugel",
-    "Metall und Magnete verwirren den Handykompass",
-    "Die Sonne steht immer an ihrem Platz, also miss von ihr",
+    "Metall und Magnete stören den Handykompass",
+    "Auf die Sonne ist Verlass, also miss von ihr aus",
     "Dreh dich, bis der Pfeil die Kaaba trifft"
    ],
    "s": [
     [
      "Warum dein Handykompass falsch liegen kann",
-     "Ein Handy spürt das Magnetfeld um sich herum",
+     "Ein Handy misst das Magnetfeld um sich herum",
      "Eine Magnethülle, ein Auto oder ein Metalltisch kann die Nadel wegziehen",
      "Geh weg vom Metall, beweg das Handy langsam in einer Acht und versuch es noch einmal"
     ],
     [
-     "Magnetischer Norden ist nicht der wahre Norden",
-     "Ein Kompass zeigt zum magnetischen Norden und Karten nutzen den wahren Norden",
+     "Magnetischer Norden ist nicht der geografische Norden",
+     "Ein Kompass zeigt zum magnetischen Norden und Karten nutzen den geografischen Norden",
      "In manchen Städten ist der Unterschied klein, in anderen über zehn Grad",
-     "Das Werkzeug berechnet ihn für deinen Ort und korrigiert den Kompass"
+     "Das Tool berechnet ihn für deinen Ort und korrigiert den Kompass"
     ],
     [
      "Prüfe sie mit der Sonne",
      [
-      "Öffne das Werkzeug, wenn die Sonne scheint und nicht zu hoch steht",
+      "Öffne das Tool, wenn die Sonne scheint und nicht zu hoch steht",
       "Stell dich zur Sonne, ohne direkt hineinzusehen",
       "Dreh dich um die angegebenen Grad nach rechts oder links",
       "Such dir einen Punkt an der Wand und merk ihn dir"
@@ -802,7 +803,7 @@
    "x": {
     "city": "Stadt",
     "mine": "Meinen Standort nutzen",
-    "north": "vom wahren Norden",
+    "north": "vom geografischen Norden",
     "far": "bis zur Kaaba",
     "start": "Kompass starten",
     "flat": "Halte das Handy flach und weg von Metall",

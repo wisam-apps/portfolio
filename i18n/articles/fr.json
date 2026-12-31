@@ -5,15 +5,16 @@
   "lang": "Choisir la langue",
   "arts": "Articles",
   "idxT": "Articles et outils gratuits de Wisam Asim",
-  "idxD": "Des articles courts sur le design, les marques et le code. Chacun explique en mouvement et offre un outil gratuit : logo, nom de marque, QR code et plus.",
+  "idxD": "Des articles courts sur le design, les marques et le code. Chacun explique en animation et offre un outil gratuit : logo, nom de marque, QR code et plus.",
   "idxH": "Des articles dont on repart avec quelque chose",
-  "idxL": "Chacun explique une seule chose en mouvement et vous donne un outil gratuit à utiliser tout de suite",
+  "idxL": "Chacun explique une seule chose en animation et vous donne un outil gratuit à utiliser tout de suite",
   "all": "Voir tous les articles",
   "by": "Par Wisam Asim",
   "date": "29 décembre 2026",
   "date2": "31 décembre 2026",
   "copy": "Copier",
   "dl": "Télécharger",
+  "dlf": "Télécharger {f}",
   "copied": "Copié",
   "fields": [
    "Café",
@@ -28,30 +29,30 @@
   "faq": "Réponses rapides",
   "src": "Sources",
   "more": "À lire ensuite",
-  "ask": "Encore des questions ou envie de me parler ?",
+  "ask": "Encore des questions ou envie de me parler ?",
   "go": "Ouvrir mon site",
   "ga": "Les visites sont comptées avec <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>"
  },
  "a": {
   "fix": {
-   "t": "Texte arabe inversé ou détaché ? Corrigez-le gratuitement",
+   "t": "Texte arabe inversé ou détaché ? Corrigez-le gratuitement",
    "d": "Collez le texte arabe inversé ou aux lettres détachées et copiez-le corrigé pour After Effects, Premiere, CapCut et Word. Ou gardez-le en PNG transparent.",
-   "h": "Texte arabe inversé ou cassé ? Réparez-le ici",
-   "p": "L’arabe se casse quand un logiciel aligne les lettres depuis la gauche sans les relier. Activez la prise en charge des langues du Moyen-Orient et mettez l’interlettrage à zéro. Si votre logiciel ne gère pas l’arabe collez le texte ci-dessous et repartez avec la bonne version",
+   "h": "Texte arabe inversé ou cassé ? Réparez-le ici",
+   "p": "Le texte arabe se casse quand un logiciel aligne les lettres depuis la gauche sans les relier. Activez la prise en charge des langues du Moyen-Orient et mettez l’interlettrage à zéro. Si votre logiciel ne gère pas l’arabe, collez le texte ci-dessous et repartez avec la bonne version",
    "b": "Réparer mon texte",
    "th": "Correcteur de texte arabe",
    "c": [
     "Le logiciel aligne les lettres du mauvais côté",
     "L’arabe commence à droite et chaque lettre reprend sa place",
     "Chaque lettre change de forme et s’accroche à sa voisine",
-    "L’interlettrage déchire le mot alors laissez-le à zéro"
+    "L’interlettrage déchire le mot, alors laissez-le à zéro"
    ],
    "s": [
     [
      "Pourquoi les lettres arabes sont détachées",
      "La plupart des lettres arabes ont quatre formes et ce sont les voisines qui décident",
      "Un logiciel qui l’ignore écrit chaque lettre seule et part de la gauche",
-     "Le mot est toujours là mais personne ne peut le lire"
+     "Le mot est toujours là, mais personne ne peut le lire"
     ],
     [
      "La solution dans After Effects et Premiere Pro",
@@ -67,8 +68,8 @@
     ],
     [
      "La solution dans Word, CapCut et ailleurs",
-     "Dans Word cliquez sur le bouton de paragraphe de droite à gauche avant d’écrire",
-     "Si CapCut ou un autre logiciel casse encore la ligne prenez l’image de l’outil",
+     "Dans Word, cliquez sur le bouton de paragraphe de droite à gauche avant d’écrire",
+     "Si CapCut ou un autre logiciel casse encore la ligne, prenez l’image de l’outil",
      "Elle est nette sur fond transparent et se pose sur la vidéo comme un logo"
     ],
     [
@@ -79,20 +80,20 @@
       "Le point final est tout à gauche",
       "Les nombres se lisent de gauche à droite"
      ],
-     "Je parle arabe et je fais du motion design et ce sont les quatre choses que je regarde en premier"
+     "Je parle arabe, je fais du motion design et ce sont les quatre choses que je regarde en premier"
     ]
    ],
    "q": [
     [
-     "Pourquoi mon texte arabe est-il inversé ?",
-     "Le logiciel le lit de gauche à droite alors que l’arabe va de droite à gauche. Activez la prise en charge des langues du Moyen-Orient ou utilisez l’outil de cette page"
+     "Pourquoi mon texte arabe est-il inversé ?",
+     "Le logiciel le lit de gauche à droite, alors que l’arabe va de droite à gauche. Activez la prise en charge des langues du Moyen-Orient ou utilisez l’outil de cette page"
     ],
     [
-     "Quel bouton choisir en premier ?",
-     "Commencez par relié et inversé. Si le texte sort à l’envers prenez relié seulement"
+     "Quel bouton choisir en premier ?",
+     "Commencez par relié et inversé. Si le texte sort à l’envers, prenez relié seulement"
     ],
     [
-     "Puis-je utiliser l’image dans un travail payé ?",
+     "Puis-je utiliser l’image dans un travail rémunéré ?",
      "Oui. Elle est faite avec Alexandria et Almarai qui sont deux polices libres"
     ]
    ],
@@ -102,7 +103,7 @@
     "good": "Ce que l’on doit voir",
     "m1": "Copier relié et inversé",
     "m2": "Copier relié seulement",
-    "hint": "Utilisez le texte copié seulement dans les logiciels qui cassent l’arabe. Sur le web et le téléphone écrivez normalement car la recherche et les lecteurs d’écran comprennent mal les lettres converties",
+    "hint": "Utilisez le texte copié seulement dans les logiciels qui cassent l’arabe. Sur le web et sur téléphone, écrivez normalement car la recherche et les lecteurs d’écran comprennent mal les lettres converties",
     "png": "Le prendre en image transparente"
    }
   },
@@ -110,7 +111,7 @@
    "t": "Générateur de nom de marque gratuit avec logo",
    "d": "Choisissez votre domaine et recevez neuf idées de nom de marque. Chaque nom arrive avec son logo sur une carte à télécharger. Gratuit et sans inscription.",
    "h": "Trouver un nom de marque et son logo en même temps",
-   "p": "Un bon nom de marque est court et facile à dire et personne ne l’utilise dans votre domaine. Choisissez votre domaine ci-dessous et recevez neuf noms à la fois. Chacun vient avec un logo sur une carte à télécharger gratuitement",
+   "p": "Un bon nom de marque est court, facile à dire et personne ne l’utilise dans votre domaine. Choisissez votre domaine ci-dessous et recevez neuf noms à la fois. Chacun vient avec un logo sur une carte à télécharger gratuitement",
    "b": "Voir des noms",
    "th": "Générateur de nom de marque",
    "c": [
@@ -125,7 +126,7 @@
      "Deux ou trois syllabes suffisent",
      "On doit pouvoir l’écrire après l’avoir entendu une fois",
      "Un nom qui n’explique pas tout vous laisse la place de grandir",
-     "Ma boutique s’appelle Wamory. Elle vend pour les mamans et les bébés et le nom n’a jamais eu à le dire"
+     "Ma boutique s’appelle Wamory. Elle s’adresse aux mamans et aux bébés et le nom n’a jamais eu à le dire"
     ],
     [
      "Testez le nom avant d’en tomber amoureux",
@@ -144,7 +145,7 @@
       "Cherchez dans le registre des marques de votre pays",
       "Vérifiez le domaine et les réseaux sociaux le même jour"
      ],
-     "L’outil mélange des sons et un nom peut déjà appartenir à quelqu’un",
+     "L’outil mélange des sons, alors un nom peut déjà appartenir à quelqu’un",
      "Vérifiez d’abord et imprimez ensuite"
     ],
     [
@@ -156,38 +157,38 @@
    ],
    "q": [
     [
-     "Le générateur est-il gratuit ?",
-     "Oui. Sans compte et sans limite et chaque carte se télécharge"
+     "Le générateur est-il gratuit ?",
+     "Oui. Sans compte et sans limite, et chaque carte se télécharge"
     ],
     [
-     "Puis-je déposer un nom trouvé ici ?",
+     "Puis-je déposer un nom trouvé ici ?",
      "Vous pouvez essayer après avoir vérifié que personne ne le possède dans votre pays et votre domaine. L’outil ne vérifie pas les marques pour vous"
     ],
     [
-     "Quelle longueur pour un nom de marque ?",
+     "Quelle longueur pour un nom de marque ?",
      "Deux ou trois syllabes. Il tient sur une petite icône et on le répète sans erreur"
     ]
    ],
    "x": {
-    "field": "Que vendez-vous ?",
+    "field": "Que vendez-vous ?",
     "word": "Un mot que vous aimez (facultatif)",
     "go": "D’autres noms",
     "logo": "Créer son logo",
-    "find": "Déjà pris ?"
+    "find": "Déjà pris ?"
    }
   },
   "logo": {
-   "t": "Créer un logo gratuit sans inscription : SVG et PNG",
+   "t": "Créer un logo gratuit sans inscription : SVG et PNG",
    "d": "Écrivez votre nom et regardez votre logo se dessiner. Téléchargez-le en SVG, PNG transparent ou animé. Gratuit, sans inscription et sans filigrane.",
    "h": "Créer un logo gratuit qui se dessine sous vos yeux",
-   "p": "Écrivez votre nom ci-dessous et choisissez le logo qui vous plaît. Téléchargez-le en SVG ou en PNG transparent ou en logo qui se dessine tout seul. C’est gratuit sans inscription et sans filigrane",
+   "p": "Écrivez votre nom ci-dessous et choisissez le logo qui vous plaît. Téléchargez-le en SVG, en PNG transparent ou en logo animé qui se dessine tout seul. C’est gratuit, sans inscription et sans filigrane",
    "b": "Créer mon logo",
    "th": "Créateur de logo",
    "c": [
     "Chaque logo commence sur une grille",
     "La forme se remplit et la couleur vient en dernier",
-    "Ensuite il doit vivre à toute taille et en toute couleur",
-    "Et rester beau sur une enseigne et un gobelet et un téléphone"
+    "Ensuite il doit fonctionner dans toutes les tailles et toutes les couleurs",
+    "Et rester beau sur une enseigne, un gobelet ou un téléphone"
    ],
    "s": [
     [
@@ -201,10 +202,10 @@
       "Placez-le à côté de vos concurrents",
       "Regardez-le depuis l’autre bout de la pièce"
      ],
-     "S’il échoue quelque part corrigez la forme avant de toucher à la couleur"
+     "S’il échoue quelque part, corrigez la forme avant de toucher à la couleur"
     ],
     [
-     "SVG ou PNG et quand choisir",
+     "SVG ou PNG : lequel choisir et quand",
      "Le SVG est fait de lignes et reste net sur un tampon comme sur une affiche. C’est lui qu’on envoie à l’imprimeur",
      "Le PNG est une image à fond transparent. Prenez-le pour les publications et les documents",
      "Le fichier animé s’ouvre dans tout navigateur et se pose sur votre site"
@@ -212,37 +213,37 @@
     [
      "Quand un logo gratuit suffit",
      "Il suffit pour tester une idée ou ouvrir une petite page",
-     "L’outil construit des formes avec des règles et quelqu’un peut en obtenir un proche alors il est difficile à protéger",
-     "Quand les gens commencent à vous payer il est temps d’avoir une identité que personne d’autre n’a"
+     "L’outil construit des formes avec des règles et quelqu’un peut en obtenir un très proche, alors il est difficile à protéger",
+     "Quand les gens commencent à vous payer, il est temps d’avoir une identité que personne d’autre n’a"
     ],
     [
      "La couleur vient en dernier",
-     "Une forme faible se cache derrière une belle couleur alors commencez en noir et blanc",
-     "Quand je construis une marque je pose d’abord des questions sur les clients",
-     "Puis je dessine jusqu’à ce qu’une idée refuse de partir et là seulement j’ouvre les couleurs"
+     "Une forme faible se cache derrière une belle couleur, alors commencez en noir et blanc",
+     "Quand je construis une marque, je pose d’abord des questions sur les clients",
+     "Puis je dessine jusqu’à ce qu’une idée refuse de me quitter et là seulement je passe aux couleurs"
     ]
    ],
    "q": [
     [
-     "Puis-je utiliser le logo pour mon entreprise ?",
+     "Puis-je utiliser le logo pour mon entreprise ?",
      "Oui. Il est gratuit pour un usage personnel et commercial. Vérifiez d’abord que personne n’en a un semblable dans votre domaine"
     ],
     [
-     "Y a-t-il un filigrane ?",
+     "Y a-t-il un filigrane ?",
      "Non. Vous recevez le logo propre et rien n’est ajouté"
     ],
     [
-     "Les accents et les autres écritures marchent-ils ?",
-     "Oui. Les lettres sont gardées comme des formes et le logo est le même sur tous les appareils"
+     "Les accents et les autres écritures marchent-ils ?",
+     "Oui. Les lettres sont enregistrées comme des formes et le logo est le même sur tous les appareils"
     ]
    ],
    "x": {
     "nm": "Le nom de votre marque",
     "more": "En voir plus",
-    "tests": "Votre logo à cinq endroits",
+    "tests": "Votre logo dans cinq situations",
     "anim": "SVG animé",
     "again": "Redessiner",
-    "hint": "Les petites cases montrent votre logo dans ses couleurs puis en noir puis en blanc puis inversé et enfin à la taille d’une icône de navigateur"
+    "hint": "Les petites cases montrent votre logo dans ses couleurs, puis en noir, en blanc, inversé et enfin à la taille d’une icône de navigateur"
    }
   },
   "qr": {
@@ -251,7 +252,7 @@
    "h": "Un QR code avec votre logo qui n’expire jamais",
    "p": "Collez votre lien ou votre numéro WhatsApp ci-dessous et ajoutez votre logo. L’outil vous dit si le code se lit encore avant le téléchargement. Votre lien est écrit dans le code lui-même et il n’a donc pas de date d’expiration",
    "b": "Créer mon code",
-   "th": "Créateur de QR code",
+   "th": "Générateur de QR code",
    "c": [
     "Chaque petit carré porte un morceau de votre lien",
     "Le logo cache le centre et le code répare ce qui manque",
@@ -260,8 +261,8 @@
    ],
    "s": [
     [
-     "Quelle taille pour le logo ?",
-     "Au niveau le plus haut un QR code peut retrouver environ 30% de ses données",
+     "Quelle taille pour le logo ?",
+     "Au niveau le plus haut, un QR code peut retrouver environ 30 % de ses données",
      "C’est pour cela qu’il se lit même avec un logo au milieu",
      "La barre de l’outil montre ce que vous avez déjà utilisé",
      "Restez dans le vert et gardez le reste pour les rayures et la mauvaise lumière"
@@ -269,9 +270,9 @@
     [
      "Pourquoi un QR code ne se scanne pas",
      [
-      "La couleur est trop claire alors gardez du foncé sur du blanc",
-      "Le bord manque alors laissez quatre carrés vides de chaque côté",
-      "Il est trop petit alors commencez à deux centimètres de large",
+      "La couleur est trop claire, alors gardez du foncé sur du blanc",
+      "Le bord manque, alors laissez quatre carrés vides de chaque côté",
+      "Il est trop petit, alors commencez à deux centimètres de large",
       "Le lien est trop long et les carrés deviennent minuscules",
       "La surface est courbe ou brillante"
      ],
@@ -279,37 +280,37 @@
     ],
     [
      "Codes pour WhatsApp et le Wi-Fi",
-     "Pour WhatsApp écrivez votre numéro avec l’indicatif du pays et un message prêt",
+     "Pour WhatsApp, écrivez votre numéro avec l’indicatif du pays et un message prérempli",
      "Votre client scanne et la discussion s’ouvre avec le texte déjà écrit",
-     "Un code Wi-Fi contient aussi le mot de passe alors placez-le là où seuls vos invités le voient",
+     "Un code Wi-Fi contient aussi le mot de passe, alors placez-le là où seuls vos invités le voient",
      "Mon propre code WhatsApp est accroché au badge de ma page d’accueil"
     ],
     [
-     "Pourquoi certains codes gratuits s’arrêtent",
+     "Pourquoi certains codes gratuits cessent de fonctionner",
      "Certains sites mettent leur propre lien court dans votre code",
-     "Quand ce lien s’arrête tout ce que vous avez imprimé s’arrête aussi",
+     "Le jour où ce lien est coupé, tout ce que vous avez imprimé ne sert plus à rien",
      "Ici le code contient votre lien et rien ne passe par moi",
-     "Si votre lien peut changer dirigez le code vers une page de votre propre site"
+     "Si votre lien peut changer, dirigez le code vers une page de votre propre site"
     ]
    ],
    "q": [
     [
-     "Le QR code expire-t-il ?",
+     "Le QR code expire-t-il ?",
      "Non. Il marche tant que la page liée est en ligne"
     ],
     [
-     "Gardez-vous mon lien ou mon logo ?",
+     "Gardez-vous mon lien ou mon logo ?",
      "Non. Le code est créé dans votre navigateur et rien n’est envoyé"
     ],
     [
-     "PNG ou SVG pour imprimer ?",
-     "SVG car il reste net à toute taille. Prenez PNG pour les écrans et les publications"
+     "PNG ou SVG pour imprimer ?",
+     "SVG car il reste net à toutes les tailles. Prenez PNG pour les écrans et les publications"
     ]
    ],
    "x": {
     "link": "Lien",
     "phone": "Numéro avec indicatif du pays",
-    "msg": "Message prêt (facultatif)",
+    "msg": "Message prérempli (facultatif)",
     "ssid": "Nom du réseau",
     "pass": "Mot de passe",
     "shape": "Forme",
@@ -327,7 +328,7 @@
   "adhan": {
    "t": "Horaires de prière dans votre calendrier, gratuit",
    "d": "Les horaires de prière de votre ville pour 30 jours dans un fichier calendrier gratuit. Et trois réglages si votre application adhan ne sonne plus.",
-   "h": "L’appli adhan ne sonne plus ? Mettez les horaires au calendrier",
+   "h": "L’appli adhan ne sonne plus ? Mettez les horaires au calendrier",
    "p": "Une appli adhan se tait souvent parce que le téléphone l’endort pour économiser la batterie. Autorisez ses notifications et les alarmes exactes et mettez la batterie sans restriction. Ou téléchargez les 30 prochains jours ci-dessous et laissez le calendrier vous prévenir",
    "b": "Voir mes horaires",
    "th": "Horaires de prière pour votre calendrier",
@@ -340,51 +341,51 @@
    "s": [
     [
      "Pourquoi l’appli adhan se tait sur Android",
-     "J’ai créé Yabqa une appli gratuite de Coran et d’horaires de prière et c’est la partie que les téléphones rendent difficile",
+     "J’ai créé Yabqa, une appli gratuite de Coran et d’horaires de prière, et c’est la partie que les téléphones rendent difficile",
      "Android freine les applis que vous n’ouvrez plus depuis un moment",
-     "Depuis Android 14 une appli tout juste installée peut avoir besoin de votre accord pour sonner à la minute exacte",
+     "Depuis Android 14, une appli tout juste installée peut avoir besoin de votre accord pour sonner à la minute exacte",
      "Certaines marques ajoutent leur propre économiseur de batterie"
     ],
     [
-     "Trois réglages qui la ramènent",
+     "Trois réglages pour qu’elle sonne à nouveau",
      [
       "Ouvrez les infos de l’appli et autorisez les notifications",
       "Allez dans Accès spécial des applis puis Alarmes et rappels et autorisez l’appli",
       "Ouvrez Batterie dans les infos de l’appli et choisissez Sans restriction"
      ],
      "Les noms changent un peu selon le téléphone",
-     "Samsung et Xiaomi et Oppo et Huawei cachent parfois un bouton de plus et le site Don't kill my app montre où"
+     "Samsung, Xiaomi, Oppo et Huawei cachent parfois un bouton de plus et le site Don't kill my app montre où"
     ],
     [
      "Ajoutez les horaires à votre calendrier",
      [
       "Choisissez votre ville et la méthode suivie par votre mosquée",
       "Téléchargez le fichier",
-      "Sur iPhone ouvrez-le et ajoutez tout à un nouveau calendrier",
-      "Sur Android ouvrez Google Agenda sur un ordinateur puis Paramètres puis Importer",
+      "Sur iPhone, ouvrez-le et ajoutez tout à un nouveau calendrier",
+      "Sur Android, ouvrez Google Agenda sur un ordinateur, puis Paramètres et Importer",
       "Activez les notifications de ce calendrier"
      ],
-     "Le fichier couvre 30 jours alors revenez chercher la suite"
+     "Le fichier couvre 30 jours, alors revenez chercher la suite"
     ],
     [
      "Pourquoi deux applis affichent des heures différentes",
      "Fajr et Isha dépendent de la hauteur du soleil sous l’horizon",
      "Chaque autorité utilise son angle et l’écart peut atteindre de nombreuses minutes",
      "Il y a deux avis pour Asr et l’heure hanafite arrive plus tard",
-     "Si votre mosquée dit autre chose suivez votre mosquée"
+     "Si votre mosquée dit autre chose, suivez votre mosquée"
     ]
    ],
    "q": [
     [
-     "Le fichier joue-t-il l’adhan ?",
+     "Le fichier joue-t-il l’adhan ?",
      "Non. Il donne un rappel normal du calendrier avec le nom de la prière"
     ],
     [
-     "Gardez-vous ma position ?",
+     "Gardez-vous ma position ?",
      "Non. Les horaires sont calculés sur votre appareil et rien ne m’est envoyé"
     ],
     [
-     "Et si je voyage ?",
+     "Et si je voyage ?",
      "Téléchargez le fichier de la nouvelle ville et supprimez l’ancien calendrier"
     ]
    ],
@@ -415,10 +416,10 @@
    }
   },
   "tash": {
-   "t": "Supprimer le tashkeel d'un texte arabe en ligne",
+   "t": "Supprimer le tashkeel d’un texte arabe en ligne",
    "d": "Collez un texte arabe et retirez le tashkeel en un clic. Copiez-le, téléchargez-le ou prenez le code pour JavaScript, Python et Google Sheets. Gratuit.",
    "h": "Supprimez le tashkeel pour que votre texte arabe soit trouvable",
-   "p": "Collez votre texte arabe dans l'outil et les signes tombent sous vos yeux. Copiez le texte propre ou téléchargez-le en fichier. Si vous codez, prenez la ligne qui fait le même travail en JavaScript, en Python ou dans Google Sheets",
+   "p": "Collez votre texte arabe dans l’outil et les signes tombent sous vos yeux. Copiez le texte propre ou téléchargez-le en fichier. Si vous codez, prenez la ligne qui fait le même travail en JavaScript, en Python ou dans Google Sheets",
    "b": "Nettoyer mon texte",
    "th": "Supprimer le tashkeel",
    "c": [
@@ -432,7 +433,7 @@
      "Pourquoi la recherche rate un mot bien visible",
      "Chaque signe est un caractère à part placé après sa lettre",
      "Un mot avec ses signes est donc plus long que le même mot sans eux",
-     "Une personne lit les deux pareil et une recherche simple les compare caractère par caractère"
+     "Une personne lit les deux de la même façon, mais une recherche simple les compare caractère par caractère"
     ],
     [
      "Faites-le sur votre site ou votre application",
@@ -447,8 +448,8 @@
     [
      "Des lettres que chacun tape à sa façon",
      "Beaucoup écrivent alif sans hamza ou finissent un mot par ha au lieu de ta marbouta",
-     "Les quatre options de l'outil réunissent ces formes",
-     "Gardez-les pour la recherche car elles changent l'orthographe"
+     "Les quatre options de l’outil réunissent ces formes",
+     "Gardez-les pour la recherche car elles changent l’orthographe"
     ],
     [
      "Quand garder les signes",
@@ -462,16 +463,16 @@
    ],
    "q": [
     [
-     "Les lettres changent-elles ?",
+     "Les lettres changent-elles ?",
      "Non. Seuls les signes partent. Les lettres ne changent que si vous cochez une option sous le texte"
     ],
     [
-     "Mon texte est-il envoyé quelque part ?",
-     "Non. Tout se passe dans votre navigateur et le texte ne m'arrive jamais"
+     "Mon texte est-il envoyé quelque part ?",
+     "Non. Tout se passe dans votre navigateur et le texte ne m’arrive jamais"
     ],
     [
-     "Puis-je nettoyer un fichier entier ?",
-     "Oui. Ouvrez un fichier TXT, CSV ou SRT dans l'outil et téléchargez la copie propre"
+     "Puis-je nettoyer un fichier entier ?",
+     "Oui. Ouvrez un fichier TXT, CSV ou SRT dans l’outil et téléchargez la copie propre"
     ]
    ],
    "x": {
@@ -480,7 +481,7 @@
     "gone": "signes retirés",
     "also": "Pour la recherche vous pouvez aussi",
     "opt": [
-     "Retirer l'allongement ـ",
+     "Retirer l’allongement ـ",
      "Changer أ إ آ en ا",
      "Changer ى en ي",
      "Changer ة en ه"
@@ -491,14 +492,14 @@
    }
   },
   "gpt": {
-   "t": "Comment apparaître dans ChatGPT : fichiers gratuits",
+   "t": "Comment apparaître dans ChatGPT : fichiers gratuits",
    "d": "Vérifiez si votre robots.txt bloque la recherche ChatGPT. Remplissez vos infos et prenez schema, robots.txt et llms.txt prêts pour votre site. Gratuit.",
    "h": "Comment apparaître dans ChatGPT quand on cherche votre métier",
-   "p": "ChatGPT ne peut citer qu'une page qu'il peut ouvrir et comprendre. Laissez entrer son robot de recherche et écrivez clairement qui vous êtes et ce que vous faites. Remplissez l'outil et prenez trois fichiers prêts. Ils l'aident à vous comprendre mais personne ne peut vous promettre une place dans la réponse",
+   "p": "ChatGPT ne peut citer qu’une page qu’il peut ouvrir et comprendre. Laissez entrer son robot de recherche et écrivez clairement qui vous êtes et ce que vous faites. Remplissez le formulaire et prenez trois fichiers prêts. Ils l’aident à vous comprendre, mais personne ne peut vous promettre une place dans la réponse",
    "b": "Créer mes fichiers",
-   "th": "Des fichiers qui vous présentent à l'IA",
+   "th": "Des fichiers qui vous présentent à l’IA",
    "c": [
-    "Quelqu'un cherche une personne qui fait votre métier",
+    "Quelqu’un cherche une personne qui fait votre métier",
     "Le robot arrive sur votre site et trouve porte close",
     "Ouvrez la porte et laissez des faits clairs derrière",
     "La réponse peut maintenant vous nommer et donner votre lien"
@@ -507,12 +508,12 @@
     [
      "Commencez par la porte",
      "La recherche ChatGPT utilise un robot nommé OAI-SearchBot",
-     "Si votre fichier robots.txt le bloque, vos pages n'apparaîtront pas dans ses réponses de recherche",
-     "GPTBot est un autre robot qui collecte des pages pour l'entraînement. Vous pouvez le bloquer et rester visible dans la recherche",
+     "Si votre fichier robots.txt le bloque, vos pages n’apparaîtront pas dans ses réponses de recherche",
+     "GPTBot est un autre robot qui collecte des pages pour l’entraînement. Vous pouvez le bloquer et rester visible dans la recherche",
      "Selon OpenAI, un changement dans ce fichier peut prendre environ un jour"
     ],
     [
-     "Écrivez des faits qu'une machine peut répéter",
+     "Écrivez des faits qu’une machine peut répéter",
      [
       "Dites qui vous êtes et ce que vous faites dans les deux premières lignes",
       "Nommez votre ville et vos clients",
@@ -523,38 +524,38 @@
     ],
     [
      "Ce que fait chaque fichier",
-     "Le bloc schema dit aux moteurs que ce nom, ce métier et ces comptes sont à une seule personne",
+     "Le bloc schema dit aux moteurs que ce nom, ce métier et ces comptes appartiennent à une seule et même personne",
      "Le fichier robots.txt dit qui peut entrer",
      "Le fichier llms.txt est un court résumé lu par certains outils. Google dit ne pas en avoir besoin, voyez-le comme un bonus"
     ],
     [
      "Faites parler de vous ailleurs",
-     "Votre page n'est qu'une voix",
+     "Votre page n’est qu’une voix",
      "Complétez votre profil LinkedIn et reliez-le à votre site",
      "Demandez à vos clients et partenaires une mention avec un lien",
-     "J'ai mis ces mêmes fichiers sur ce site car je veux aussi qu'on me trouve"
+     "J’ai mis ces mêmes fichiers sur ce site car je veux aussi qu’on me trouve"
     ]
    ],
    "q": [
     [
-     "Peut-on payer pour être dans les réponses de ChatGPT ?",
-     "Les publicités sont séparées des réponses. Laissez entrer le robot de recherche et écrivez des pages utiles que d'autres citent"
+     "Peut-on payer pour être dans les réponses de ChatGPT ?",
+     "Les publicités sont séparées des réponses. Laissez entrer le robot de recherche et écrivez des pages utiles que d’autres citent"
     ],
     [
-     "Combien de temps faut-il ?",
-     "Personne ne peut donner de date. Ouvrez d'abord la porte puis posez les trois questions de l'outil une fois par mois et notez ce qui change"
+     "Combien de temps faut-il ?",
+     "Personne ne peut donner de date. Ouvrez d’abord la porte puis posez les trois questions de l’outil une fois par mois et notez ce qui change"
     ],
     [
-     "Ai-je besoin d'un fichier llms.txt ?",
+     "Ai-je besoin d’un fichier llms.txt ?",
      "Non. Il est facultatif et prend une minute. Des pages claires comptent plus"
     ]
    ],
    "x": {
-    "who": "C'est pour qui ?",
+    "who": "C’est pour qui ?",
     "me": "Une personne",
     "biz": "Une entreprise",
     "name": "Nom",
-    "job": "Que faites-vous ?",
+    "job": "Que faites-vous ?",
     "city": "Ville",
     "url": "Votre site",
     "about": "Une phrase sur vous",
@@ -563,31 +564,31 @@
      "Sara Adam",
      "Photographe de mariage",
      "Paris",
-     "Sara photographie les petits mariages et livre l'album en deux semaines"
+     "Sara photographie les petits mariages et livre l’album en deux semaines"
     ],
-    "hint": "Collez le bloc schema dans le head de votre page d'accueil et placez les deux fichiers texte à la racine du site. Si vous avez déjà un robots.txt, complétez-le sans le remplacer",
-    "ask": "Posez ces questions à ChatGPT et voyez s'il vous connaît",
+    "hint": "Collez le bloc schema dans le head de votre page d’accueil et placez les deux fichiers texte à la racine du site. Si vous avez déjà un robots.txt, complétez-le sans le remplacer",
+    "ask": "Posez ces questions à ChatGPT et voyez s’il vous connaît",
     "asks": [
-     "Qui est {n} à {c} ?",
-     "J'ai besoin de ceci à {c} : {j}. Qui me conseilles-tu ?",
-     "Pour quoi {n} est-il un nom connu ? Montre-moi tes sources"
+     "Qui est {n} à {c} ?",
+     "J’ai besoin de ceci à {c} : {j}. Qui me conseilles-tu ?",
+     "{n}, c’est un nom connu pour quoi ? Montre-moi tes sources"
     ],
-    "test": "Votre porte est-elle ouverte ?",
+    "test": "Votre porte est-elle ouverte ?",
     "paste": "Collez ici votre robots.txt. Il se trouve sur yoursite.com/robots.txt",
-    "train": "Entraînement d'IA",
-    "ok": "Peut ouvrir votre page d'accueil",
+    "train": "Entraînement d’IA",
+    "ok": "Peut ouvrir votre page d’accueil",
     "no": "Est bloqué"
    }
   },
   "draw": {
-   "t": "Animer un logo gratuitement en ligne : vidéo ou SVG",
+   "t": "Animer un logo gratuitement en ligne : vidéo ou SVG",
    "d": "Importez votre logo et regardez-le se dessiner trait par trait. Téléchargez-le en vidéo ou en SVG animé. Gratuit, sans inscription ni filigrane.",
    "h": "Animez votre logo et regardez-le se dessiner",
-   "p": "Importez votre logo dans l'outil. Un point de lumière suit ses contours puis les couleurs arrivent. Prenez-le en vidéo pour vos publications ou en SVG animé pour votre site. C'est gratuit, sans filigrane et votre logo ne quitte pas votre appareil",
+   "p": "Importez votre logo dans l’outil. Un point de lumière suit ses contours puis les couleurs arrivent. Prenez-le en vidéo pour vos publications ou en SVG animé pour votre site. C’est gratuit, sans filigrane et votre logo ne quitte pas votre appareil",
    "b": "Animer mon logo",
    "th": "Animateur de logo",
    "c": [
-    "L'outil lit votre logo et trouve ses contours",
+    "L’outil lit votre logo et trouve ses contours",
     "Un point de lumière trace chaque ligne",
     "Les couleurs entrent au bon moment",
     "Il tourne ensuite dans vos vidéos, sur votre site et votre téléphone"
@@ -596,7 +597,7 @@
     [
      "Ce qui fait une bonne animation de logo",
      [
-      "Restez sous trois ou quatre secondes",
+      "Restez sous les trois ou quatre secondes",
       "Faites bouger une seule idée et gardez le reste immobile",
       "Finissez sur le logo entier pendant une seconde",
       "Testez sans le son car beaucoup regardent ainsi"
@@ -605,37 +606,37 @@
     [
      "Vidéo ou SVG animé",
      "Prenez la vidéo pour les reels et le début de vos clips",
-     "Prenez le SVG pour un site car il s'ouvre dans tout navigateur récent et se lance seul",
+     "Prenez le SVG pour un site car il s’ouvre dans tout navigateur récent et se lance seul",
      "Les lignes du SVG restent nettes et le logo final est une image transparente"
     ],
     [
      "Obtenir un résultat propre",
      [
-      "Partez d'un SVG ou d'un grand PNG",
+      "Partez d’un SVG ou d’un grand PNG",
       "Choisissez un fichier à fond transparent si vous en avez un",
-      "Évitez les photos et les ombres douces qui n'ont pas de bord net",
+      "Évitez les photos et les ombres douces qui n’ont pas de bord net",
       "Prenez un fond qui laisse voir vos couleurs"
      ]
     ],
     [
-     "Comment marche l'astuce en code",
+     "Comment marche l’astuce en code",
      "Chaque contour est une ligne en tirets et le tiret a la longueur du contour",
      "Éloignez le tiret et la ligne disparaît. Ramenez-le et elle se dessine",
-     "En CSS c'est stroke-dasharray avec stroke-dashoffset",
-     "Quand j'anime une marque, je pars de l'idée derrière le signe pour que le mouvement en dise quelque chose"
+     "En CSS ce sont stroke-dasharray et stroke-dashoffset",
+     "Quand j’anime une marque, je pars de l’idée derrière le signe pour que le mouvement en dise quelque chose"
     ]
    ],
    "q": [
     [
-     "Est-ce gratuit ?",
-     "Oui. Sans compte ni filigrane, même pour un travail payé"
+     "Est-ce gratuit ?",
+     "Oui. Sans compte ni filigrane, même pour un travail rémunéré"
     ],
     [
-     "Quel format de vidéo vais-je recevoir ?",
-     "MP4 si votre navigateur sait l'enregistrer, sinon WebM"
+     "Quel format de vidéo vais-je recevoir ?",
+     "MP4 si votre navigateur sait l’enregistrer, sinon WebM"
     ],
     [
-     "Puis-je avoir un fond transparent ?",
+     "Puis-je avoir un fond transparent ?",
      "La vidéo a une couleur de fond. Pour un fond transparent, ouvrez le SVG dans un éditeur et supprimez le premier rectangle"
     ]
    ],
@@ -651,18 +652,18 @@
     "again": "Rejouer",
     "wait": "Enregistrement...",
     "novid": "Votre navigateur ne peut pas enregistrer de vidéo. Prenez le SVG",
-    "hint": "Gardez cette page ouverte pendant l'enregistrement"
+    "hint": "Gardez cette page ouverte pendant l’enregistrement"
    }
   },
   "wa": {
-   "t": "Commande WhatsApp : créez votre page gratuitement",
+   "t": "Commande WhatsApp : créez votre page gratuitement",
    "d": "Ajoutez produits et prix et téléchargez une page de commande prête. Le client remplit son panier et la commande arrive sur WhatsApp en un message.",
    "h": "Créez une page de commande WhatsApp pour votre boutique",
-   "p": "Ajoutez vos produits et vos prix et voyez la page sur le téléphone à côté. Le client choisit et un seul geste ouvre WhatsApp avec toute la commande écrite. Téléchargez la page en un seul fichier et mettez-la sur l'hébergement de votre choix",
+   "p": "Ajoutez vos produits et vos prix et voyez la page sur le téléphone à côté. Le client choisit et un seul geste ouvre WhatsApp avec toute la commande écrite. Téléchargez la page en un seul fichier et mettez-la sur l’hébergement de votre choix",
    "b": "Créer ma page",
    "th": "Page de commande WhatsApp",
    "c": [
-    "Les commandes arrivent en morceaux et vous répétez les mêmes questions",
+    "Les commandes arrivent par bribes et vous répétez les mêmes questions",
     "Vos produits se rangent sur une seule page",
     "Le client remplit son panier tout seul",
     "Vous recevez une commande claire"
@@ -670,14 +671,14 @@
    "s": [
     [
      "Pourquoi des commandes se perdent dans le chat",
-     "Le client demande le prix puis la taille puis la livraison",
+     "Le client demande le prix, puis la taille, puis la livraison",
      "Chaque question est une occasion de passer à autre chose",
      "Une page avec photos et prix répond avant la question"
     ],
     [
      "Mettez votre page en ligne",
      [
-      "Téléchargez la page depuis l'outil",
+      "Téléchargez la page depuis l’outil",
       "Envoyez-la sur votre hébergement ou un service gratuit comme GitHub Pages",
       "Ouvrez le lien sur votre téléphone et passez une commande test",
       "Mettez le lien dans votre bio Instagram et votre profil WhatsApp",
@@ -692,27 +693,27 @@
       "Placez le produit le plus vendu en premier",
       "Gardez des noms courts"
      ],
-     "Je gère Wamory, une boutique en ligne pour mamans et bébés. Des photos nettes avec des prix clairs, c'est ce que je vérifie en premier"
+     "Je gère Wamory, une boutique en ligne pour mamans et bébés. Des photos nettes avec des prix clairs, c’est ce que je vérifie en premier"
     ],
     [
      "Quand passer à une vraie boutique",
-     "Cette page n'a ni paiement ni suivi de stock",
-     "Elle convient à une cuisine maison, un petit commerce ou une idée neuve",
+     "Cette page n’a ni paiement ni suivi de stock",
+     "Elle convient à une cuisine maison, un petit commerce ou une idée nouvelle",
      "Quand vous ne suivez plus les commandes à la main, passez à une boutique complète"
     ]
    ],
    "q": [
     [
-     "Faut-il WhatsApp Business ?",
+     "Faut-il WhatsApp Business ?",
      "Non. Cela marche avec tout numéro WhatsApp"
     ],
     [
-     "La commande arrive-t-elle toute seule ?",
+     "La commande arrive-t-elle toute seule ?",
      "Le client appuie sur envoyer dans WhatsApp. Le message est déjà écrit"
     ],
     [
-     "Puis-je changer les prix plus tard ?",
-     "Le fichier ne revient pas dans l'outil. Gardez vos photos et refaites la page ou modifiez le texte dans le fichier"
+     "Puis-je changer les prix plus tard ?",
+     "L’outil ne peut pas rouvrir le fichier. Gardez vos photos et refaites la page ou modifiez le texte dans le fichier"
     ]
    ],
    "x": {
@@ -735,48 +736,48 @@
     "qr": "Créer son QR code",
     "prev": "Aperçu de votre page",
     "hint": "Votre page est prête. Envoyez-vous une commande test avant de la partager",
-    "need": "Écrivez votre numéro WhatsApp avec l'indicatif pour télécharger la page",
-    "hi": "Bonjour, je voudrais commander :",
+    "need": "Écrivez votre numéro WhatsApp avec l’indicatif pour télécharger la page",
+    "hi": "Bonjour, je voudrais commander :",
     "tot": "Total",
     "note": "Votre nom et votre adresse",
     "send": "Envoyer sur WhatsApp"
    }
   },
   "qibla": {
-   "t": "Boussole qibla en ligne : vérifiez avec le soleil",
-   "d": "Trouvez la qibla depuis votre ville avec une boussole en ligne et vérifiez-la avec le soleil. Angle et distance jusqu'à La Mecque. Gratuit et sans appli.",
+   "t": "Boussole qibla en ligne : vérifiez avec le soleil",
+   "d": "Trouvez la qibla depuis votre ville avec une boussole en ligne et vérifiez-la avec le soleil. Angle et distance jusqu’à La Mecque. Gratuit et sans appli.",
    "h": "Boussole qibla en ligne et comment la vérifier avec le soleil",
-   "p": "Choisissez votre ville ou votre position et l'outil montre la direction de la Kaaba. Sur téléphone la boussole tourne avec vous. Si elle se trompe, cherchez le soleil et tournez du nombre de degrés indiqué",
+   "p": "Choisissez votre ville ou votre position et l’outil montre la direction de la Kaaba. Sur téléphone, la boussole tourne avec vous. Si elle se trompe, cherchez le soleil et tournez du nombre de degrés indiqué",
    "b": "Trouver la qibla",
    "th": "Boussole qibla",
    "c": [
     "La qibla est le chemin le plus court vers La Mecque sur le globe",
     "Le métal et les aimants perturbent la boussole du téléphone",
-    "Le soleil est toujours à sa place alors mesurez depuis lui",
-    "Tournez jusqu'à ce que la flèche rejoigne la Kaaba"
+    "Le soleil est toujours à sa place, alors partez de lui",
+    "Tournez jusqu’à ce que la flèche rejoigne la Kaaba"
    ],
    "s": [
     [
      "Pourquoi la boussole du téléphone se trompe",
-     "Un téléphone sent le champ magnétique autour de lui",
-     "Une coque aimantée, une voiture ou une table en métal peut dévier l'aiguille",
+     "Un téléphone mesure le champ magnétique autour de lui",
+     "Une coque aimantée, une voiture ou une table en métal peut dévier l’aiguille",
      "Éloignez-vous du métal, faites lentement un huit avec le téléphone et réessayez"
     ],
     [
-     "Le nord magnétique n'est pas le vrai nord",
-     "La boussole montre le nord magnétique et les cartes utilisent le vrai nord",
-     "L'écart est faible dans certaines villes et dépasse dix degrés dans d'autres",
-     "L'outil calcule cet écart pour votre lieu et corrige la boussole"
+     "Le nord magnétique n’est pas le nord géographique",
+     "La boussole montre le nord magnétique et les cartes utilisent le nord géographique",
+     "L’écart est faible dans certaines villes et dépasse dix degrés dans d’autres",
+     "L’outil calcule cet écart pour votre lieu et corrige la boussole"
     ],
     [
      "Vérifiez avec le soleil",
      [
-      "Ouvrez l'outil quand le soleil est visible et pas trop haut",
+      "Ouvrez l’outil quand le soleil est visible et pas trop haut",
       "Tenez-vous face au soleil sans le regarder directement",
       "Tournez à droite ou à gauche du nombre de degrés indiqué",
       "Choisissez un repère sur le mur et retenez-le"
      ],
-     "Cela marche aussi sur ordinateur car aucune boussole n'est nécessaire"
+     "Cela marche aussi sur ordinateur car aucune boussole n’est nécessaire"
     ],
     [
      "Les jours où le soleil montre la qibla",
@@ -787,27 +788,27 @@
    ],
    "q": [
     [
-     "Pourquoi la boussole ne bouge-t-elle pas sur mon ordinateur ?",
-     "La plupart des ordinateurs n'ont pas de boussole. Utilisez le soleil ou ouvrez la page sur votre téléphone"
+     "Pourquoi la boussole ne bouge-t-elle pas sur mon ordinateur ?",
+     "La plupart des ordinateurs n’ont pas de boussole. Utilisez le soleil ou ouvrez la page sur votre téléphone"
     ],
     [
-     "Pourquoi la qibla est-elle au nord-est en Amérique du Nord ?",
+     "Pourquoi la qibla est-elle au nord-est en Amérique du Nord ?",
      "La Terre est ronde et le chemin le plus court de là vers La Mecque passe par le nord"
     ],
     [
-     "Gardez-vous ma position ?",
-     "Non. L'angle est calculé sur votre appareil et rien ne m'est envoyé"
+     "Gardez-vous ma position ?",
+     "Non. L’angle est calculé sur votre appareil et rien ne m’est envoyé"
     ]
    ],
    "x": {
     "city": "Ville",
     "mine": "Utiliser ma position",
-    "north": "depuis le vrai nord",
-    "far": "jusqu'à la Kaaba",
+    "north": "depuis le nord géographique",
+    "far": "jusqu’à la Kaaba",
     "start": "Lancer la boussole",
     "flat": "Tenez le téléphone à plat et loin du métal",
     "pic": "Enregistrer en image",
-    "hint": "L'angle est exact pour le lieu choisi. La boussole d'un téléphone peut dévier de plusieurs degrés, vérifiez-la avec le soleil ou votre mosquée",
+    "hint": "L’angle est exact pour le lieu choisi. La boussole d’un téléphone peut dévier de plusieurs degrés, vérifiez-la avec le soleil ou votre mosquée",
     "nesw": [
      "N",
      "E",
@@ -817,11 +818,11 @@
     "sunR": "Face au soleil, tournez de {n}° à droite",
     "sunL": "Face au soleil, tournez de {n}° à gauche",
     "sun0": "Mettez-vous face au soleil maintenant. La qibla est juste là",
-    "dark": "Le soleil est couché ou trop haut pour l'instant. Revenez quand il sera plus bas",
+    "dark": "Le soleil est couché ou trop haut pour l’instant. Revenez quand il sera plus bas",
     "yes": "Voici la qibla",
     "right": "Tournez de {n}° à droite",
     "left": "Tournez de {n}° à gauche",
-    "deny": "Autorisez l'accès au mouvement pour la boussole",
+    "deny": "Autorisez l’accès au mouvement pour la boussole",
     "none": "Pas de boussole sur cet appareil. Utilisez le soleil ou ouvrez la page sur votre téléphone",
     "no": "Position désactivée",
     "here": "Ma position",

@@ -5,15 +5,16 @@
   "lang": "Velg språk",
   "arts": "Artikler",
   "idxT": "Artikler og gratis verktøy fra Wisam Asim",
-  "idxD": "Korte artikler om design, merkevare og kode. Hver artikkel forklarer med bevegelse og gir deg et gratis verktøy: logo, firmanavn, QR-kode og mer.",
+  "idxD": "Korte artikler om design, merkevare og kode. Hver artikkel forklarer med animasjon og gir deg et gratis verktøy: logo, firmanavn, QR-kode og mer.",
   "idxH": "Artikler du får med deg noe fra",
-  "idxL": "Hver artikkel forklarer én ting i bevegelse og gir deg et gratis verktøy du kan bruke med en gang",
+  "idxL": "Hver artikkel forklarer én ting med en animasjon og gir deg et gratis verktøy du kan bruke med en gang",
   "all": "Se alle artikler",
   "by": "Av Wisam Asim",
   "date": "29. desember 2026",
   "date2": "31. desember 2026",
   "copy": "Kopier",
   "dl": "Last ned",
+  "dlf": "Last ned {f}",
   "copied": "Kopiert",
   "fields": [
    "Kaffe",
@@ -37,21 +38,21 @@
    "t": "Arabisk tekst baklengs eller delt opp? Fiks den gratis",
    "d": "Lim inn arabisk tekst som står baklengs eller i løse bokstaver og kopier den riktig til After Effects, Premiere, CapCut og Word. Eller lagre den som PNG.",
    "h": "Arabisk tekst baklengs eller ødelagt? Fiks den her",
-   "p": "Arabisk går i stykker når et program setter bokstavene fra venstre og ikke binder dem sammen. Slå på støtte for språk fra Midtøsten og sett bokstavavstanden til null. Støtter ikke programmet arabisk kan du lime inn teksten under og ta den med ferdig",
+   "p": "Arabisk går i stykker når et program setter bokstavene fra venstre og ikke binder dem sammen. Slå på støtte for språk fra Midtøsten og sett bokstavavstanden til null. Støtter ikke programmet arabisk, kan du lime inn teksten under og ta den med ferdig",
    "b": "Fiks teksten min",
    "th": "Fiks arabisk tekst",
    "c": [
     "Programmet setter bokstavene fra feil side",
     "Arabisk starter til høyre og hver bokstav går tilbake til plassen sin",
     "Hver bokstav skifter form og holder fast i den neste",
-    "Bokstavavstand river ordet fra hverandre så la den stå på null"
+    "Bokstavavstand river ordet fra hverandre, så la den stå på null"
    ],
    "s": [
     [
      "Hvorfor arabiske bokstaver står hver for seg",
      "De fleste arabiske bokstaver har fire former og naboene bestemmer hvilken som passer",
      "Et program som ikke vet det skriver hver bokstav alene og starter til venstre",
-     "Ordet er der fortsatt men ingen kan lese det"
+     "Ordet er der fortsatt, men ingen kan lese det"
     ],
     [
      "Slik løser du det i After Effects og Premiere Pro",
@@ -68,8 +69,8 @@
     [
      "Slik løser du det i Word, CapCut og resten",
      "I Word trykker du på knappen for avsnitt fra høyre til venstre før du skriver",
-     "Bryter CapCut eller et annet program fortsatt linjen kan du bruke bildet fra verktøyet",
-     "Det er skarpt og gjennomsiktig så du legger det på videoen som en logo"
+     "Ødelegger CapCut eller et annet program fortsatt linjen, kan du bruke bildet fra verktøyet",
+     "Det er skarpt og gjennomsiktig, så du legger det på videoen som en logo"
     ],
     [
      "Sjekk arabisk selv om du ikke kan lese det",
@@ -79,7 +80,7 @@
       "Punktumet står helt til venstre",
       "Tall leses fortsatt fra venstre til høyre"
      ],
-     "Jeg snakker arabisk og lager motion design og dette er de fire tingene jeg ser på først"
+     "Jeg snakker arabisk og jobber med motion design. Dette er de fire tingene jeg ser på først"
     ]
    ],
    "q": [
@@ -89,20 +90,20 @@
     ],
     [
      "Hvilken knapp bruker jeg først?",
-     "Start med sammenbundet og snudd. Blir teksten baklengs i programmet ditt bruker du bare sammenbundet"
+     "Start med sammenbundet og snudd. Blir teksten baklengs i programmet ditt, bruker du bare sammenbundet"
     ],
     [
      "Kan jeg bruke bildet i betalt arbeid?",
-     "Ja. Det er laget med Alexandria og Almarai og begge er åpne skrifter"
+     "Ja. Det er laget med Alexandria og Almarai og begge er åpne skrifttyper"
     ]
    ],
    "x": {
     "in": "Lim inn den arabiske teksten",
-    "bad": "Slik viser et program med feil den",
+    "bad": "Slik ser den ut i et program med feil",
     "good": "Slik skal den se ut",
     "m1": "Kopier sammenbundet og snudd",
     "m2": "Kopier bare sammenbundet",
-    "hint": "Bruk den kopierte teksten bare i programmer som ødelegger arabisk. På nettsider og mobil skriver du vanlig fordi søk og skjermlesere forstår omgjorte bokstaver dårlig",
+    "hint": "Bruk den kopierte teksten bare i programmer som ødelegger arabisk. På nettsider og mobil skriver du vanlig fordi søk og skjermlesere forstår konverterte bokstaver dårlig",
     "png": "Ta den med som gjennomsiktig bilde"
    }
   },
@@ -110,7 +111,7 @@
    "t": "Firmanavn generator gratis med logo på kort",
    "d": "Velg bransje og få ni forslag til navn på bedrift. Hvert navn kommer med logo på et kort du laster ned gratis uten å registrere deg.",
    "h": "Navn på bedrift med logoen på plass",
-   "p": "Et godt navn er kort og lett å si og ingen i bransjen din bruker det. Velg bransje under så får du ni navn om gangen. Hvert navn kommer med en logo på et kort som du laster ned gratis",
+   "p": "Et godt navn er kort, lett å si og ledig i din bransje. Velg bransje under, så får du ni navn om gangen. Hvert navn kommer med en logo på et kort som du laster ned gratis",
    "b": "Gi meg navn",
    "th": "Firmanavn generator",
    "c": [
@@ -125,7 +126,7 @@
      "To eller tre stavelser er nok",
      "Den som hører det én gang bør kunne skrive det",
      "Et navn som ikke forklarer alt gir deg plass til å vokse",
-     "Min egen butikk heter Wamory. Den selger til mødre og babyer og navnet har aldri trengt å si det"
+     "Min egen butikk heter Wamory. Den selger produkter til mødre og babyer, og navnet har aldri trengt å si det"
     ],
     [
      "Test navnet før du blir forelsket i det",
@@ -144,20 +145,20 @@
       "Søk i varemerkeregisteret i landet ditt",
       "Sjekk domene og sosiale kontoer samme dag"
      ],
-     "Verktøyet blander lyder så et navn kan allerede tilhøre noen",
-     "Sjekk først og trykk etterpå"
+     "Verktøyet blander lyder, så et navn kan allerede tilhøre noen",
+     "Sjekk først og trykk opp etterpå"
     ],
     [
      "Når kundene dine snakker to språk",
      "Skriv navnet med begge skriftene og be folk lese det",
-     "Arabisk har ingen bokstav for P eller V så lyden endrer seg når folk sier det",
+     "Arabisk har ingen bokstav for P eller V, så lyden endrer seg når folk sier det",
      "Et navn som høres likt ut på begge språk er verdt å beholde"
     ]
    ],
    "q": [
     [
      "Er generatoren gratis?",
-     "Ja. Ingen konto og ingen grense og du kan laste ned alle kortene"
+     "Ja. Ingen konto, ingen grense, og du kan laste ned alle kortene"
     ],
     [
      "Kan jeg registrere et navn herfra?",
@@ -180,14 +181,14 @@
    "t": "Lage logo gratis på nett: last ned SVG og PNG",
    "d": "Skriv navnet ditt og se logoen tegne seg selv. Last den ned som SVG, gjennomsiktig PNG eller animert logo. Gratis uten registrering og uten vannmerke.",
    "h": "Lag logo gratis og se den tegne seg selv",
-   "p": "Skriv navnet ditt under og velg logoen du liker. Last den ned som SVG eller gjennomsiktig PNG eller som en logo som tegner seg selv. Det er gratis uten registrering og uten vannmerke",
+   "p": "Skriv navnet ditt under og velg logoen du liker. Last den ned som SVG, gjennomsiktig PNG eller som en animert logo som tegner seg selv. Det er gratis, uten registrering og uten vannmerke",
    "b": "Lag logoen min",
-   "th": "Logolager",
+   "th": "Logogenerator",
    "c": [
     "Hver logo starter på et rutenett",
     "Formen fylles og fargen kommer til slutt",
-    "Så må den leve i alle størrelser og farger",
-    "Og se riktig ut på et skilt og en kopp og en mobil"
+    "Så må den fungere i alle størrelser og farger",
+    "Og se riktig ut på et skilt, en kopp og en mobil"
    ],
    "s": [
     [
@@ -201,10 +202,10 @@
       "Sett den ved siden av konkurrentene",
       "Se på den fra andre siden av rommet"
      ],
-     "Stryker den på én av dem retter du formen før du rører fargen"
+     "Stryker den på én av dem, retter du formen før du rører fargen"
     ],
     [
-     "SVG eller PNG og når du bruker hva",
+     "SVG eller PNG: når bruker du hva?",
      "SVG er laget av linjer og er like skarp på et stempel som på en plakat. Det er den du sender til trykkeriet",
      "PNG er et bilde med gjennomsiktig bakgrunn. Bruk det i innlegg og dokumenter",
      "Den animerte filen åpnes i alle nettlesere og kan ligge på nettsiden din"
@@ -212,14 +213,14 @@
     [
      "Når en gratis logo er nok",
      "Den er nok til å teste en idé eller åpne en liten side",
-     "Verktøyet bygger former etter regler så noen andre kan få en som ligner og da er den vanskelig å beskytte",
-     "Når folk begynner å betale deg er det tid for en identitet ingen andre har"
+     "Verktøyet bygger former etter regler, så noen andre kan få en som ligner, og da er den vanskelig å beskytte",
+     "Når folk begynner å betale deg, er det tid for en identitet ingen andre har"
     ],
     [
      "Fargen kommer til slutt",
-     "En svak form gjemmer seg bak en fin farge så start i svart og hvitt",
-     "Når jeg bygger et merke spør jeg først om kundene",
-     "Så tegner jeg til én idé nekter å gå og først da åpner jeg fargene"
+     "En svak form gjemmer seg bak en fin farge, så start i svart og hvitt",
+     "Når jeg bygger et merke, spør jeg først om kundene",
+     "Så tegner jeg til én idé ikke slipper taket, og først da tar jeg fram fargene"
     ]
    ],
    "q": [
@@ -233,7 +234,7 @@
     ],
     [
      "Fungerer æ ø å og andre skrifter?",
-     "Ja. Bokstavene lagres som former så logoen er lik på alle enheter"
+     "Ja. Bokstavene lagres som former, så logoen er lik på alle enheter"
     ]
    ],
    "x": {
@@ -242,7 +243,7 @@
     "tests": "Logoen din fem steder",
     "anim": "Animert SVG",
     "again": "Tegn på nytt",
-    "hint": "De små rutene viser logoen i egne farger og i svart og i hvitt og omvendt og til slutt like liten som et nettleserikon"
+    "hint": "De små rutene viser logoen i egne farger, i svart, i hvitt, invertert og til slutt like liten som et nettleserikon"
    }
   },
   "qr": {
@@ -251,7 +252,7 @@
    "h": "En QR-kode med din logo som aldri går ut",
    "p": "Lim inn lenken eller WhatsApp-nummeret under og legg til logoen. Verktøyet sier om koden fortsatt kan leses før du laster ned. Lenken står skrevet i selve koden og derfor har den ingen utløpsdato",
    "b": "Lag koden min",
-   "th": "QR-kode lager",
+   "th": "QR-kodegenerator",
    "c": [
     "Hver lille rute bærer en bit av lenken din",
     "Logoen dekker midten og koden reparerer det som mangler",
@@ -261,7 +262,7 @@
    "s": [
     [
      "Hvor stor kan logoen være?",
-     "På høyeste nivå kan en QR-kode gjenopprette rundt 30% av dataene",
+     "På høyeste nivå kan en QR-kode gjenopprette rundt 30 % av dataene",
      "Derfor kan den leses selv med en logo i midten",
      "Linjen i verktøyet viser hvor mye du har brukt",
      "Hold deg i det grønne og spar resten til riper og dårlig lys"
@@ -269,9 +270,9 @@
     [
      "Hvorfor QR-koden ikke lar seg skanne",
      [
-      "Fargen er for lys så bruk mørkt på hvitt",
-      "Kanten mangler så la fire ruter stå tomme på hver side",
-      "Trykket er for lite så start på to centimeter i bredden",
+      "Fargen er for lys, så bruk mørkt på hvitt",
+      "Kanten mangler, så la fire ruter stå tomme på hver side",
+      "Trykket er for lite, så start på to centimeter i bredden",
       "Lenken er for lang og rutene blir bittesmå",
       "Flaten er buet eller blank"
      ],
@@ -281,15 +282,15 @@
      "Koder til WhatsApp og wifi",
      "Til WhatsApp skriver du nummeret med landskode og en ferdig melding",
      "Kunden skanner og samtalen åpnes med teksten klar",
-     "En wifi-kode inneholder også passordet så heng den der bare gjestene ser den",
-     "Min egen WhatsApp-kode henger på skiltet på forsiden min"
+     "En wifi-kode inneholder også passordet, så heng den der bare gjestene ser den",
+     "Min egen WhatsApp-kode henger på navneskiltet på forsiden min"
     ],
     [
      "Hvorfor noen gratis koder slutter å virke",
      "Noen nettsider legger sin egen kortlenke i koden din",
-     "Når den lenken stopper stopper alt du har trykket",
+     "Når den lenken slutter å virke, blir alt du har trykket ubrukelig",
      "Her ligger din egen lenke i koden og ingenting går via meg",
-     "Kan lenken endre seg senere peker du koden mot en side på ditt eget nettsted"
+     "Kan lenken endre seg senere, peker du koden mot en side på ditt eget nettsted"
     ]
    ],
    "q": [
@@ -317,7 +318,7 @@
     "logo": "Logoen din",
     "size": "Størrelse på logoen",
     "video": "Video",
-    "again": "Spill igjen",
+    "again": "Spill av igjen",
     "ok": "Den kan leses fint",
     "much": "Logoen dekker for mye. Gjør den mindre",
     "pale": "Fargen er for lys til å skannes",
@@ -334,26 +335,26 @@
    "c": [
     "Solen bestemmer tiden for hver bønn",
     "Mobilen sparer batteri og lar appen sove",
-    "Åpne tre innstillinger så våkner den",
+    "Åpne tre innstillinger, så våkner den",
     "Eller ha tidene i kalenderen uten noen app"
    ],
    "s": [
     [
      "Hvorfor adhan-appen stopper på Android",
-     "Jeg har laget Yabqa som er en gratis app for Koranen og bønnetider og dette er delen mobilene gjør vanskelig",
+     "Jeg har laget Yabqa, en gratis app for Koranen og bønnetider, og dette er det mobilene gjør vanskelig",
      "Android begrenser apper du ikke har åpnet på en stund",
      "Fra Android 14 kan en ny app trenge tillatelsen din for å ringe på minuttet",
-     "Noen produsenter legger sin egen batterisparing på toppen"
+     "Noen produsenter legger til sin egen batterisparing"
     ],
     [
-     "Tre innstillinger som får den tilbake",
+     "Tre innstillinger som får den til å ringe igjen",
      [
       "Åpne appinfo og tillat varsler",
       "Gå til Spesiell apptilgang og så Alarmer og påminnelser og tillat appen",
       "Åpne Batteri i appinfo og velg Ubegrenset"
      ],
      "Navnene varierer litt fra mobil til mobil",
-     "Samsung og Xiaomi og Oppo og Huawei kan skjule en bryter til og siden Don't kill my app viser hvor"
+     "Samsung, Xiaomi, Oppo og Huawei kan skjule en bryter til og siden Don't kill my app viser hvor"
     ],
     [
      "Legg tidene i kalenderen",
@@ -364,14 +365,14 @@
       "På Android åpner du Google Kalender på en datamaskin og så Innstillinger og Importer",
       "Slå på varsler for den kalenderen"
      ],
-     "Filen dekker 30 dager så kom tilbake etter de neste"
+     "Filen dekker 30 dager, så kom tilbake etter de neste"
     ],
     [
      "Hvorfor to apper viser ulike tider",
      "Fajr og Isha avhenger av hvor langt solen er under horisonten",
-     "Hver myndighet bruker sin egen vinkel så forskjellen kan bli mange minutter",
+     "Hver myndighet bruker sin egen vinkel, så forskjellen kan bli mange minutter",
      "Langt nord kan natten bli så lys at tiden må anslås",
-     "Sier moskeen din noe annet følger du moskeen"
+     "Sier moskeen din noe annet, følger du moskeen"
     ]
    ],
    "q": [
@@ -418,7 +419,7 @@
    "t": "Fjern arabiske vokaltegn (tashkeel) på nett, gratis",
    "d": "Lim inn arabisk tekst og fjern tashkeel med ett klikk. Kopier, last ned eller ta med koden for JavaScript, Python og Google Sheets. Gratis.",
    "h": "Fjern arabiske vokaltegn og gjør teksten søkbar",
-   "p": "Lim inn den arabiske teksten under og se tegnene falle av. Kopier den rene teksten eller last den ned som fil. Hvis du koder kan du ta med linjen som gjør det samme i JavaScript, Python eller Google Sheets",
+   "p": "Lim inn den arabiske teksten under og se tegnene falle av. Kopier den rene teksten eller last den ned som fil. Hvis du koder, kan du ta med linjen som gjør det samme i JavaScript, Python eller Google Sheets",
    "b": "Rens teksten min",
    "th": "Fjern arabiske vokaltegn",
    "c": [
@@ -432,7 +433,7 @@
      "Hvorfor søket går glipp av et ord som står der",
      "Hvert tegn er et eget skrifttegn som kommer etter bokstaven sin",
      "Derfor er et ord med tegn lengre enn det samme ordet uten",
-     "Et menneske leser dem likt og et enkelt søk sammenligner dem tegn for tegn"
+     "Et menneske leser dem likt, men et enkelt søk sammenligner dem tegn for tegn"
     ],
     [
      "Slik gjør du det på nettsiden eller i appen",
@@ -454,7 +455,7 @@
      "Når du bør beholde tegnene",
      [
       "Korantekst som folk leser",
-      "Dikt og leksjoner for barn",
+      "Dikt og lesetekster for barn",
       "Et ord som betyr noe annet uten dem"
      ],
      "Ta dem bort fra søkekopien og la selve siden være"
@@ -494,7 +495,7 @@
    "t": "Bli synlig i ChatGPT: gratis filer til nettsiden din",
    "d": "Sjekk om robots.txt blokkerer søket i ChatGPT. Fyll inn opplysningene dine og få schema, robots.txt og llms.txt ferdig til nettsiden. Gratis.",
    "h": "Bli synlig i ChatGPT når noen spør etter arbeidet ditt",
-   "p": "ChatGPT kan bare vise til en side den klarer å åpne og forstå. Slipp inn søkeroboten og skriv tydelig hvem du er og hva du gjør. Fyll ut verktøyet og ta med tre ferdige filer. De hjelper den å forstå deg men ingen kan love deg en plass i svaret",
+   "p": "ChatGPT kan bare vise til en side den klarer å åpne og forstå. Slipp inn søkeroboten og skriv tydelig hvem du er og hva du gjør. Fyll ut verktøyet og ta med tre ferdige filer. De hjelper den å forstå deg, men ingen kan love deg en plass i svaret",
    "b": "Lag filene mine",
    "th": "Filer som presenterer deg for KI",
    "c": [
@@ -507,7 +508,7 @@
     [
      "Begynn med døren",
      "Søket i ChatGPT bruker en robot som heter OAI-SearchBot",
-     "Blokkerer robots.txt den vil sidene dine ikke vises i søkesvarene",
+     "Blokkerer robots.txt den, vil sidene dine ikke vises i søkesvarene",
      "GPTBot er en annen robot som samler sider til trening. Du kan blokkere den og fortsatt være synlig i søk",
      "OpenAI sier at en endring i filen kan ta omtrent et døgn"
     ],
@@ -525,7 +526,7 @@
      "Hva hver fil gjør",
      "Schemablokken forteller søkemotorer at navnet, jobben og kontoene hører til én person",
      "Filen robots.txt sier hvem som får komme inn",
-     "Filen llms.txt er et kort sammendrag som noen verktøy leser. Google sier de ikke trenger den så se på den som et tillegg"
+     "Filen llms.txt er et kort sammendrag som noen verktøy leser. Google sier de ikke trenger den, så se på den som et tillegg"
     ],
     [
      "Få andre sider til å snakke om deg",
@@ -565,7 +566,7 @@
      "Oslo",
      "Sara fotograferer små bryllup og leverer albumet innen to uker"
     ],
-    "hint": "Lim schemablokken inn i head på forsiden og legg de to tekstfilene i hovedmappen til nettsiden. Har du allerede en robots.txt så legg til linjene og ikke bytt den ut",
+    "hint": "Lim schemablokken inn i head på forsiden og legg de to tekstfilene i hovedmappen til nettsiden. Har du allerede en robots.txt, legger du til linjene uten å bytte ut filen",
     "ask": "Still ChatGPT disse spørsmålene og se om den kjenner deg",
     "asks": [
      "Hvem er {n} i {c}?",
@@ -590,7 +591,7 @@
     "Verktøyet leser logoen og finner kantene",
     "Et lyspunkt tegner hver strek",
     "Fargene kommer inn i riktig øyeblikk",
-    "Så spiller den i videoer, på nettsiden og på mobilen"
+    "Så spilles den av i videoer, på nettsiden og på mobilen"
    ],
    "s": [
     [
@@ -605,7 +606,7 @@
     [
      "Video eller animert SVG",
      "Bruk videoen til reels og starten på klippene dine",
-     "Bruk SVG på nettsiden fordi den åpnes i alle moderne nettlesere og spiller av seg selv",
+     "Bruk SVG på nettsiden fordi den åpnes i alle moderne nettlesere og spilles av automatisk",
      "Strekene i SVG-en holder seg skarpe og den ferdige logoen er et gjennomsiktig bilde"
     ],
     [
@@ -621,14 +622,14 @@
      "Slik virker trikset i kode",
      "Hver kant er en stiplet linje og streken er like lang som kanten",
      "Skyv streken bort og linjen forsvinner. Hent den tilbake og den tegner seg",
-     "I CSS heter det stroke-dasharray med stroke-dashoffset",
-     "Når jeg animerer et merke begynner jeg med ideen bak tegnet slik at bevegelsen sier noe om det"
+     "I CSS heter det stroke-dasharray og stroke-dashoffset",
+     "Når jeg animerer et merke, begynner jeg med ideen bak tegnet slik at bevegelsen sier noe om det"
     ]
    ],
    "q": [
     [
      "Er det gratis å animere logoen?",
-     "Ja. Uten konto og uten vannmerke også til betalt arbeid"
+     "Ja. Uten konto og uten vannmerke, også til betalt arbeid"
     ],
     [
      "Hvilket videoformat får jeg?",
@@ -648,7 +649,7 @@
     "bg": "Bakgrunn",
     "speed": "Lengde",
     "video": "video",
-    "again": "Spill igjen",
+    "again": "Spill av igjen",
     "wait": "Tar opp...",
     "novid": "Nettleseren din kan ikke ta opp video. Ta SVG-en",
     "hint": "La denne siden være åpen mens videoen tas opp"
@@ -662,7 +663,7 @@
    "b": "Lag siden min",
    "th": "Bestillingsside for WhatsApp",
    "c": [
-    "Bestillinger kommer i biter og du spør om det samme igjen",
+    "Bestillinger kommer bit for bit og du spør om det samme igjen",
     "Produktene dine samles på én ryddig side",
     "Kunden fyller kurven selv",
     "Du får én tydelig bestilling"
@@ -692,13 +693,13 @@
       "Sett det som selger mest først",
       "Hold navnene korte"
      ],
-     "Jeg driver Wamory som er en nettbutikk for mødre og babyer. Klare bilder med klare priser er det første jeg sjekker"
+     "Jeg driver Wamory, en nettbutikk for mødre og babyer. Klare bilder med klare priser er det første jeg sjekker"
     ],
     [
      "Når du trenger en full nettbutikk",
-     "Denne siden har ikke betaling og teller ikke varelager",
+     "Denne siden har ikke betaling og holder ikke oversikt over lageret",
      "Den passer for et hjemmekjøkken, en liten butikk eller en ny idé",
-     "Når du ikke lenger klarer bestillingene for hånd er det tid for en full nettbutikk"
+     "Når du ikke lenger klarer bestillingene for hånd, er det tid for en full nettbutikk"
     ]
    ],
    "q": [
@@ -746,13 +747,13 @@
    "t": "Qibla kompass online: finn retningen også med solen",
    "d": "Finn qibla fra byen din med et kompass på nett og sjekk den med solen. Du ser vinkelen og avstanden til Mekka. Gratis og uten app.",
    "h": "Qibla kompass online og hvordan du sjekker det med solen",
-   "p": "Velg byen din eller bruk posisjonen din og verktøyet viser retningen til Kaba. På mobilen dreier kompasset med deg. Blir det forvirret så finn solen og snu deg så mange grader som verktøyet sier",
+   "p": "Velg byen din eller bruk posisjonen din og verktøyet viser retningen til Kaba. På mobilen dreier kompasset med deg. Viser det feil, finn solen og snu deg så mange grader som verktøyet sier",
    "b": "Finn qibla",
    "th": "Qibla kompass",
    "c": [
     "Qibla er den korteste veien til Mekka over kloden",
-    "Metall og magneter forvirrer kompasset i mobilen",
-    "Solen er alltid på plass så mål fra den",
+    "Metall og magneter forstyrrer kompasset i mobilen",
+    "Solen er alltid på plass, så mål fra den",
     "Snu deg til pilen treffer Kaba"
    ],
    "s": [
@@ -763,8 +764,8 @@
      "Gå bort fra metall, beveg mobilen sakte i et åttetall og prøv igjen"
     ],
     [
-     "Magnetisk nord er ikke sann nord",
-     "Et kompass peker mot magnetisk nord og kart bruker sann nord",
+     "Magnetisk nord er ikke geografisk nord",
+     "Et kompass peker mot magnetisk nord og kart bruker geografisk nord",
      "I noen byer er forskjellen liten og i andre er den over ti grader",
      "Verktøyet regner den ut for stedet ditt og retter kompasset"
     ],
@@ -782,7 +783,7 @@
      "Dager da solen viser qibla",
      "Rundt 27. og 28. mai og 15. og 16. juli står solen nesten rett over Kaba",
      "Det skjer klokken 12:18 i mai og 12:27 i juli etter tiden i Mekka",
-     "Ser du solen akkurat da er retningen mot den qibla"
+     "Ser du solen akkurat da, er retningen mot den qibla"
     ]
    ],
    "q": [
@@ -792,7 +793,7 @@
     ],
     [
      "Hvorfor peker qibla mot nordøst i Nord-Amerika?",
-     "Jorden er rund og den korteste veien derfra til Mekka går over nord"
+     "Jorden er rund og den korteste veien derfra til Mekka går via nord"
     ],
     [
      "Lagrer du posisjonen min?",
@@ -802,12 +803,12 @@
    "x": {
     "city": "By",
     "mine": "Bruk posisjonen min",
-    "north": "fra sann nord",
+    "north": "fra geografisk nord",
     "far": "til Kaba",
     "start": "Start kompasset",
     "flat": "Hold mobilen flatt og unna metall",
     "pic": "Lagre som bilde",
-    "hint": "Vinkelen er nøyaktig for stedet du velger. Kompasset i mobilen kan bomme med noen grader så sjekk det med solen eller moskeen din",
+    "hint": "Vinkelen er nøyaktig for stedet du velger. Kompasset i mobilen kan bomme med noen grader, så sjekk det med solen eller moskeen din",
     "nesw": [
      "N",
      "Ø",
