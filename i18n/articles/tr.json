@@ -11,6 +11,8 @@
   "all": "Tüm yazılar",
   "by": "Yazan Wisam Asim",
   "date": "29 Aralık 2026",
+  "date2": "31 Aralık 2026",
+  "copy": "Kopyala",
   "dl": "İndir",
   "copied": "Kopyalandı",
   "fields": [
@@ -410,6 +412,420 @@
     ],
     "cal": "Ezan vakitleri",
     "no": "Konum kapalı"
+   }
+  },
+  "tash": {
+   "t": "Arapça hareke silme: metni harekesiz yap, ücretsiz",
+   "d": "Arapça metni yapıştır ve harekeleri tek tıkla sil. Kopyala, indir ya da JavaScript, Python ve Google Sheets için hazır kodu al. Ücretsiz.",
+   "h": "Arapça harekeleri sil ve metnin aramada bulunsun",
+   "p": "Arapça metnini aşağıya yapıştır ve harekelerin düşüşünü izle. Temiz metni kopyala ya da dosya olarak indir. Kod yazıyorsan aynı işi JavaScript, Python veya Google Sheets içinde yapan satırı da alabilirsin",
+   "b": "Metnimi temizle",
+   "th": "Arapça hareke silme",
+   "c": [
+    "Küçük işaretler kelimenin üstüne konar ve okunuşunu gösterir",
+    "Basit bir arama başka bir kelime görür ve bir şey bulamaz",
+    "İşaretleri kaldır ve harfler olduğu gibi kalsın",
+    "Şimdi aynı arama kelimeyi buluyor"
+   ],
+   "s": [
+    [
+     "Arama orada duran kelimeyi neden kaçırır",
+     "Her hareke harfinden sonra gelen ayrı bir karakterdir",
+     "Bu yüzden harekeli kelime harekesiz halinden daha uzundur",
+     "İnsan ikisini aynı okur ama basit arama onları karakter karakter karşılaştırır"
+    ],
+    [
+     "Sitende ya da uygulamanda böyle yap",
+     [
+      "Asıl metni olduğu gibi bırak ve insanlara onu göster",
+      "Yalnızca arama için harekesiz ikinci bir kopya tut",
+      "Ziyaretçinin yazdığını da aynı şekilde temizle",
+      "Temiz kopyayı temiz aramayla karşılaştır"
+     ],
+     "Böylece kimse harekeleri kaybetmez ve herkes metni bulur"
+    ],
+    [
+     "Herkesin farklı yazdığı harfler",
+     "Birçok kişi elifi hemzesiz yazar ya da kelimeyi te merbuta yerine he ile bitirir",
+     "Araçtaki dört seçenek bu yazımları birleştirir",
+     "Yalnızca arama için kullan çünkü yazımı değiştirirler"
+    ],
+    [
+     "Harekeler ne zaman kalmalı",
+     [
+      "İnsanların okuduğu Kur'an metni",
+      "Şiir ve çocuk dersleri",
+      "Harekesiz anlamı değişen bir kelime"
+     ],
+     "Arama kopyasından sil ve sayfanın kendisine dokunma"
+    ]
+   ],
+   "q": [
+    [
+     "Harfler değişir mi?",
+     "Hayır. Yalnızca harekeler gider. Harfler ancak metnin altındaki seçeneklerden birini işaretlersen değişir"
+    ],
+    [
+     "Metnim bir yere gönderiliyor mu?",
+     "Hayır. Her şey tarayıcında olur ve metin bana hiç ulaşmaz"
+    ],
+    [
+     "Bütün bir dosyayı temizleyebilir miyim?",
+     "Evet. Araçta bir TXT, CSV ya da SRT dosyası aç ve temiz kopyayı indir"
+    ]
+   ],
+   "x": {
+    "in": "Arapça metnin",
+    "out": "Temiz metin",
+    "gone": "hareke silindi",
+    "also": "Arama için şunları da yapabilirsin",
+    "opt": [
+     "Uzatma çizgisini ـ sil",
+     "أ إ آ harflerini ا yap",
+     "ى harfini ي yap",
+     "ة harfini ه yap"
+    ],
+    "file": "Ya da bir dosya aç",
+    "hint": "Kur'an'ın asıl metnini olduğu gibi bırak ve temiz kopyayı yalnızca aramada kullan",
+    "code": "Kodu al"
+   }
+  },
+  "gpt": {
+   "t": "ChatGPT'de görünmek: siten için ücretsiz dosyalar",
+   "d": "robots.txt dosyan ChatGPT aramasını engelliyor mu bak. Bilgilerini doldur ve siten için hazır schema, robots.txt ve llms.txt dosyalarını al.",
+   "h": "Biri senin işini sorduğunda ChatGPT'de görünmek",
+   "p": "ChatGPT yalnızca açabildiği ve anlayabildiği bir sayfayı kaynak gösterebilir. Arama robotunu içeri al ve kim olduğunu ve ne yaptığını açıkça yaz. Aracı doldur ve üç hazır dosya al. Seni anlamasına yardım ederler ama kimse sana cevapta yer sözü veremez",
+   "b": "Dosyalarımı hazırla",
+   "th": "Seni yapay zekaya tanıtan dosyalar",
+   "c": [
+    "Biri senin yaptığın işi yapan birini arıyor",
+    "Robot sitene geliyor ve kapıyı kapalı buluyor",
+    "Kapıyı aç ve arkasına net bilgiler koy",
+    "Artık cevap adını verebilir ve sana bağlantı koyabilir"
+   ],
+   "s": [
+    [
+     "Önce kapıdan başla",
+     "ChatGPT araması OAI-SearchBot adlı bir robot kullanır",
+     "robots.txt dosyan onu engellerse sayfaların arama cevaplarında çıkmaz",
+     "GPTBot ise eğitim için sayfa toplayan başka bir robottur. Onu engelleyip aramada görünmeye devam edebilirsin",
+     "OpenAI bu dosyadaki bir değişikliğin yaklaşık bir gün sürebileceğini söylüyor"
+    ],
+    [
+     "Bir makinenin tekrar edebileceği bilgiler yaz",
+     [
+      "Kim olduğunu ve ne yaptığını ilk iki satırda söyle",
+      "Şehrini ve kimler için çalıştığını yaz",
+      "Her sayfada gerçek bir soruyu cevapla",
+      "Kanıtlarını yalnızca görselde değil metinde de ver",
+      "Her yerde aynı adı ve mesleği kullan"
+     ]
+    ],
+    [
+     "Her dosya ne yapar",
+     "Schema bloğu arama motorlarına bu adın, bu işin ve bu hesapların tek bir kişiye ait olduğunu söyler",
+     "robots.txt dosyası kimin girebileceğini söyler",
+     "llms.txt dosyası bazı araçların okuduğu kısa bir özettir. Google buna ihtiyaç duymadığını söylüyor, yani bunu bir ek olarak gör"
+    ],
+    [
+     "Başka siteler de senden söz etsin",
+     "Senin sayfan yalnızca bir ses",
+     "LinkedIn profilini tamamla ve sitene bağla",
+     "Müşterilerinden ve ortaklarından bağlantılı bir söz iste",
+     "Ben de bulunmak istediğim için aynı dosyaları bu siteye koydum"
+    ]
+   ],
+   "q": [
+    [
+     "ChatGPT cevaplarında çıkmak için para ödeyebilir miyim?",
+     "Reklamlar cevaplardan ayrıdır. Arama robotunu içeri al ve başkalarının söz edeceği yararlı sayfalar yaz"
+    ],
+    [
+     "Ne kadar sürer?",
+     "Kimse sana tarih veremez. Önce kapıyı aç, sonra araçtaki üç soruyu ayda bir sor ve neyin değiştiğini not et"
+    ],
+    [
+     "llms.txt dosyasına ihtiyacım var mı?",
+     "Hayır. İsteğe bağlıdır ve bir dakika sürer. Açık sayfalar daha önemlidir"
+    ]
+   ],
+   "x": {
+    "who": "Kimin için?",
+    "me": "Bir kişi",
+    "biz": "Bir işletme",
+    "name": "Ad",
+    "job": "Ne iş yapıyorsun?",
+    "city": "Şehir",
+    "url": "Web siten",
+    "about": "Seni anlatan bir cümle",
+    "links": "Hesapların, her satıra bir bağlantı",
+    "eg": [
+     "Sara Adam",
+     "Düğün fotoğrafçısı",
+     "İstanbul",
+     "Sara küçük düğünleri çeker ve albümü iki hafta içinde teslim eder"
+    ],
+    "hint": "Schema bloğunu ana sayfanın head bölümüne yapıştır ve iki metin dosyasını sitenin ana klasörüne koy. Zaten bir robots.txt varsa satırları ekle ve dosyayı değiştirme",
+    "ask": "ChatGPT'ye bu soruları sor ve seni tanıyor mu gör",
+    "asks": [
+     "{c} şehrindeki {n} kimdir?",
+     "{c} şehrinde şuna ihtiyacım var: {j}. Kimi önerirsin?",
+     "{n} neyle tanınıyor? Bana kaynaklarını göster"
+    ],
+    "test": "Kapın açık mı?",
+    "paste": "robots.txt içeriğini buraya yapıştır. Onu yoursite.com/robots.txt adresinde bulursun",
+    "train": "Yapay zeka eğitimi",
+    "ok": "Ana sayfanı açabilir",
+    "no": "Engellenmiş"
+   }
+  },
+  "draw": {
+   "t": "Ücretsiz logo animasyonu yapma: video ya da SVG",
+   "d": "Logonu yükle ve çizgi çizgi çizilişini izle. Video ya da hareketli SVG olarak indir. Ücretsiz, üyelik yok ve filigran yok.",
+   "h": "Logo animasyonu yap ve logonun kendini çizişini izle",
+   "p": "Logonu aşağıya yükle. Bir ışık noktası kenarları izler ve ardından renkler gelir. Paylaşımların için video, siten için hareketli SVG olarak al. Ücretsiz, filigransız ve logon cihazından çıkmaz",
+   "b": "Logomu canlandır",
+   "th": "Logo animasyon aracı",
+   "c": [
+    "Araç logonu okur ve kenarlarını bulur",
+    "Bir ışık noktası her çizgiyi çizer",
+    "Renkler tam zamanında içeri girer",
+    "Sonra videolarında, sitende ve telefonunda oynar"
+   ],
+   "s": [
+    [
+     "İyi bir logo animasyonu nasıl olur",
+     [
+      "Üç ya da dört saniyenin altında kal",
+      "Tek bir fikri oynat ve gerisini sakin tut",
+      "Logonun tamamıyla bitir ve bir saniye beklet",
+      "Sessiz dene çünkü birçok kişi öyle izler"
+     ]
+    ],
+    [
+     "Video mu hareketli SVG mi",
+     "Videoyu reels için ve kliplerinin başında kullan",
+     "Sitede SVG kullan çünkü her güncel tarayıcıda açılır ve kendi kendine oynar",
+     "SVG içindeki çizgiler net kalır ve son logo şeffaf bir görseldir"
+    ],
+    [
+     "Temiz bir sonuç için",
+     [
+      "Bir SVG ya da büyük bir PNG ile başla",
+      "Varsa arka planı şeffaf bir dosya seç",
+      "Fotoğraflardan ve yumuşak gölgelerden kaçın çünkü net kenarları yoktur",
+      "Renklerini gösteren bir arka plan seç"
+     ]
+    ],
+    [
+     "Bu numara kodda nasıl çalışır",
+     "Her kenar kesikli bir çizgidir ve kesik parça kenar kadar uzundur",
+     "Parçayı kaydır ve çizgi kaybolur. Geri getir ve çizgi çizilir",
+     "CSS içinde bunun adı stroke-dasharray ile stroke-dashoffset",
+     "Bir markayı canlandırırken işaretin arkasındaki fikirden başlarım ki hareket onun hakkında bir şey söylesin"
+    ]
+   ],
+   "q": [
+    [
+     "Logo animasyonu ücretsiz mi?",
+     "Evet. Hesap yok, filigran yok ve ücretli işlerde de kullanabilirsin"
+    ],
+    [
+     "Video hangi biçimde iniyor?",
+     "Tarayıcın kaydedebiliyorsa MP4, yoksa WebM"
+    ],
+    [
+     "Arka plan şeffaf olabilir mi?",
+     "Videonun bir arka plan rengi var. Şeffaf istersen SVG dosyasını bir düzenleyicide aç ve ilk dikdörtgeni sil"
+    ]
+   ],
+   "x": {
+    "up": "Logonu buraya bırak ya da seçmek için dokun",
+    "kinds": "SVG, PNG ya da JPG",
+    "bad": "Bu dosyada bir logo bulamadım. Arka planı şeffaf bir PNG dene",
+    "prev": "Logon kendini çiziyor",
+    "size": "Boyut",
+    "bg": "Arka plan",
+    "speed": "Süre",
+    "video": "video",
+    "again": "Yeniden oynat",
+    "wait": "Kaydediliyor...",
+    "novid": "Tarayıcın video kaydedemiyor. SVG dosyasını al",
+    "hint": "Video kaydedilirken bu sayfayı açık tut"
+   }
+  },
+  "wa": {
+   "t": "WhatsApp sipariş hattı oluşturma: ücretsiz sayfa",
+   "d": "Ürünlerini ve fiyatlarını gir ve hazır bir sipariş sayfası indir. Müşteri sepeti doldurur ve sipariş WhatsApp'a tek mesaj olarak gelir. Ücretsiz.",
+   "h": "Dükkanın için WhatsApp sipariş sayfası oluştur",
+   "p": "Ürünlerini ve fiyatlarını ekle ve sayfanı yandaki telefonda gör. Müşterin seçer ve tek dokunuşla WhatsApp siparişin tamamı yazılmış halde açılır. Sayfayı tek dosya olarak indir ve istediğin hostinge koy",
+   "b": "Sayfamı oluştur",
+   "th": "WhatsApp sipariş sayfası",
+   "c": [
+    "Siparişler parça parça gelir ve hep aynı soruları sorarsın",
+    "Ürünlerin düzenli tek bir sayfaya geçer",
+    "Müşteri sepetini kendi doldurur",
+    "Sana net tek bir sipariş gelir"
+   ],
+   "s": [
+    [
+     "Siparişler sohbette neden kaybolur",
+     "Müşteri fiyatı sorar, sonra bedeni, sonra teslimatı",
+     "Her soru dikkatin dağılması ve gitmek için bir fırsattır",
+     "Fotoğraflı ve fiyatlı bir sayfa sorulmadan cevap verir"
+    ],
+    [
+     "Sayfanı yayına al",
+     [
+      "Sayfayı araçtan indir",
+      "Hostingine ya da GitHub Pages gibi ücretsiz bir hizmete yükle",
+      "Bağlantıyı telefonunda aç ve kendine bir deneme siparişi gönder",
+      "Bağlantıyı Instagram biyografine ve WhatsApp profiline koy",
+      "Tezgah için QR kod olarak bas"
+     ]
+    ],
+    [
+     "Daha çok sipariş getiren küçük şeyler",
+     [
+      "Bütün fotoğrafları aynı ışıkta ve aynı arka planla çek",
+      "Fiyatı açıkça yaz",
+      "En çok satanı başa koy",
+      "Adları kısa tut"
+     ],
+     "Anneler ve bebekler için Wamory adlı bir internet mağazası yürütüyorum. İlk baktığım şey net fotoğraf ve net fiyat"
+    ],
+    [
+     "Ne zaman tam bir mağaza gerekir",
+     "Bu sayfada ödeme yok ve stok saymaz",
+     "Ev mutfağına, küçük bir dükkana ya da yeni bir fikre uyar",
+     "Siparişlere elle yetişemediğinde tam bir mağazaya geç"
+    ]
+   ],
+   "q": [
+    [
+     "WhatsApp Business gerekli mi?",
+     "Hayır. Her WhatsApp numarasıyla çalışır"
+    ],
+    [
+     "Sipariş kendiliğinden gelir mi?",
+     "Müşteri WhatsApp'ta gönder tuşuna basar. Mesaj zaten yazılmıştır"
+    ],
+    [
+     "Fiyatları sonra değiştirebilir miyim?",
+     "Dosya araca geri yüklenmez. Fotoğraflarını sakla ve sayfayı yeniden oluştur ya da dosyadaki metni değiştir"
+    ]
+   ],
+   "x": {
+    "shop": "Dükkanın adı",
+    "demo": "Küçük Köşe",
+    "phone": "Ülke koduyla WhatsApp numarası",
+    "cur": "Para birimi",
+    "color": "Renk",
+    "items": [
+     "Ballı kek",
+     "Hurmalı kurabiye",
+     "Kahve kutusu"
+    ],
+    "add": "Ürün ekle",
+    "photo": "Fotoğraf",
+    "item": "Ürün adı",
+    "price": "Fiyat",
+    "del": "Kaldır",
+    "get": "Sayfamı indir",
+    "qr": "Ona QR kod yap",
+    "prev": "Sayfanın önizlemesi",
+    "hint": "Sayfan hazır. Paylaşmadan önce kendine bir deneme siparişi gönder",
+    "need": "Sayfayı indirmek için WhatsApp numaranı ülke koduyla yaz",
+    "hi": "Merhaba, sipariş vermek istiyorum:",
+    "tot": "Toplam",
+    "note": "Adın ve adresin",
+    "send": "WhatsApp'tan gönder"
+   }
+  },
+  "qibla": {
+   "t": "Kıble pusulası online: güneşle de doğrula",
+   "d": "Şehrinden kıble yönünü online pusulayla bul ve güneşle doğrula. Açıyı ve Mekke'ye uzaklığı gör. Ücretsiz ve uygulama gerekmez.",
+   "h": "Online kıble pusulası ve güneşle doğrulama yolu",
+   "p": "Şehrini seç ya da konumunu kullan ve araç Kâbe'nin yönünü göstersin. Telefonda pusula seninle döner. Pusula şaşırırsa güneşi bul ve aracın söylediği derece kadar dön",
+   "b": "Kıbleyi bul",
+   "th": "Kıble pusulası",
+   "c": [
+    "Kıble dünya üzerinde Mekke'ye giden en kısa yoldur",
+    "Metal ve mıknatıs telefon pusulasını şaşırtır",
+    "Güneş hep yerindedir, o halde ondan ölç",
+    "Ok Kâbe ile buluşana kadar dön"
+   ],
+   "s": [
+    [
+     "Telefon pusulası neden yanılır",
+     "Telefon çevresindeki manyetik alanı hisseder",
+     "Mıknatıslı kılıf, araba ya da metal masa iğneyi çekebilir",
+     "Metalden uzaklaş, telefonu yavaşça sekiz çizerek oynat ve yeniden dene"
+    ],
+    [
+     "Manyetik kuzey gerçek kuzey değildir",
+     "Pusula manyetik kuzeyi gösterir, haritalar gerçek kuzeyi kullanır",
+     "Bazı şehirlerde fark küçüktür, bazılarında on dereceyi geçer",
+     "Araç bu farkı bulunduğun yer için hesaplar ve pusulayı düzeltir"
+    ],
+    [
+     "Güneşle doğrula",
+     [
+      "Güneş görünürken ve çok yüksekte değilken aracı aç",
+      "Doğrudan bakmadan yüzünü güneşe dön",
+      "Yazan derece kadar sağa ya da sola dön",
+      "Duvarda bir nokta seç ve aklında tut"
+     ],
+     "Bilgisayarda da olur çünkü pusula gerekmez"
+    ],
+    [
+     "Güneşin kıbleyi gösterdiği günler",
+     "27 ve 28 Mayıs ile 15 ve 16 Temmuz civarında güneş neredeyse Kâbe'nin tam üstündedir",
+     "Mekke saatiyle mayısta 12:18, temmuzda 12:27",
+     "O anda güneşi görüyorsan onun yönü kıbledir"
+    ]
+   ],
+   "q": [
+    [
+     "Pusula bilgisayarımda neden dönmüyor?",
+     "Çoğu bilgisayarda pusula yoktur. Güneşi kullan ya da sayfayı telefonunda aç"
+    ],
+    [
+     "Kuzey Amerika'da kıble neden kuzeydoğuya bakar?",
+     "Dünya yuvarlaktır ve oradan Mekke'ye en kısa yol kuzeyden geçer"
+    ],
+    [
+     "Konumumu saklıyor musun?",
+     "Hayır. Açı kendi cihazında hesaplanır ve bana bir şey gönderilmez"
+    ]
+   ],
+   "x": {
+    "city": "Şehir",
+    "mine": "Konumumu kullan",
+    "north": "gerçek kuzeyden",
+    "far": "Kâbe'ye",
+    "start": "Pusulayı başlat",
+    "flat": "Telefonu yatay ve metalden uzak tut",
+    "pic": "Resim olarak kaydet",
+    "hint": "Açı seçtiğin yer için doğrudur. Telefon pusulası birkaç derece şaşabilir, bu yüzden güneşle ya da camine bakarak doğrula",
+    "nesw": [
+     "K",
+     "D",
+     "G",
+     "B"
+    ],
+    "sunR": "Güneşe dön ve {n}° sağa dön",
+    "sunL": "Güneşe dön ve {n}° sola dön",
+    "sun0": "Şimdi güneşe dön. Kıble tam orada",
+    "dark": "Güneş şu an batmış ya da çok yüksekte. Daha alçaktayken yeniden gel",
+    "yes": "Kıble burası",
+    "right": "{n}° sağa dön",
+    "left": "{n}° sola dön",
+    "deny": "Pusula için hareket erişimine izin ver",
+    "none": "Bu cihazda pusula yok. Güneşi kullan ya da sayfayı telefonunda aç",
+    "no": "Konum kapalı",
+    "here": "Konumum",
+    "title": "{c} için kıble"
    }
   }
  }

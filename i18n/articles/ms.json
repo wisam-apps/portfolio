@@ -11,6 +11,8 @@
   "all": "Semua artikel",
   "by": "Oleh Wisam Asim",
   "date": "29 Disember 2026",
+  "date2": "31 Disember 2026",
+  "copy": "Salin",
   "dl": "Muat turun",
   "copied": "Disalin",
   "fields": [
@@ -410,6 +412,420 @@
     ],
     "cal": "Waktu solat",
     "no": "Lokasi dimatikan"
+   }
+  },
+  "tash": {
+   "t": "Buang baris Arab (tashkeel) dalam talian, percuma",
+   "d": "Tampal teks Arab dan buang baris dengan satu klik. Salin, muat turun atau ambil kod untuk JavaScript, Python dan Google Sheets. Percuma.",
+   "h": "Buang baris Arab supaya teks anda mudah dicari",
+   "p": "Tampal teks Arab anda di bawah dan lihat baris-barisnya gugur. Salin teks yang bersih atau muat turun sebagai fail. Kalau anda menulis kod, ambil baris kod yang membuat kerja sama dalam JavaScript, Python atau Google Sheets",
+   "b": "Bersihkan teks saya",
+   "th": "Buang baris Arab",
+   "c": [
+    "Tanda kecil hinggap pada perkataan untuk menunjukkan bunyinya",
+    "Carian biasa nampak perkataan lain dan tidak jumpa apa-apa",
+    "Buang tandanya dan huruf kekal seperti asal",
+    "Sekarang carian yang sama menemui perkataan itu"
+   ],
+   "s": [
+    [
+     "Kenapa carian terlepas perkataan yang ada di situ",
+     "Setiap baris ialah aksara tersendiri yang datang selepas hurufnya",
+     "Jadi perkataan berbaris lebih panjang daripada perkataan sama tanpa baris",
+     "Manusia membacanya sama tetapi carian biasa membandingkannya aksara demi aksara"
+    ],
+    [
+     "Buat di laman web atau aplikasi anda",
+     [
+      "Kekalkan teks asal dan paparkan kepada orang",
+      "Buat salinan kedua tanpa baris untuk carian sahaja",
+      "Bersihkan juga apa yang ditaip oleh pelawat",
+      "Bandingkan salinan bersih dengan carian bersih"
+     ],
+     "Dengan cara ini tiada siapa hilang baris dan semua orang jumpa teksnya"
+    ],
+    [
+     "Huruf yang ditaip dengan cara berbeza",
+     "Ramai menulis alif tanpa hamzah atau menutup perkataan dengan ha dan bukan ta marbutah",
+     "Empat pilihan dalam alat ini menyatukan bentuk tersebut",
+     "Guna untuk carian sahaja kerana ia mengubah ejaan"
+    ],
+    [
+     "Bila perlu kekalkan baris",
+     [
+      "Teks Al-Quran yang dibaca orang",
+      "Puisi dan pelajaran kanak-kanak",
+      "Perkataan yang berubah makna tanpa baris"
+     ],
+     "Buang daripada salinan carian dan biarkan halaman itu sendiri"
+    ]
+   ],
+   "q": [
+    [
+     "Adakah hurufnya berubah?",
+     "Tidak. Hanya baris yang hilang. Huruf berubah hanya jika anda memilih salah satu pilihan di bawah teks"
+    ],
+    [
+     "Adakah teks saya dihantar ke mana-mana?",
+     "Tidak. Semuanya berlaku dalam pelayar anda dan teks itu tidak sampai kepada saya"
+    ],
+    [
+     "Boleh saya bersihkan satu fail penuh?",
+     "Boleh. Buka fail TXT, CSV atau SRT dalam alat ini dan muat turun salinan yang bersih"
+    ]
+   ],
+   "x": {
+    "in": "Teks Arab anda",
+    "out": "Teks bersih",
+    "gone": "baris dibuang",
+    "also": "Untuk carian anda juga boleh",
+    "opt": [
+     "Buang pemanjangan ـ",
+     "Tukar أ إ آ kepada ا",
+     "Tukar ى kepada ي",
+     "Tukar ة kepada ه"
+    ],
+    "file": "Atau buka fail",
+    "hint": "Biarkan teks asal Al-Quran seperti sedia ada dan guna salinan bersih untuk carian sahaja",
+    "code": "Ambil kod"
+   }
+  },
+  "gpt": {
+   "t": "Cara muncul di ChatGPT: fail percuma untuk laman anda",
+   "d": "Semak sama ada robots.txt anda menyekat carian ChatGPT. Isi maklumat anda dan ambil schema, robots.txt dan llms.txt yang siap untuk laman anda.",
+   "h": "Cara muncul di ChatGPT bila orang mencari kerja anda",
+   "p": "ChatGPT hanya boleh memetik halaman yang boleh dibuka dan difahami. Benarkan robot cariannya masuk dan tulis dengan jelas siapa anda dan apa yang anda buat. Isi alat ini dan ambil tiga fail siap. Ia membantu AI memahami anda tetapi tiada siapa boleh menjanjikan tempat dalam jawapan",
+   "b": "Buat fail saya",
+   "th": "Fail yang memperkenalkan anda kepada AI",
+   "c": [
+    "Seseorang mencari orang yang membuat kerja anda",
+    "Robot tiba di laman anda dan pintunya tertutup",
+    "Buka pintu dan letak fakta yang jelas di sebaliknya",
+    "Kini jawapan boleh menyebut nama dan pautan anda"
+   ],
+   "s": [
+    [
+     "Mulakan dengan pintu",
+     "Carian ChatGPT menggunakan robot bernama OAI-SearchBot",
+     "Jika robots.txt anda menyekatnya halaman anda tidak akan muncul dalam jawapan cariannya",
+     "GPTBot ialah robot lain yang mengumpul halaman untuk latihan. Anda boleh menyekatnya dan masih muncul dalam carian",
+     "OpenAI berkata perubahan pada fail ini boleh mengambil masa kira-kira sehari"
+    ],
+    [
+     "Tulis fakta yang boleh diulang oleh mesin",
+     [
+      "Beritahu siapa anda dan apa yang anda buat dalam dua baris pertama",
+      "Sebut bandar anda dan untuk siapa anda bekerja",
+      "Jawab satu soalan sebenar di setiap halaman",
+      "Tulis bukti sebagai teks dan bukan dalam gambar sahaja",
+      "Guna nama dan pekerjaan yang sama di semua tempat"
+     ]
+    ],
+    [
+     "Apa yang dibuat oleh setiap fail",
+     "Blok schema memberitahu enjin carian bahawa nama, kerja dan akaun ini milik seorang yang sama",
+     "Fail robots.txt menyatakan siapa yang boleh masuk",
+     "Fail llms.txt ialah ringkasan pendek yang dibaca oleh sesetengah alat. Google berkata ia tidak memerlukannya jadi anggaplah ia tambahan"
+    ],
+    [
+     "Biar laman lain bercakap tentang anda",
+     "Halaman anda hanya satu suara",
+     "Lengkapkan profil LinkedIn dan pautkan ke laman anda",
+     "Minta pelanggan dan rakan menyebut anda dengan pautan",
+     "Saya letak fail yang sama di laman ini kerana saya juga mahu ditemui"
+    ]
+   ],
+   "q": [
+    [
+     "Boleh saya bayar untuk masuk dalam jawapan ChatGPT?",
+     "Iklan berasingan daripada jawapan. Benarkan robot carian masuk dan tulis halaman berguna yang disebut orang lain"
+    ],
+    [
+     "Berapa lama masanya?",
+     "Tiada siapa boleh memberi tarikh. Buka pintu dahulu kemudian tanya tiga soalan dalam alat ini sebulan sekali dan catat perubahannya"
+    ],
+    [
+     "Perlukah saya fail llms.txt?",
+     "Tidak. Ia pilihan dan mengambil masa seminit. Halaman yang jelas lebih penting"
+    ]
+   ],
+   "x": {
+    "who": "Untuk siapa?",
+    "me": "Individu",
+    "biz": "Perniagaan",
+    "name": "Nama",
+    "job": "Apa yang anda buat?",
+    "city": "Bandar",
+    "url": "Laman web anda",
+    "about": "Satu ayat tentang anda",
+    "links": "Akaun anda, satu pautan setiap baris",
+    "eg": [
+     "Sara Adam",
+     "Jurugambar perkahwinan",
+     "Kuala Lumpur",
+     "Sara mengambil gambar majlis kecil dan menyerahkan album dalam dua minggu"
+    ],
+    "hint": "Tampal blok schema dalam head halaman utama dan letak dua fail teks itu dalam folder utama laman. Jika anda sudah ada robots.txt tambah baris ini dan jangan gantikannya",
+    "ask": "Tanya ChatGPT soalan ini dan lihat sama ada ia mengenali anda",
+    "asks": [
+     "Siapa {n} di {c}?",
+     "Saya perlukan ini di {c}: {j}. Siapa yang anda cadangkan?",
+     "{n} dikenali kerana apa? Tunjukkan sumber anda"
+    ],
+    "test": "Adakah pintu anda terbuka?",
+    "paste": "Tampal robots.txt anda di sini. Ia ada di yoursite.com/robots.txt",
+    "train": "Latihan AI",
+    "ok": "Boleh membuka halaman utama anda",
+    "no": "Disekat"
+   }
+  },
+  "draw": {
+   "t": "Animasi logo percuma: jadikan video atau SVG bergerak",
+   "d": "Muat naik logo anda dan lihat ia melukis dirinya garis demi garis. Muat turun sebagai video atau SVG bergerak. Percuma tanpa akaun dan tera air.",
+   "h": "Buat animasi logo yang melukis dirinya sendiri",
+   "p": "Muat naik logo anda di bawah. Satu titik cahaya mengikut tepinya dan kemudian warna masuk. Ambil sebagai video untuk hantaran anda atau SVG bergerak untuk laman web. Percuma, tanpa tera air dan logo anda tidak keluar dari peranti",
+   "b": "Gerakkan logo saya",
+   "th": "Pembuat animasi logo",
+   "c": [
+    "Alat ini membaca logo anda dan mencari tepinya",
+    "Satu titik cahaya melukis setiap garis",
+    "Warna masuk pada saat yang sesuai",
+    "Kemudian ia bermain dalam video, laman web dan telefon anda"
+   ],
+   "s": [
+    [
+     "Apa yang menjadikan animasi logo bagus",
+     [
+      "Kekal di bawah tiga atau empat saat",
+      "Gerakkan satu idea dan biarkan yang lain diam",
+      "Tamat dengan logo penuh dan tahan sesaat",
+      "Uji tanpa bunyi kerana ramai menonton begitu"
+     ]
+    ],
+    [
+     "Video atau SVG bergerak",
+     "Guna video untuk reels dan permulaan klip anda",
+     "Guna SVG untuk laman web kerana ia dibuka dalam semua pelayar moden dan bermain sendiri",
+     "Garis dalam SVG kekal tajam dan logo akhirnya ialah imej lut sinar"
+    ],
+    [
+     "Cara mendapat hasil yang bersih",
+     [
+      "Mulakan dengan SVG atau PNG yang besar",
+      "Pilih fail berlatar lut sinar jika ada",
+      "Elakkan foto dan bayang lembut kerana tepinya tidak jelas",
+      "Pilih latar yang menampakkan warna anda"
+     ]
+    ],
+    [
+     "Bagaimana helah ini berfungsi dalam kod",
+     "Setiap tepi ialah garis sempang dan sempangnya sepanjang tepi itu",
+     "Tolak sempang itu dan garis hilang. Tarik semula dan garis melukis dirinya",
+     "Dalam CSS ia ialah stroke-dasharray dengan stroke-dashoffset",
+     "Bila saya menggerakkan jenama saya mulakan dengan idea di sebalik tandanya supaya gerakan itu bercerita tentangnya"
+    ]
+   ],
+   "q": [
+    [
+     "Adakah animasi logo ini percuma?",
+     "Ya. Tanpa akaun dan tanpa tera air termasuk untuk kerja berbayar"
+    ],
+    [
+     "Apa format videonya?",
+     "MP4 jika pelayar anda boleh merakamnya dan WebM jika tidak"
+    ],
+    [
+     "Boleh latarnya lut sinar?",
+     "Video ada warna latar. Untuk latar lut sinar buka SVG dalam editor dan padam segi empat yang pertama"
+    ]
+   ],
+   "x": {
+    "up": "Letak logo anda di sini atau ketik untuk memilih",
+    "kinds": "SVG, PNG atau JPG",
+    "bad": "Saya tidak jumpa logo dalam fail ini. Cuba PNG berlatar lut sinar",
+    "prev": "Logo anda melukis dirinya",
+    "size": "Saiz",
+    "bg": "Latar",
+    "speed": "Tempoh",
+    "video": "video",
+    "again": "Main semula",
+    "wait": "Merakam...",
+    "novid": "Pelayar anda tidak boleh merakam video. Ambil SVG",
+    "hint": "Biarkan halaman ini terbuka semasa video dirakam"
+   }
+  },
+  "wa": {
+   "t": "Borang pesanan WhatsApp: bina halaman pesanan percuma",
+   "d": "Masukkan produk dan harga dan muat turun halaman pesanan yang siap. Pelanggan isi troli dan pesanan sampai di WhatsApp dalam satu mesej. Percuma.",
+   "h": "Bina halaman pesanan WhatsApp untuk kedai anda",
+   "p": "Masukkan produk dan harga dan lihat halaman anda pada telefon di sebelah. Pelanggan memilih dan satu ketikan membuka WhatsApp dengan seluruh pesanan sudah ditulis. Muat turun halaman sebagai satu fail dan letak di mana-mana hosting",
+   "b": "Bina halaman saya",
+   "th": "Halaman pesanan WhatsApp",
+   "c": [
+    "Pesanan datang sedikit demi sedikit dan anda ulang soalan sama",
+    "Produk anda tersusun di satu halaman",
+    "Pelanggan mengisi troli sendiri",
+    "Anda terima satu pesanan yang jelas"
+   ],
+   "s": [
+    [
+     "Kenapa pesanan hilang dalam sembang",
+     "Pelanggan tanya harga, kemudian saiz, kemudian penghantaran",
+     "Setiap soalan memberi peluang untuk leka dan pergi",
+     "Halaman dengan gambar dan harga menjawab lebih awal"
+    ],
+    [
+     "Letak halaman anda dalam talian",
+     [
+      "Muat turun halaman daripada alat ini",
+      "Muat naik ke hosting anda atau servis percuma seperti GitHub Pages",
+      "Buka pautan di telefon dan hantar pesanan percubaan kepada diri sendiri",
+      "Letak pautan di bio Instagram dan profil WhatsApp",
+      "Cetak sebagai kod QR untuk kaunter"
+     ]
+    ],
+    [
+     "Perkara kecil yang membawa lebih pesanan",
+     [
+      "Ambil semua gambar dengan cahaya dan latar yang sama",
+      "Tulis harga dengan jelas",
+      "Letak produk paling laris di atas",
+      "Guna nama yang pendek"
+     ],
+     "Saya mengurus Wamory iaitu kedai dalam talian untuk ibu dan bayi. Gambar jelas dengan harga jelas ialah perkara pertama yang saya semak"
+    ],
+    [
+     "Bila anda perlukan kedai penuh",
+     "Halaman ini tiada bayaran dan tidak mengira stok",
+     "Ia sesuai untuk dapur di rumah, kedai kecil atau idea baharu",
+     "Bila pesanan tidak lagi terkejar dengan tangan beralihlah ke kedai penuh"
+    ]
+   ],
+   "q": [
+    [
+     "Perlukah WhatsApp Business?",
+     "Tidak. Ia berfungsi dengan mana-mana nombor WhatsApp"
+    ],
+    [
+     "Adakah pesanan sampai sendiri?",
+     "Pelanggan menekan hantar di WhatsApp. Mesejnya sudah ditulis"
+    ],
+    [
+     "Boleh saya tukar harga kemudian?",
+     "Fail itu tidak boleh dibuka semula dalam alat ini. Simpan gambar anda dan bina semula halaman atau ubah teks dalam fail"
+    ]
+   ],
+   "x": {
+    "shop": "Nama kedai",
+    "demo": "Sudut Kecil",
+    "phone": "Nombor WhatsApp dengan kod negara",
+    "cur": "Mata wang",
+    "color": "Warna",
+    "items": [
+     "Kek madu",
+     "Biskut kurma",
+     "Kotak kopi"
+    ],
+    "add": "Tambah produk",
+    "photo": "Gambar",
+    "item": "Nama produk",
+    "price": "Harga",
+    "del": "Buang",
+    "get": "Muat turun halaman saya",
+    "qr": "Buat kod QR untuknya",
+    "prev": "Pratonton halaman anda",
+    "hint": "Halaman anda sudah siap. Hantar pesanan percubaan kepada diri sendiri sebelum berkongsi",
+    "need": "Tulis nombor WhatsApp dengan kod negara untuk memuat turun halaman",
+    "hi": "Salam, saya ingin memesan:",
+    "tot": "Jumlah",
+    "note": "Nama dan alamat anda",
+    "send": "Hantar melalui WhatsApp"
+   }
+  },
+  "qibla": {
+   "t": "Arah kiblat online tanpa aplikasi: kompas dan matahari",
+   "d": "Cari arah kiblat dari bandar anda dengan kompas dalam talian dan semak dengan matahari. Lihat sudut dan jarak ke Makkah. Percuma tanpa aplikasi.",
+   "h": "Arah kiblat online dan cara menyemaknya dengan matahari",
+   "p": "Pilih bandar anda atau guna lokasi anda dan alat ini menunjukkan arah Kaabah. Di telefon kompas berpusing bersama anda. Jika kompas keliru cari matahari dan pusing sebanyak darjah yang dinyatakan",
+   "b": "Cari kiblat",
+   "th": "Kompas kiblat",
+   "c": [
+    "Kiblat ialah laluan terpendek ke Makkah di atas glob",
+    "Logam dan magnet mengelirukan kompas telefon",
+    "Matahari sentiasa di tempatnya jadi ukur daripadanya",
+    "Pusing sehingga anak panah bertemu Kaabah"
+   ],
+   "s": [
+    [
+     "Kenapa kompas telefon boleh silap",
+     "Telefon merasai medan magnet di sekelilingnya",
+     "Sarung bermagnet, kereta atau meja logam boleh menarik jarumnya",
+     "Jauhkan diri daripada logam, gerakkan telefon perlahan membentuk angka lapan dan cuba lagi"
+    ],
+    [
+     "Utara magnet bukan utara benar",
+     "Kompas menghala ke utara magnet dan peta menggunakan utara benar",
+     "Di sesetengah bandar bezanya kecil dan di tempat lain melebihi sepuluh darjah",
+     "Alat ini mengira beza itu untuk tempat anda dan membetulkan kompas"
+    ],
+    [
+     "Semak dengan matahari",
+     [
+      "Buka alat ini ketika matahari kelihatan dan tidak terlalu tinggi",
+      "Berdiri menghadap matahari tanpa memandangnya terus",
+      "Pusing ke kanan atau kiri mengikut darjah yang diberi",
+      "Pilih satu titik di dinding dan ingat"
+     ],
+     "Cara ini juga boleh di komputer kerana tidak memerlukan kompas"
+    ],
+    [
+     "Hari matahari menunjukkan kiblat",
+     "Sekitar 27 dan 28 Mei serta 15 dan 16 Julai matahari hampir tepat di atas Kaabah",
+     "Ia berlaku jam 12:18 pada bulan Mei dan 12:27 pada bulan Julai waktu Makkah",
+     "Jika anda nampak matahari pada saat itu arahnya ialah kiblat"
+    ]
+   ],
+   "q": [
+    [
+     "Kenapa kompas tidak bergerak di komputer saya?",
+     "Kebanyakan komputer tiada kompas. Guna matahari atau buka halaman ini di telefon"
+    ],
+    [
+     "Kenapa kiblat di Amerika Utara menghala ke timur laut?",
+     "Bumi itu bulat dan laluan terpendek dari sana ke Makkah melalui utara"
+    ],
+    [
+     "Adakah lokasi saya disimpan?",
+     "Tidak. Sudut dikira pada peranti anda dan tiada apa dihantar kepada saya"
+    ]
+   ],
+   "x": {
+    "city": "Bandar",
+    "mine": "Guna lokasi saya",
+    "north": "dari utara benar",
+    "far": "ke Kaabah",
+    "start": "Mulakan kompas",
+    "flat": "Pegang telefon mendatar dan jauh dari logam",
+    "pic": "Simpan sebagai gambar",
+    "hint": "Sudut ini tepat untuk tempat yang anda pilih. Kompas telefon boleh tersasar beberapa darjah jadi semak dengan matahari atau masjid anda",
+    "nesw": [
+     "U",
+     "T",
+     "S",
+     "B"
+    ],
+    "sunR": "Hadap matahari dan pusing {n}° ke kanan",
+    "sunL": "Hadap matahari dan pusing {n}° ke kiri",
+    "sun0": "Hadap matahari sekarang. Kiblat tepat di situ",
+    "dark": "Matahari sudah terbenam atau terlalu tinggi sekarang. Kembali apabila ia lebih rendah",
+    "yes": "Inilah kiblat",
+    "right": "Pusing {n}° ke kanan",
+    "left": "Pusing {n}° ke kiri",
+    "deny": "Benarkan akses gerakan untuk menggunakan kompas",
+    "none": "Peranti ini tiada kompas. Guna matahari atau buka halaman ini di telefon",
+    "no": "Lokasi dimatikan",
+    "here": "Lokasi saya",
+    "title": "Kiblat dari {c}"
    }
   }
  }

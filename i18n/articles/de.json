@@ -11,6 +11,8 @@
   "all": "Alle Artikel",
   "by": "Von Wisam Asim",
   "date": "29. Dezember 2026",
+  "date2": "31. Dezember 2026",
+  "copy": "Kopieren",
   "dl": "Herunterladen",
   "copied": "Kopiert",
   "fields": [
@@ -410,6 +412,420 @@
     ],
     "cal": "Gebetszeiten",
     "no": "Standort ist aus"
+   }
+  },
+  "tash": {
+   "t": "Arabische Vokalzeichen entfernen: Tashkeel online",
+   "d": "Arabischen Text einfügen und Tashkeel mit einem Klick entfernen. Kopieren, herunterladen oder den Code für JavaScript, Python und Google Sheets nehmen.",
+   "h": "Arabische Vokalzeichen entfernen, damit die Suche den Text findet",
+   "p": "Füge deinen arabischen Text unten ein und die Vokalzeichen fallen vor deinen Augen ab. Kopiere den sauberen Text oder lade ihn als Datei herunter. Wenn du programmierst, nimm die Zeile, die dasselbe in JavaScript, Python oder Google Sheets erledigt",
+   "b": "Text säubern",
+   "th": "Arabische Vokalzeichen entfernen",
+   "c": [
+    "Kleine Zeichen landen auf dem Wort und zeigen die Aussprache",
+    "Eine einfache Suche sieht ein anderes Wort und findet nichts",
+    "Nimm die Zeichen weg und die Buchstaben bleiben",
+    "Jetzt findet dieselbe Suche das Wort"
+   ],
+   "s": [
+    [
+     "Warum die Suche ein sichtbares Wort übersieht",
+     "Jedes Zeichen ist ein eigenes Schriftzeichen nach seinem Buchstaben",
+     "Darum ist ein Wort mit Zeichen länger als dasselbe Wort ohne",
+     "Ein Mensch liest beide gleich und eine einfache Suche vergleicht sie Zeichen für Zeichen"
+    ],
+    [
+     "So geht es auf deiner Website oder in deiner App",
+     [
+      "Lass den Originaltext wie er ist und zeige ihn den Menschen",
+      "Lege eine zweite Kopie ohne Vokalzeichen nur für die Suche an",
+      "Säubere auch das, was Besucher eintippen",
+      "Vergleiche die saubere Kopie mit der sauberen Eingabe"
+     ],
+     "So verliert niemand die Zeichen und alle finden den Text"
+    ],
+    [
+     "Buchstaben, die jeder anders tippt",
+     "Viele schreiben Alif ohne Hamza oder beenden ein Wort mit Ha statt Ta marbuta",
+     "Die vier Optionen im Werkzeug führen diese Formen zusammen",
+     "Nutze sie nur für die Suche, denn sie ändern die Schreibweise"
+    ],
+    [
+     "Wann die Zeichen bleiben sollten",
+     [
+      "Korantext, den Menschen lesen",
+      "Gedichte und Lektionen für Kinder",
+      "Ein Wort, das ohne sie etwas anderes bedeutet"
+     ],
+     "Entferne sie aus der Suchkopie und lass die Seite selbst unberührt"
+    ]
+   ],
+   "q": [
+    [
+     "Ändern sich dabei die Buchstaben?",
+     "Nein. Nur die Zeichen verschwinden. Buchstaben ändern sich erst, wenn du eine der Optionen unter dem Text wählst"
+    ],
+    [
+     "Wird mein Text irgendwohin gesendet?",
+     "Nein. Alles passiert in deinem Browser und der Text erreicht mich nie"
+    ],
+    [
+     "Kann ich eine ganze Datei säubern?",
+     "Ja. Öffne eine TXT-, CSV- oder SRT-Datei im Werkzeug und lade die saubere Kopie herunter"
+    ]
+   ],
+   "x": {
+    "in": "Dein arabischer Text",
+    "out": "Sauberer Text",
+    "gone": "Zeichen entfernt",
+    "also": "Für die Suche kannst du auch",
+    "opt": [
+     "Den Dehnungsstrich ـ entfernen",
+     "أ إ آ zu ا machen",
+     "ى zu ي machen",
+     "ة zu ه machen"
+    ],
+    "file": "Oder eine Datei öffnen",
+    "hint": "Lass den Originaltext des Korans wie er ist und nutze die saubere Kopie nur für die Suche",
+    "code": "Nimm den Code"
+   }
+  },
+  "gpt": {
+   "t": "In ChatGPT gefunden werden: Dateien für deine Website",
+   "d": "Prüfe, ob deine robots.txt die ChatGPT-Suche blockiert. Trage deine Angaben ein und nimm Schema, robots.txt und llms.txt fertig mit. Kostenlos.",
+   "h": "In ChatGPT gefunden werden, wenn jemand nach deiner Arbeit fragt",
+   "p": "ChatGPT kann nur eine Seite zitieren, die es öffnen und verstehen kann. Lass den Suchroboter hinein und schreibe klar, wer du bist und was du machst. Fülle das Werkzeug aus und nimm drei fertige Dateien mit. Sie helfen beim Verstehen, aber einen Platz in der Antwort kann niemand versprechen",
+   "b": "Meine Dateien erstellen",
+   "th": "Dateien, die dich der KI vorstellen",
+   "c": [
+    "Jemand sucht einen Menschen, der macht, was du machst",
+    "Der Roboter erreicht deine Seite und die Tür ist zu",
+    "Öffne die Tür und lass klare Fakten dahinter",
+    "Jetzt kann die Antwort dich nennen und verlinken"
+   ],
+   "s": [
+    [
+     "Fang mit der Tür an",
+     "Die ChatGPT-Suche nutzt einen Roboter namens OAI-SearchBot",
+     "Blockiert ihn deine robots.txt, erscheinen deine Seiten nicht in den Suchantworten",
+     "GPTBot ist ein anderer Roboter, der Seiten für das Training sammelt. Du kannst ihn sperren und trotzdem in der Suche erscheinen",
+     "Laut OpenAI kann es etwa einen Tag dauern, bis eine Änderung wirkt"
+    ],
+    [
+     "Schreibe Fakten, die eine Maschine wiederholen kann",
+     [
+      "Sag in den ersten zwei Zeilen, wer du bist und was du machst",
+      "Nenne deine Stadt und für wen du arbeitest",
+      "Beantworte auf jeder Seite eine echte Frage",
+      "Schreibe Belege als Text und nicht nur in Bilder",
+      "Nutze überall denselben Namen und Beruf"
+     ]
+    ],
+    [
+     "Was jede Datei macht",
+     "Der Schema-Block sagt Suchmaschinen, dass Name, Beruf und Konten zu einer Person gehören",
+     "Die robots.txt sagt, wer hinein darf",
+     "Die llms.txt ist eine kurze Zusammenfassung, die manche Werkzeuge lesen. Google sagt, dass es sie nicht braucht, also sieh sie als Zugabe"
+    ],
+    [
+     "Lass andere Seiten über dich sprechen",
+     "Deine eigene Seite ist nur eine Stimme",
+     "Vervollständige dein LinkedIn-Profil und verlinke es mit deiner Website",
+     "Bitte Kunden und Partner um eine Erwähnung mit Link",
+     "Dieselben Dateien liegen auch auf dieser Website, denn ich will ebenfalls gefunden werden"
+    ]
+   ],
+   "q": [
+    [
+     "Kann ich für einen Platz in den Antworten bezahlen?",
+     "Anzeigen sind von Antworten getrennt. Lass den Suchroboter hinein und schreibe nützliche Seiten, die andere erwähnen"
+    ],
+    [
+     "Wie lange dauert es?",
+     "Ein Datum kann dir niemand nennen. Öffne zuerst die Tür, stelle dann einmal im Monat die drei Fragen aus dem Werkzeug und notiere, was sich ändert"
+    ],
+    [
+     "Brauche ich eine llms.txt?",
+     "Nein. Sie ist freiwillig und kostet eine Minute. Klare Seiten sind wichtiger"
+    ]
+   ],
+   "x": {
+    "who": "Für wen ist es?",
+    "me": "Eine Person",
+    "biz": "Ein Unternehmen",
+    "name": "Name",
+    "job": "Was machst du?",
+    "city": "Stadt",
+    "url": "Deine Website",
+    "about": "Ein Satz über dich",
+    "links": "Deine Konten, ein Link pro Zeile",
+    "eg": [
+     "Sara Adam",
+     "Hochzeitsfotografin",
+     "Berlin",
+     "Sara fotografiert kleine Hochzeiten und liefert das Album in zwei Wochen"
+    ],
+    "hint": "Setze den Schema-Block in den head deiner Startseite und lege die beiden Textdateien in den Hauptordner. Wenn du schon eine robots.txt hast, ergänze sie und ersetze sie nicht",
+    "ask": "Stell ChatGPT diese Fragen und sieh, ob es dich kennt",
+    "asks": [
+     "Wer ist {n} in {c}?",
+     "Ich brauche das in {c}: {j}. Wen empfiehlst du?",
+     "Wofür ist {n} bekannt? Zeig mir deine Quellen"
+    ],
+    "test": "Ist deine Tür offen?",
+    "paste": "Füge hier deine robots.txt ein. Du findest sie unter yoursite.com/robots.txt",
+    "train": "KI-Training",
+    "ok": "Kann deine Startseite öffnen",
+    "no": "Ist blockiert"
+   }
+  },
+  "draw": {
+   "t": "Logo animieren kostenlos: als Video oder SVG",
+   "d": "Lade dein Logo hoch und sieh zu, wie es sich Linie für Linie zeichnet. Als Video oder animiertes SVG herunterladen. Ohne Anmeldung und Wasserzeichen.",
+   "h": "Logo animieren und zusehen, wie es sich selbst zeichnet",
+   "p": "Lade dein Logo unten hoch. Ein Lichtpunkt läuft an den Kanten entlang und dann kommen die Farben. Nimm es als Video für deine Beiträge oder als animiertes SVG für deine Website. Kostenlos, ohne Wasserzeichen und dein Logo verlässt dein Gerät nicht",
+   "b": "Mein Logo animieren",
+   "th": "Logo-Animator",
+   "c": [
+    "Das Werkzeug liest dein Logo und findet die Kanten",
+    "Ein Lichtpunkt zeichnet jede Linie",
+    "Die Farben fließen im richtigen Moment hinein",
+    "Dann läuft es in Videos, auf der Website und am Handy"
+   ],
+   "s": [
+    [
+     "Was eine gute Logo-Animation ausmacht",
+     [
+      "Bleib unter drei oder vier Sekunden",
+      "Bewege eine Idee und lass den Rest ruhig",
+      "Ende mit dem ganzen Logo und halte es eine Sekunde",
+      "Teste sie ohne Ton, denn viele schauen so"
+     ]
+    ],
+    [
+     "Video oder animiertes SVG",
+     "Nimm das Video für Reels und den Anfang deiner Clips",
+     "Nimm das SVG für die Website, weil es in jedem modernen Browser von selbst läuft",
+     "Die Linien im SVG bleiben scharf und das fertige Logo darin ist ein transparentes Bild"
+    ],
+    [
+     "So wird das Ergebnis sauber",
+     [
+      "Starte mit einem SVG oder einem großen PNG",
+      "Nimm eine Datei mit transparentem Hintergrund, wenn du eine hast",
+      "Meide Fotos und weiche Schatten, denn sie haben keine klare Kante",
+      "Wähle einen Hintergrund, der deine Farben zeigt"
+     ]
+    ],
+    [
+     "Wie der Trick im Code funktioniert",
+     "Jede Kante ist eine gestrichelte Linie und der Strich ist so lang wie die Kante",
+     "Schieb den Strich weg und die Linie verschwindet, hol ihn zurück und sie zeichnet sich",
+     "In CSS heißt das stroke-dasharray mit stroke-dashoffset",
+     "Wenn ich eine Marke animiere, beginne ich mit der Idee hinter dem Zeichen, damit die Bewegung etwas darüber sagt"
+    ]
+   ],
+   "q": [
+    [
+     "Ist die Logo-Animation kostenlos?",
+     "Ja. Ohne Konto und ohne Wasserzeichen, auch für bezahlte Arbeit"
+    ],
+    [
+     "Welches Videoformat bekomme ich?",
+     "MP4, wenn dein Browser es aufnehmen kann, sonst WebM"
+    ],
+    [
+     "Gibt es das Video mit transparentem Hintergrund?",
+     "Das Video hat eine Hintergrundfarbe. Öffne für Transparenz das SVG in einem Editor und lösche das erste Rechteck"
+    ]
+   ],
+   "x": {
+    "up": "Logo hier ablegen oder zum Auswählen tippen",
+    "kinds": "SVG, PNG oder JPG",
+    "bad": "Ich finde in dieser Datei kein Logo. Versuch ein PNG mit transparentem Hintergrund",
+    "prev": "Dein Logo zeichnet sich",
+    "size": "Format",
+    "bg": "Hintergrund",
+    "speed": "Länge",
+    "video": "Video",
+    "again": "Noch einmal",
+    "wait": "Aufnahme läuft...",
+    "novid": "Dein Browser kann kein Video aufnehmen. Nimm das SVG",
+    "hint": "Lass diese Seite offen, solange das Video aufgenommen wird"
+   }
+  },
+  "wa": {
+   "t": "WhatsApp-Bestellung: Bestellseite kostenlos erstellen",
+   "d": "Trage Produkte und Preise ein und lade eine fertige Bestellseite herunter. Kunden füllen den Warenkorb und die Bestellung kommt als eine WhatsApp-Nachricht.",
+   "h": "Eine WhatsApp-Bestellseite für deinen Laden",
+   "p": "Trage unten Produkte und Preise ein und sieh deine Seite direkt daneben auf dem Handy. Deine Kunden wählen aus und ein Tipp öffnet WhatsApp mit der ganzen Bestellung. Lade die Seite als eine Datei herunter und stelle sie auf ein beliebiges Hosting",
+   "b": "Meine Seite bauen",
+   "th": "Bestellseite für WhatsApp",
+   "c": [
+    "Bestellungen kommen in Stücken und du fragst immer dasselbe",
+    "Deine Produkte ziehen auf eine ordentliche Seite",
+    "Der Kunde füllt den Warenkorb allein",
+    "Du bekommst eine klare Bestellung"
+   ],
+   "s": [
+    [
+     "Warum Bestellungen im Chat verloren gehen",
+     "Der Kunde fragt nach dem Preis, dann nach der Größe, dann nach der Lieferung",
+     "Jede Frage ist eine Gelegenheit, abgelenkt zu werden",
+     "Eine Seite mit Bildern und Preisen antwortet vorher"
+    ],
+    [
+     "Stell deine Seite online",
+     [
+      "Lade die Seite aus dem Werkzeug herunter",
+      "Lade sie auf dein Hosting oder einen kostenlosen Dienst wie GitHub Pages",
+      "Öffne den Link am Handy und schick dir eine Testbestellung",
+      "Setze den Link in deine Instagram-Bio und dein WhatsApp-Profil",
+      "Drucke ihn als QR-Code für die Theke"
+     ]
+    ],
+    [
+     "Kleinigkeiten, die mehr Bestellungen bringen",
+     [
+      "Fotografiere alles im selben Licht vor demselben Hintergrund",
+      "Schreibe den Preis deutlich",
+      "Stell den Bestseller an den Anfang",
+      "Halte die Namen kurz"
+     ],
+     "Ich betreibe Wamory, einen Onlineshop für Mütter und Babys. Klare Fotos mit klaren Preisen prüfe ich dort zuerst"
+    ],
+    [
+     "Wann du einen richtigen Shop brauchst",
+     "Diese Seite hat keine Zahlung und keine Lagerzählung",
+     "Sie passt zu einer Küche zu Hause, einem kleinen Laden oder einer neuen Idee",
+     "Wenn du die Bestellungen nicht mehr von Hand schaffst, wechsle zu einem Shop"
+    ]
+   ],
+   "q": [
+    [
+     "Brauche ich WhatsApp Business?",
+     "Nein. Es klappt mit jeder WhatsApp-Nummer"
+    ],
+    [
+     "Kommt die Bestellung von allein an?",
+     "Der Kunde drückt in WhatsApp auf Senden. Die Nachricht ist schon geschrieben"
+    ],
+    [
+     "Kann ich die Preise später ändern?",
+     "Die Datei lässt sich nicht wieder ins Werkzeug laden. Behalte deine Fotos und baue die Seite neu oder ändere den Text in der Datei"
+    ]
+   ],
+   "x": {
+    "shop": "Name des Ladens",
+    "demo": "Kleine Ecke",
+    "phone": "WhatsApp-Nummer mit Ländervorwahl",
+    "cur": "Währung",
+    "color": "Farbe",
+    "items": [
+     "Honigkuchen",
+     "Dattelkekse",
+     "Kaffeebox"
+    ],
+    "add": "Produkt hinzufügen",
+    "photo": "Foto",
+    "item": "Produktname",
+    "price": "Preis",
+    "del": "Entfernen",
+    "get": "Meine Seite herunterladen",
+    "qr": "QR-Code dafür machen",
+    "prev": "Vorschau deiner Seite",
+    "hint": "Deine Seite ist fertig. Schick dir eine Testbestellung, bevor du sie teilst",
+    "need": "Trage deine WhatsApp-Nummer mit Ländervorwahl ein, um die Seite herunterzuladen",
+    "hi": "Hallo, ich möchte bestellen:",
+    "tot": "Summe",
+    "note": "Dein Name und deine Adresse",
+    "send": "Per WhatsApp senden"
+   }
+  },
+  "qibla": {
+   "t": "Qibla-Kompass online: Richtung auch mit der Sonne",
+   "d": "Finde die Qibla von deiner Stadt mit einem Online-Kompass und prüfe sie mit der Sonne. Mit Grad und Entfernung nach Mekka. Kostenlos und ohne App.",
+   "h": "Qibla-Kompass online und wie du ihn mit der Sonne prüfst",
+   "p": "Wähle deine Stadt oder nutze deinen Standort und das Werkzeug zeigt die Richtung der Kaaba. Am Handy dreht sich der Kompass mit. Ist der Kompass verwirrt, such die Sonne und dreh dich um so viele Grad, wie das Werkzeug sagt",
+   "b": "Qibla finden",
+   "th": "Qibla-Kompass",
+   "c": [
+    "Die Qibla ist der kürzeste Weg nach Mekka über die Erdkugel",
+    "Metall und Magnete verwirren den Handykompass",
+    "Die Sonne steht immer an ihrem Platz, also miss von ihr",
+    "Dreh dich, bis der Pfeil die Kaaba trifft"
+   ],
+   "s": [
+    [
+     "Warum dein Handykompass falsch liegen kann",
+     "Ein Handy spürt das Magnetfeld um sich herum",
+     "Eine Magnethülle, ein Auto oder ein Metalltisch kann die Nadel wegziehen",
+     "Geh weg vom Metall, beweg das Handy langsam in einer Acht und versuch es noch einmal"
+    ],
+    [
+     "Magnetischer Norden ist nicht der wahre Norden",
+     "Ein Kompass zeigt zum magnetischen Norden und Karten nutzen den wahren Norden",
+     "In manchen Städten ist der Unterschied klein, in anderen über zehn Grad",
+     "Das Werkzeug berechnet ihn für deinen Ort und korrigiert den Kompass"
+    ],
+    [
+     "Prüfe sie mit der Sonne",
+     [
+      "Öffne das Werkzeug, wenn die Sonne scheint und nicht zu hoch steht",
+      "Stell dich zur Sonne, ohne direkt hineinzusehen",
+      "Dreh dich um die angegebenen Grad nach rechts oder links",
+      "Such dir einen Punkt an der Wand und merk ihn dir"
+     ],
+     "Das klappt auch am Computer, weil es keinen Kompass braucht"
+    ],
+    [
+     "Tage, an denen die Sonne die Qibla zeigt",
+     "Um den 27. und 28. Mai und den 15. und 16. Juli steht die Sonne fast senkrecht über der Kaaba",
+     "Im Mai um 12:18 Uhr und im Juli um 12:27 Uhr nach der Zeit von Mekka",
+     "Siehst du die Sonne in diesem Moment, dann ist ihre Richtung die Qibla"
+    ]
+   ],
+   "q": [
+    [
+     "Warum bewegt sich der Kompass am Computer nicht?",
+     "Die meisten Computer haben keinen Kompass. Nutze die Sonne oder öffne die Seite am Handy"
+    ],
+    [
+     "Warum zeigt die Qibla in Nordamerika nach Nordosten?",
+     "Die Erde ist rund und der kürzeste Weg von dort nach Mekka führt über den Norden"
+    ],
+    [
+     "Speicherst du meinen Standort?",
+     "Nein. Der Winkel wird auf deinem Gerät berechnet und nichts wird an mich gesendet"
+    ]
+   ],
+   "x": {
+    "city": "Stadt",
+    "mine": "Meinen Standort nutzen",
+    "north": "vom wahren Norden",
+    "far": "bis zur Kaaba",
+    "start": "Kompass starten",
+    "flat": "Halte das Handy flach und weg von Metall",
+    "pic": "Als Bild speichern",
+    "hint": "Der Winkel ist genau für den gewählten Ort. Ein Handykompass kann um einige Grad abweichen, also prüfe ihn mit der Sonne oder deiner Moschee",
+    "nesw": [
+     "N",
+     "O",
+     "S",
+     "W"
+    ],
+    "sunR": "Stell dich zur Sonne und dreh dich {n}° nach rechts",
+    "sunL": "Stell dich zur Sonne und dreh dich {n}° nach links",
+    "sun0": "Stell dich jetzt zur Sonne. Genau dort ist die Qibla",
+    "dark": "Die Sonne ist gerade weg oder zu hoch. Komm wieder, wenn sie tiefer am Himmel steht",
+    "yes": "Das ist die Qibla",
+    "right": "Dreh dich {n}° nach rechts",
+    "left": "Dreh dich {n}° nach links",
+    "deny": "Erlaube den Zugriff auf Bewegung für den Kompass",
+    "none": "Dieses Gerät hat keinen Kompass. Nutze die Sonne oder öffne die Seite am Handy",
+    "no": "Standort ist aus",
+    "here": "Mein Standort",
+    "title": "Qibla von {c}"
    }
   }
  }

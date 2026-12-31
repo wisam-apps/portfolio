@@ -11,6 +11,8 @@
   "all": "Alle artikelen",
   "by": "Door Wisam Asim",
   "date": "29 december 2026",
+  "date2": "31 december 2026",
+  "copy": "Kopieer",
   "dl": "Download",
   "copied": "Gekopieerd",
   "fields": [
@@ -410,6 +412,420 @@
     ],
     "cal": "Gebedstijden",
     "no": "Locatie staat uit"
+   }
+  },
+  "tash": {
+   "t": "Arabische klinkertekens verwijderen (tashkeel) online",
+   "d": "Plak Arabische tekst en haal tashkeel met één klik weg. Kopieer, download of neem de code voor JavaScript, Python en Google Sheets. Gratis.",
+   "h": "Haal Arabische klinkertekens weg en maak je tekst vindbaar",
+   "p": "Plak je Arabische tekst hieronder en zie de tekens eraf vallen. Kopieer de schone tekst of download hem als bestand. Programmeer je, neem dan de regel mee die hetzelfde doet in JavaScript, Python of Google Sheets",
+   "b": "Maak mijn tekst schoon",
+   "th": "Klinkertekens verwijderen",
+   "c": [
+    "Kleine tekens landen op het woord en tonen hoe het klinkt",
+    "Een simpele zoekopdracht ziet een ander woord en vindt niets",
+    "Haal de tekens weg en de letters blijven zoals ze zijn",
+    "Nu vindt dezelfde zoekopdracht het woord"
+   ],
+   "s": [
+    [
+     "Waarom zoeken een zichtbaar woord mist",
+     "Elk teken is een apart karakter dat na zijn letter komt",
+     "Daarom is een woord met tekens langer dan hetzelfde woord zonder",
+     "Een mens leest ze hetzelfde en een simpele zoekfunctie vergelijkt ze karakter voor karakter"
+    ],
+    [
+     "Zo doe je het op je site of in je app",
+     [
+      "Laat de originele tekst staan en toon die aan mensen",
+      "Maak een tweede kopie zonder tekens alleen om te zoeken",
+      "Maak ook schoon wat de bezoeker typt",
+      "Vergelijk de schone kopie met de schone zoekopdracht"
+     ],
+     "Zo raakt niemand de tekens kwijt en vindt iedereen de tekst"
+    ],
+    [
+     "Letters die iedereen anders typt",
+     "Veel mensen schrijven alif zonder hamza of eindigen een woord met ha in plaats van ta marbuta",
+     "De vier opties in het hulpmiddel voegen die vormen samen",
+     "Gebruik ze alleen om te zoeken want ze veranderen de spelling"
+    ],
+    [
+     "Wanneer je de tekens laat staan",
+     [
+      "Korantekst die mensen lezen",
+      "Gedichten en lessen voor kinderen",
+      "Een woord dat zonder tekens iets anders betekent"
+     ],
+     "Haal ze uit de zoekkopie en laat de pagina zelf met rust"
+    ]
+   ],
+   "q": [
+    [
+     "Veranderen de letters?",
+     "Nee. Alleen de tekens gaan weg. Letters veranderen pas als je een van de opties onder de tekst kiest"
+    ],
+    [
+     "Wordt mijn tekst ergens heen gestuurd?",
+     "Nee. Alles gebeurt in je browser en de tekst komt nooit bij mij"
+    ],
+    [
+     "Kan ik een heel bestand schoonmaken?",
+     "Ja. Open een TXT-, CSV- of SRT-bestand in het hulpmiddel en download de schone kopie"
+    ]
+   ],
+   "x": {
+    "in": "Je Arabische tekst",
+    "out": "Schone tekst",
+    "gone": "tekens verwijderd",
+    "also": "Voor het zoeken kun je ook",
+    "opt": [
+     "De verlengstreep ـ weghalen",
+     "أ إ آ in ا veranderen",
+     "ى in ي veranderen",
+     "ة in ه veranderen"
+    ],
+    "file": "Of open een bestand",
+    "hint": "Laat de originele tekst van de Koran zoals hij is en gebruik de schone kopie alleen om te zoeken",
+    "code": "Neem de code"
+   }
+  },
+  "gpt": {
+   "t": "Gevonden worden in ChatGPT: gratis bestanden voor je site",
+   "d": "Kijk of je robots.txt de zoekfunctie van ChatGPT blokkeert. Vul je gegevens in en neem schema, robots.txt en llms.txt kant en klaar mee. Gratis.",
+   "h": "Gevonden worden in ChatGPT als iemand jouw werk zoekt",
+   "p": "ChatGPT kan alleen een pagina noemen die het kan openen en begrijpen. Laat de zoekrobot binnen en schrijf duidelijk wie je bent en wat je doet. Vul het hulpmiddel in en neem drie bestanden mee. Ze helpen om je te begrijpen maar niemand kan je een plek in het antwoord beloven",
+   "b": "Maak mijn bestanden",
+   "th": "Bestanden die jou aan AI voorstellen",
+   "c": [
+    "Iemand zoekt een persoon die doet wat jij doet",
+    "De robot komt bij je site en de deur is dicht",
+    "Open de deur en laat er heldere feiten achter",
+    "Nu kan het antwoord jou noemen en naar je linken"
+   ],
+   "s": [
+    [
+     "Begin bij de deur",
+     "De zoekfunctie van ChatGPT gebruikt een robot met de naam OAI-SearchBot",
+     "Blokkeert je robots.txt die robot dan komen je pagina's niet in de zoekantwoorden",
+     "GPTBot is een andere robot die pagina's verzamelt voor training. Die kun je blokkeren en toch vindbaar blijven",
+     "OpenAI zegt dat een wijziging in dit bestand ongeveer een dag kan duren"
+    ],
+    [
+     "Schrijf feiten die een machine kan herhalen",
+     [
+      "Zeg in de eerste twee regels wie je bent en wat je doet",
+      "Noem je stad en voor wie je werkt",
+      "Beantwoord op elke pagina één echte vraag",
+      "Zet je bewijs in tekst en niet alleen in beeld",
+      "Gebruik overal dezelfde naam en hetzelfde beroep"
+     ]
+    ],
+    [
+     "Wat elk bestand doet",
+     "Het schemablok vertelt zoekmachines dat deze naam, dit werk en deze accounts bij één persoon horen",
+     "Het bestand robots.txt zegt wie er binnen mag",
+     "Het bestand llms.txt is een korte samenvatting die sommige hulpmiddelen lezen. Google zegt het niet nodig te hebben dus zie het als extra"
+    ],
+    [
+     "Laat andere sites over je praten",
+     "Je eigen pagina is maar één stem",
+     "Maak je LinkedIn-profiel compleet en link het aan je site",
+     "Vraag klanten en partners om een vermelding met link",
+     "Dezelfde bestanden staan ook op deze site want ik wil zelf ook gevonden worden"
+    ]
+   ],
+   "q": [
+    [
+     "Kan ik betalen om in de antwoorden te staan?",
+     "Advertenties staan los van de antwoorden. Laat de zoekrobot binnen en schrijf nuttige pagina's die anderen noemen"
+    ],
+    [
+     "Hoe lang duurt het?",
+     "Niemand kan je een datum geven. Open eerst de deur, stel dan één keer per maand de drie vragen uit het hulpmiddel en noteer wat verandert"
+    ],
+    [
+     "Heb ik een llms.txt nodig?",
+     "Nee. Het is vrijwillig en kost een minuut. Duidelijke pagina's zijn belangrijker"
+    ]
+   ],
+   "x": {
+    "who": "Voor wie is het?",
+    "me": "Een persoon",
+    "biz": "Een bedrijf",
+    "name": "Naam",
+    "job": "Wat doe je?",
+    "city": "Stad",
+    "url": "Je website",
+    "about": "Eén zin over jou",
+    "links": "Je accounts, één link per regel",
+    "eg": [
+     "Sara Adam",
+     "Trouwfotograaf",
+     "Amsterdam",
+     "Sara fotografeert kleine bruiloften en levert het album binnen twee weken"
+    ],
+    "hint": "Plak het schemablok in de head van je homepage en zet de twee tekstbestanden in de hoofdmap van je site. Heb je al een robots.txt, vul die dan aan en vervang hem niet",
+    "ask": "Stel ChatGPT deze vragen en kijk of het je kent",
+    "asks": [
+     "Wie is {n} in {c}?",
+     "Ik zoek dit in {c}: {j}. Wie raad je aan?",
+     "Waar staat {n} om bekend? Laat je bronnen zien"
+    ],
+    "test": "Staat je deur open?",
+    "paste": "Plak hier je robots.txt. Je vindt hem op yoursite.com/robots.txt",
+    "train": "AI-training",
+    "ok": "Kan je homepage openen",
+    "no": "Is geblokkeerd"
+   }
+  },
+  "draw": {
+   "t": "Logo animeren gratis: video of bewegend SVG",
+   "d": "Upload je logo en zie hoe het zich lijn voor lijn tekent. Download als video of bewegend SVG voor je site. Gratis, zonder account of watermerk.",
+   "h": "Animeer je logo en zie hoe het zichzelf tekent",
+   "p": "Upload je logo hieronder. Een lichtpunt loopt langs de randen en daarna komen de kleuren. Neem het mee als video voor je posts of als bewegend SVG voor je site. Gratis, zonder watermerk en je logo blijft op je eigen apparaat",
+   "b": "Animeer mijn logo",
+   "th": "Logo-animator",
+   "c": [
+    "Het hulpmiddel leest je logo en vindt de randen",
+    "Een lichtpunt tekent elke lijn",
+    "De kleuren komen op het juiste moment",
+    "Daarna speelt het in je video's, op je site en op je telefoon"
+   ],
+   "s": [
+    [
+     "Wat een goede logoanimatie maakt",
+     [
+      "Blijf onder drie of vier seconden",
+      "Beweeg één idee en houd de rest stil",
+      "Eindig met het hele logo en houd het een seconde vast",
+      "Test zonder geluid want zo kijken veel mensen"
+     ]
+    ],
+    [
+     "Video of bewegend SVG",
+     "Gebruik de video voor reels en het begin van je clips",
+     "Gebruik het SVG op een site want elke moderne browser opent het en het speelt vanzelf",
+     "De lijnen in het SVG blijven scherp en het eindlogo is een transparante afbeelding"
+    ],
+    [
+     "Zo krijg je een schoon resultaat",
+     [
+      "Begin met een SVG of een grote PNG",
+      "Kies een bestand met transparante achtergrond als je dat hebt",
+      "Vermijd foto's en zachte schaduwen want die hebben geen duidelijke rand",
+      "Kies een achtergrond waarop je kleuren goed te zien zijn"
+     ]
+    ],
+    [
+     "Hoe de truc in code werkt",
+     "Elke rand is een streepjeslijn en het streepje is even lang als de rand",
+     "Schuif het streepje weg en de lijn verdwijnt. Haal het terug en de lijn tekent zich",
+     "In CSS heet dat stroke-dasharray met stroke-dashoffset",
+     "Als ik een merk laat bewegen begin ik bij het idee achter het teken zodat de beweging er iets over zegt"
+    ]
+   ],
+   "q": [
+    [
+     "Is een logo animeren gratis?",
+     "Ja. Zonder account en zonder watermerk, ook voor betaald werk"
+    ],
+    [
+     "Welk videoformaat krijg ik?",
+     "MP4 als je browser dat kan opnemen en anders WebM"
+    ],
+    [
+     "Kan de achtergrond transparant zijn?",
+     "De video heeft een achtergrondkleur. Open voor transparant het SVG in een editor en verwijder de eerste rechthoek"
+    ]
+   ],
+   "x": {
+    "up": "Sleep je logo hierheen of tik om te kiezen",
+    "kinds": "SVG, PNG of JPG",
+    "bad": "Ik vind geen logo in dit bestand. Probeer een PNG met transparante achtergrond",
+    "prev": "Je logo tekent zichzelf",
+    "size": "Formaat",
+    "bg": "Achtergrond",
+    "speed": "Lengte",
+    "video": "video",
+    "again": "Speel opnieuw",
+    "wait": "Opnemen...",
+    "novid": "Je browser kan geen video opnemen. Neem het SVG",
+    "hint": "Houd deze pagina open terwijl de video wordt opgenomen"
+   }
+  },
+  "wa": {
+   "t": "Bestellen via WhatsApp: maak gratis je bestelpagina",
+   "d": "Zet je producten en prijzen erin en download een bestelpagina. Klanten vullen het mandje en de bestelling komt als één WhatsApp-bericht binnen.",
+   "h": "Maak een bestelpagina voor WhatsApp",
+   "p": "Voeg je producten en prijzen toe en zie je pagina op de telefoon ernaast. Je klant kiest en met één tik opent WhatsApp met de hele bestelling erin. Download de pagina als één bestand en zet hem op elke hosting",
+   "b": "Maak mijn pagina",
+   "th": "Bestelpagina voor WhatsApp",
+   "c": [
+    "Bestellingen komen in stukjes en je stelt steeds dezelfde vragen",
+    "Je producten gaan naar één nette pagina",
+    "De klant vult zelf het mandje",
+    "Jij krijgt één duidelijke bestelling"
+   ],
+   "s": [
+    [
+     "Waarom bestellingen in de chat verdwijnen",
+     "De klant vraagt de prijs, dan de maat, dan de bezorging",
+     "Elke vraag is een kans om afgeleid te raken",
+     "Een pagina met foto's en prijzen antwoordt al eerder"
+    ],
+    [
+     "Zet je pagina online",
+     [
+      "Download de pagina uit het hulpmiddel",
+      "Zet hem op je hosting of een gratis dienst zoals GitHub Pages",
+      "Open de link op je telefoon en stuur jezelf een testbestelling",
+      "Zet de link in je Instagram-bio en je WhatsApp-profiel",
+      "Print hem als QR-code voor op de toonbank"
+     ]
+    ],
+    [
+     "Kleine dingen die meer bestellingen brengen",
+     [
+      "Maak alle foto's met hetzelfde licht en dezelfde achtergrond",
+      "Schrijf de prijs duidelijk op",
+      "Zet je best verkochte product vooraan",
+      "Houd de namen kort"
+     ],
+     "Ik run Wamory, een webwinkel voor moeders en baby's. Heldere foto's met heldere prijzen controleer ik daar als eerste"
+    ],
+    [
+     "Wanneer je een echte webwinkel nodig hebt",
+     "Deze pagina heeft geen betaling en telt geen voorraad",
+     "Hij past bij een thuiskeuken, een kleine winkel of een nieuw idee",
+     "Kun je de bestellingen niet meer met de hand bijhouden, stap dan over op een webwinkel"
+    ]
+   ],
+   "q": [
+    [
+     "Heb ik WhatsApp Business nodig?",
+     "Nee. Het werkt met elk WhatsApp-nummer"
+    ],
+    [
+     "Komt de bestelling vanzelf binnen?",
+     "De klant drukt in WhatsApp op verzenden. Het bericht staat al klaar"
+    ],
+    [
+     "Kan ik de prijzen later wijzigen?",
+     "Het bestand kan niet terug in het hulpmiddel. Bewaar je foto's en maak de pagina opnieuw of wijzig de tekst in het bestand"
+    ]
+   ],
+   "x": {
+    "shop": "Naam van de winkel",
+    "demo": "Klein Hoekje",
+    "phone": "WhatsApp-nummer met landcode",
+    "cur": "Valuta",
+    "color": "Kleur",
+    "items": [
+     "Honingtaart",
+     "Dadelkoekjes",
+     "Koffiebox"
+    ],
+    "add": "Product toevoegen",
+    "photo": "Foto",
+    "item": "Productnaam",
+    "price": "Prijs",
+    "del": "Verwijder",
+    "get": "Download mijn pagina",
+    "qr": "Maak er een QR-code voor",
+    "prev": "Voorbeeld van je pagina",
+    "hint": "Je pagina is klaar. Stuur jezelf een testbestelling voordat je hem deelt",
+    "need": "Vul je WhatsApp-nummer met landcode in om de pagina te downloaden",
+    "hi": "Hallo, ik wil graag bestellen:",
+    "tot": "Totaal",
+    "note": "Je naam en adres",
+    "send": "Verstuur via WhatsApp"
+   }
+  },
+  "qibla": {
+   "t": "Qibla kompas online: vind de richting ook met de zon",
+   "d": "Vind de qibla vanuit je stad met een online kompas en controleer hem met de zon. Je ziet de hoek en de afstand tot Mekka. Gratis en zonder app.",
+   "h": "Qibla kompas online en hoe je het met de zon controleert",
+   "p": "Kies je stad of gebruik je locatie en het hulpmiddel toont de richting van de Kaäba. Op je telefoon draait het kompas mee. Raakt het in de war, zoek dan de zon en draai het aantal graden dat het hulpmiddel noemt",
+   "b": "Vind de qibla",
+   "th": "Qibla kompas",
+   "c": [
+    "De qibla is de kortste weg naar Mekka over de aardbol",
+    "Metaal en magneten brengen je telefoonkompas in de war",
+    "De zon staat altijd op haar plek dus meet vanaf daar",
+    "Draai tot de pijl de Kaäba raakt"
+   ],
+   "s": [
+    [
+     "Waarom je telefoonkompas fout kan zitten",
+     "Een telefoon voelt het magnetische veld om zich heen",
+     "Een hoesje met magneet, een auto of een metalen tafel kan de naald wegtrekken",
+     "Ga weg van metaal, beweeg de telefoon langzaam in een acht en probeer het nog eens"
+    ],
+    [
+     "Het magnetische noorden is niet het ware noorden",
+     "Een kompas wijst naar het magnetische noorden en kaarten gebruiken het ware noorden",
+     "In sommige steden is het verschil klein en in andere meer dan tien graden",
+     "Het hulpmiddel rekent het uit voor jouw plek en corrigeert het kompas"
+    ],
+    [
+     "Controleer met de zon",
+     [
+      "Open het hulpmiddel als de zon schijnt en niet te hoog staat",
+      "Ga met je gezicht naar de zon staan zonder er recht in te kijken",
+      "Draai het genoemde aantal graden naar rechts of links",
+      "Kies een punt op de muur en onthoud het"
+     ],
+     "Dit werkt ook op een computer want je hebt er geen kompas voor nodig"
+    ],
+    [
+     "Dagen waarop de zon de qibla wijst",
+     "Rond 27 en 28 mei en 15 en 16 juli staat de zon bijna recht boven de Kaäba",
+     "Dat is om 12:18 in mei en om 12:27 in juli volgens de tijd van Mekka",
+     "Zie je de zon op dat moment dan is haar richting de qibla"
+    ]
+   ],
+   "q": [
+    [
+     "Waarom beweegt het kompas niet op mijn computer?",
+     "De meeste computers hebben geen kompas. Gebruik de zon of open de pagina op je telefoon"
+    ],
+    [
+     "Waarom wijst de qibla in Noord-Amerika naar het noordoosten?",
+     "De aarde is rond en de kortste weg van daar naar Mekka gaat via het noorden"
+    ],
+    [
+     "Bewaar je mijn locatie?",
+     "Nee. De hoek wordt op je eigen apparaat berekend en er komt niets bij mij"
+    ]
+   ],
+   "x": {
+    "city": "Stad",
+    "mine": "Gebruik mijn locatie",
+    "north": "vanaf het ware noorden",
+    "far": "tot de Kaäba",
+    "start": "Start het kompas",
+    "flat": "Houd de telefoon plat en weg van metaal",
+    "pic": "Bewaar als afbeelding",
+    "hint": "De hoek klopt precies voor de plek die je kiest. Een telefoonkompas kan een paar graden afwijken dus controleer het met de zon of bij je moskee",
+    "nesw": [
+     "N",
+     "O",
+     "Z",
+     "W"
+    ],
+    "sunR": "Kijk naar de zon en draai {n}° naar rechts",
+    "sunL": "Kijk naar de zon en draai {n}° naar links",
+    "sun0": "Ga nu met je gezicht naar de zon staan. Precies daar is de qibla",
+    "dark": "De zon is nu onder of staat te hoog. Kom terug als ze lager staat",
+    "yes": "Dit is de qibla",
+    "right": "Draai {n}° naar rechts",
+    "left": "Draai {n}° naar links",
+    "deny": "Geef toegang tot beweging om het kompas te gebruiken",
+    "none": "Dit apparaat heeft geen kompas. Gebruik de zon of open de pagina op je telefoon",
+    "no": "Locatie staat uit",
+    "here": "Mijn locatie",
+    "title": "Qibla vanuit {c}"
    }
   }
  }

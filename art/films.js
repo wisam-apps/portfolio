@@ -1,5 +1,5 @@
 /* the moving explainers: one canvas, a few steps each, drawn live. draw(x, step, p 0..1, time) in a 160 x 90 or 90 x 100 box */
-import {$,$$,rtl,reduce,mark,logo,rng} from './kit.js';
+import {$,$$,rtl,reduce,mark,logo,rng} from './kit.js?2';
 import {qr} from './qr.js';
 const INK='#0d0d0d',LIME='#d4ff3f',CREAM='#f3f0e8',VIO='#4d2cf0',ROSE='#ff8f6b',T=Math.PI*2;
 const cl=(v,a=0,b=1)=>v<a?a:v>b?b:v, io=t=>(t=cl(t))<.5?4*t*t*t:1-(-2*t+2)**3/2, out=t=>1-(1-cl(t))**4, back=t=>{t=cl(t)-1;return 1+2.700*t*t*t+1.700*t*t}, seg=(p,a,b)=>cl((p-a)/(b-a)), mix=(a,b,t)=>a+(b-a)*t;
@@ -9,7 +9,8 @@ const glow=(x,a,b,r,c,o)=>{const g=x.createRadialGradient(a,b,0,a,b,r);g.addColo
 const thick=(x,s,a,b,face,side,n=9,k=.28)=>{x.fillStyle=side;for(let i=n;i;i--)x.fillText(s,a+i*k*.55,b+i*k);x.fillStyle=face;x.fillText(s,a,b)};
 const tick=(x,a,b,s,p,c)=>{x.strokeStyle=c;x.lineWidth=s*.2;x.lineCap=x.lineJoin='round';x.beginPath();const q=out(p);x.moveTo(a-s*.45,b);x.lineTo(a-s*.45+s*.33*Math.min(1,q*2),b+s*.33*Math.min(1,q*2));if(q>.5)x.lineTo(a-s*.12+s*.6*(q-.5)*2,b+s*.33-s*.72*(q-.5)*2);x.stroke()};
 
-const FILMS={
+export {INK,LIME,CREAM,VIO,T,cl,io,out,back,seg,mix,FH,rr,glow,thick,tick,mixc};
+export const FILMS={
 /* 1. broken Arabic becomes a word again */
 fix(){
   const L=[...'مرحبا'],form=['م'+Z,Z+'ر','ح'+Z,Z+'ب'+Z,Z+'ا'],r=rng('g'),gh=Array.from({length:46},()=>({c:'ابتجحدرسصطعفقكلمنهوي'[r()*20|0],x:r(),y:r(),s:2+r()*7,v:.3+r(),o:.04+r()*.12}));

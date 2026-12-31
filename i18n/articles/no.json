@@ -11,6 +11,8 @@
   "all": "Se alle artikler",
   "by": "Av Wisam Asim",
   "date": "29. desember 2026",
+  "date2": "31. desember 2026",
+  "copy": "Kopier",
   "dl": "Last ned",
   "copied": "Kopiert",
   "fields": [
@@ -410,6 +412,420 @@
     ],
     "cal": "Bønnetider",
     "no": "Posisjon er av"
+   }
+  },
+  "tash": {
+   "t": "Fjern arabiske vokaltegn (tashkeel) på nett, gratis",
+   "d": "Lim inn arabisk tekst og fjern tashkeel med ett klikk. Kopier, last ned eller ta med koden for JavaScript, Python og Google Sheets. Gratis.",
+   "h": "Fjern arabiske vokaltegn og gjør teksten søkbar",
+   "p": "Lim inn den arabiske teksten under og se tegnene falle av. Kopier den rene teksten eller last den ned som fil. Hvis du koder kan du ta med linjen som gjør det samme i JavaScript, Python eller Google Sheets",
+   "b": "Rens teksten min",
+   "th": "Fjern arabiske vokaltegn",
+   "c": [
+    "Små tegn lander på ordet og viser hvordan det høres ut",
+    "Et enkelt søk ser et annet ord og finner ingenting",
+    "Ta bort tegnene og bokstavene er som før",
+    "Nå finner det samme søket ordet"
+   ],
+   "s": [
+    [
+     "Hvorfor søket går glipp av et ord som står der",
+     "Hvert tegn er et eget skrifttegn som kommer etter bokstaven sin",
+     "Derfor er et ord med tegn lengre enn det samme ordet uten",
+     "Et menneske leser dem likt og et enkelt søk sammenligner dem tegn for tegn"
+    ],
+    [
+     "Slik gjør du det på nettsiden eller i appen",
+     [
+      "La originalteksten være og vis den til folk",
+      "Lag en ekstra kopi uten vokaltegn bare til søk",
+      "Rens det den besøkende skriver på samme måte",
+      "Sammenlign den rene kopien med det rene søket"
+     ],
+     "Da mister ingen tegnene og alle finner teksten"
+    ],
+    [
+     "Bokstaver folk skriver på hver sin måte",
+     "Mange skriver alif uten hamza eller avslutter ordet med ha i stedet for ta marbuta",
+     "De fire valgene i verktøyet samler disse formene",
+     "Bruk dem bare til søk fordi de endrer skrivemåten"
+    ],
+    [
+     "Når du bør beholde tegnene",
+     [
+      "Korantekst som folk leser",
+      "Dikt og leksjoner for barn",
+      "Et ord som betyr noe annet uten dem"
+     ],
+     "Ta dem bort fra søkekopien og la selve siden være"
+    ]
+   ],
+   "q": [
+    [
+     "Endres bokstavene?",
+     "Nei. Bare tegnene forsvinner. Bokstavene endres bare hvis du velger et av alternativene under teksten"
+    ],
+    [
+     "Blir teksten min sendt noe sted?",
+     "Nei. Alt skjer i nettleseren din og teksten kommer aldri til meg"
+    ],
+    [
+     "Kan jeg rense en hel fil?",
+     "Ja. Åpne en TXT-, CSV- eller SRT-fil i verktøyet og last ned den rene kopien"
+    ]
+   ],
+   "x": {
+    "in": "Den arabiske teksten din",
+    "out": "Ren tekst",
+    "gone": "tegn fjernet",
+    "also": "Til søk kan du også",
+    "opt": [
+     "Fjerne forlengelsen ـ",
+     "Gjøre أ إ آ om til ا",
+     "Gjøre ى om til ي",
+     "Gjøre ة om til ه"
+    ],
+    "file": "Eller åpne en fil",
+    "hint": "La originalteksten i Koranen være som den er og bruk den rene kopien bare til søk",
+    "code": "Ta med koden"
+   }
+  },
+  "gpt": {
+   "t": "Bli synlig i ChatGPT: gratis filer til nettsiden din",
+   "d": "Sjekk om robots.txt blokkerer søket i ChatGPT. Fyll inn opplysningene dine og få schema, robots.txt og llms.txt ferdig til nettsiden. Gratis.",
+   "h": "Bli synlig i ChatGPT når noen spør etter arbeidet ditt",
+   "p": "ChatGPT kan bare vise til en side den klarer å åpne og forstå. Slipp inn søkeroboten og skriv tydelig hvem du er og hva du gjør. Fyll ut verktøyet og ta med tre ferdige filer. De hjelper den å forstå deg men ingen kan love deg en plass i svaret",
+   "b": "Lag filene mine",
+   "th": "Filer som presenterer deg for KI",
+   "c": [
+    "Noen leter etter en person som gjør det du gjør",
+    "Roboten kommer til siden din og døren er lukket",
+    "Åpne døren og legg klare fakta bak den",
+    "Nå kan svaret nevne deg og lenke til siden din"
+   ],
+   "s": [
+    [
+     "Begynn med døren",
+     "Søket i ChatGPT bruker en robot som heter OAI-SearchBot",
+     "Blokkerer robots.txt den vil sidene dine ikke vises i søkesvarene",
+     "GPTBot er en annen robot som samler sider til trening. Du kan blokkere den og fortsatt være synlig i søk",
+     "OpenAI sier at en endring i filen kan ta omtrent et døgn"
+    ],
+    [
+     "Skriv fakta en maskin kan gjenta",
+     [
+      "Si hvem du er og hva du gjør i de to første linjene",
+      "Nevn byen din og hvem du jobber for",
+      "Svar på ett ekte spørsmål på hver side",
+      "Skriv bevisene som tekst og ikke bare i bilder",
+      "Bruk samme navn og yrke overalt"
+     ]
+    ],
+    [
+     "Hva hver fil gjør",
+     "Schemablokken forteller søkemotorer at navnet, jobben og kontoene hører til én person",
+     "Filen robots.txt sier hvem som får komme inn",
+     "Filen llms.txt er et kort sammendrag som noen verktøy leser. Google sier de ikke trenger den så se på den som et tillegg"
+    ],
+    [
+     "Få andre sider til å snakke om deg",
+     "Din egen side er bare én stemme",
+     "Gjør LinkedIn-profilen ferdig og koble den til nettsiden",
+     "Be kunder og partnere om å nevne deg med en lenke",
+     "De samme filene ligger på denne siden fordi jeg også vil bli funnet"
+    ]
+   ],
+   "q": [
+    [
+     "Kan jeg betale for å komme med i svarene?",
+     "Annonser er atskilt fra svarene. Slipp inn søkeroboten og skriv nyttige sider som andre nevner"
+    ],
+    [
+     "Hvor lang tid tar det?",
+     "Ingen kan gi deg en dato. Åpne døren først og still så de tre spørsmålene i verktøyet én gang i måneden og noter det som endrer seg"
+    ],
+    [
+     "Trenger jeg en llms.txt?",
+     "Nei. Den er frivillig og tar et minutt. Tydelige sider betyr mer"
+    ]
+   ],
+   "x": {
+    "who": "Hvem er det for?",
+    "me": "En person",
+    "biz": "En bedrift",
+    "name": "Navn",
+    "job": "Hva gjør du?",
+    "city": "By",
+    "url": "Nettsiden din",
+    "about": "Én setning om deg",
+    "links": "Kontoene dine, én lenke per linje",
+    "eg": [
+     "Sara Adam",
+     "Bryllupsfotograf",
+     "Oslo",
+     "Sara fotograferer små bryllup og leverer albumet innen to uker"
+    ],
+    "hint": "Lim schemablokken inn i head på forsiden og legg de to tekstfilene i hovedmappen til nettsiden. Har du allerede en robots.txt så legg til linjene og ikke bytt den ut",
+    "ask": "Still ChatGPT disse spørsmålene og se om den kjenner deg",
+    "asks": [
+     "Hvem er {n} i {c}?",
+     "Jeg trenger dette i {c}: {j}. Hvem anbefaler du?",
+     "Hva er {n} kjent for? Vis meg kildene dine"
+    ],
+    "test": "Er døren din åpen?",
+    "paste": "Lim inn robots.txt her. Du finner den på yoursite.com/robots.txt",
+    "train": "KI-trening",
+    "ok": "Kan åpne forsiden din",
+    "no": "Er blokkert"
+   }
+  },
+  "draw": {
+   "t": "Animer logo gratis på nett: video eller levende SVG",
+   "d": "Last opp logoen og se den tegne seg strek for strek. Last ned som video eller animert SVG til nettsiden. Gratis, uten konto og uten vannmerke.",
+   "h": "Animer logoen din og se den tegne seg selv",
+   "p": "Last opp logoen din under. Et lyspunkt følger kantene og så kommer fargene. Ta den med som video til innleggene dine eller som animert SVG til nettsiden. Gratis, uten vannmerke og logoen forlater aldri enheten din",
+   "b": "Animer logoen min",
+   "th": "Logoanimator",
+   "c": [
+    "Verktøyet leser logoen og finner kantene",
+    "Et lyspunkt tegner hver strek",
+    "Fargene kommer inn i riktig øyeblikk",
+    "Så spiller den i videoer, på nettsiden og på mobilen"
+   ],
+   "s": [
+    [
+     "Hva som gir en god logoanimasjon",
+     [
+      "Hold deg under tre eller fire sekunder",
+      "La én idé bevege seg og hold resten rolig",
+      "Avslutt med hele logoen og hold den et sekund",
+      "Test uten lyd fordi mange ser slik"
+     ]
+    ],
+    [
+     "Video eller animert SVG",
+     "Bruk videoen til reels og starten på klippene dine",
+     "Bruk SVG på nettsiden fordi den åpnes i alle moderne nettlesere og spiller av seg selv",
+     "Strekene i SVG-en holder seg skarpe og den ferdige logoen er et gjennomsiktig bilde"
+    ],
+    [
+     "Slik får du et rent resultat",
+     [
+      "Start med en SVG eller en stor PNG",
+      "Velg en fil med gjennomsiktig bakgrunn hvis du har en",
+      "Unngå bilder og myke skygger fordi de ikke har en tydelig kant",
+      "Velg en bakgrunn som viser fargene dine"
+     ]
+    ],
+    [
+     "Slik virker trikset i kode",
+     "Hver kant er en stiplet linje og streken er like lang som kanten",
+     "Skyv streken bort og linjen forsvinner. Hent den tilbake og den tegner seg",
+     "I CSS heter det stroke-dasharray med stroke-dashoffset",
+     "Når jeg animerer et merke begynner jeg med ideen bak tegnet slik at bevegelsen sier noe om det"
+    ]
+   ],
+   "q": [
+    [
+     "Er det gratis å animere logoen?",
+     "Ja. Uten konto og uten vannmerke også til betalt arbeid"
+    ],
+    [
+     "Hvilket videoformat får jeg?",
+     "MP4 hvis nettleseren din kan ta det opp og ellers WebM"
+    ],
+    [
+     "Kan bakgrunnen være gjennomsiktig?",
+     "Videoen har en bakgrunnsfarge. For gjennomsiktig bakgrunn åpner du SVG-en i et redigeringsprogram og sletter det første rektangelet"
+    ]
+   ],
+   "x": {
+    "up": "Slipp logoen her eller trykk for å velge den",
+    "kinds": "SVG, PNG eller JPG",
+    "bad": "Jeg finner ingen logo i denne filen. Prøv en PNG med gjennomsiktig bakgrunn",
+    "prev": "Logoen din tegner seg",
+    "size": "Format",
+    "bg": "Bakgrunn",
+    "speed": "Lengde",
+    "video": "video",
+    "again": "Spill igjen",
+    "wait": "Tar opp...",
+    "novid": "Nettleseren din kan ikke ta opp video. Ta SVG-en",
+    "hint": "La denne siden være åpen mens videoen tas opp"
+   }
+  },
+  "wa": {
+   "t": "Bestilling på WhatsApp: lag bestillingsside gratis",
+   "d": "Legg inn produkter og priser og last ned en ferdig bestillingsside. Kunden fyller kurven og bestillingen kommer som én melding på WhatsApp.",
+   "h": "Lag en bestillingsside for WhatsApp til butikken din",
+   "p": "Legg inn produkter og priser og se siden på mobilen ved siden av. Kunden velger og ett trykk åpner WhatsApp med hele bestillingen skrevet. Last ned siden som én fil og legg den på hvilket som helst webhotell",
+   "b": "Lag siden min",
+   "th": "Bestillingsside for WhatsApp",
+   "c": [
+    "Bestillinger kommer i biter og du spør om det samme igjen",
+    "Produktene dine samles på én ryddig side",
+    "Kunden fyller kurven selv",
+    "Du får én tydelig bestilling"
+   ],
+   "s": [
+    [
+     "Hvorfor bestillinger forsvinner i chatten",
+     "Kunden spør om prisen, så om størrelsen, så om leveringen",
+     "Hvert spørsmål er en sjanse til å bli distrahert og gå",
+     "En side med bilder og priser svarer på forhånd"
+    ],
+    [
+     "Legg siden ut på nett",
+     [
+      "Last ned siden fra verktøyet",
+      "Last den opp til webhotellet ditt eller en gratis tjeneste som GitHub Pages",
+      "Åpne lenken på mobilen og send deg selv en testbestilling",
+      "Legg lenken i Instagram-bioen og WhatsApp-profilen",
+      "Skriv den ut som QR-kode til disken"
+     ]
+    ],
+    [
+     "Småting som gir flere bestillinger",
+     [
+      "Ta alle bildene i samme lys og med samme bakgrunn",
+      "Skriv prisen tydelig",
+      "Sett det som selger mest først",
+      "Hold navnene korte"
+     ],
+     "Jeg driver Wamory som er en nettbutikk for mødre og babyer. Klare bilder med klare priser er det første jeg sjekker"
+    ],
+    [
+     "Når du trenger en full nettbutikk",
+     "Denne siden har ikke betaling og teller ikke varelager",
+     "Den passer for et hjemmekjøkken, en liten butikk eller en ny idé",
+     "Når du ikke lenger klarer bestillingene for hånd er det tid for en full nettbutikk"
+    ]
+   ],
+   "q": [
+    [
+     "Trenger jeg WhatsApp Business?",
+     "Nei. Det virker med alle WhatsApp-numre"
+    ],
+    [
+     "Kommer bestillingen av seg selv?",
+     "Kunden trykker send i WhatsApp. Meldingen er allerede skrevet"
+    ],
+    [
+     "Kan jeg endre prisene senere?",
+     "Filen kan ikke åpnes i verktøyet igjen. Ta vare på bildene og lag siden på nytt eller endre teksten i filen"
+    ]
+   ],
+   "x": {
+    "shop": "Navn på butikken",
+    "demo": "Lille Hjørnet",
+    "phone": "WhatsApp-nummer med landskode",
+    "cur": "Valuta",
+    "color": "Farge",
+    "items": [
+     "Honningkake",
+     "Dadelkjeks",
+     "Kaffeboks"
+    ],
+    "add": "Legg til produkt",
+    "photo": "Bilde",
+    "item": "Produktnavn",
+    "price": "Pris",
+    "del": "Fjern",
+    "get": "Last ned siden min",
+    "qr": "Lag QR-kode til den",
+    "prev": "Forhåndsvisning av siden din",
+    "hint": "Siden din er klar. Send deg selv en testbestilling før du deler den",
+    "need": "Skriv WhatsApp-nummeret med landskode for å laste ned siden",
+    "hi": "Hei, jeg vil gjerne bestille:",
+    "tot": "Totalt",
+    "note": "Navnet og adressen din",
+    "send": "Send på WhatsApp"
+   }
+  },
+  "qibla": {
+   "t": "Qibla kompass online: finn retningen også med solen",
+   "d": "Finn qibla fra byen din med et kompass på nett og sjekk den med solen. Du ser vinkelen og avstanden til Mekka. Gratis og uten app.",
+   "h": "Qibla kompass online og hvordan du sjekker det med solen",
+   "p": "Velg byen din eller bruk posisjonen din og verktøyet viser retningen til Kaba. På mobilen dreier kompasset med deg. Blir det forvirret så finn solen og snu deg så mange grader som verktøyet sier",
+   "b": "Finn qibla",
+   "th": "Qibla kompass",
+   "c": [
+    "Qibla er den korteste veien til Mekka over kloden",
+    "Metall og magneter forvirrer kompasset i mobilen",
+    "Solen er alltid på plass så mål fra den",
+    "Snu deg til pilen treffer Kaba"
+   ],
+   "s": [
+    [
+     "Hvorfor kompasset i mobilen kan ta feil",
+     "En mobil kjenner magnetfeltet rundt seg",
+     "Et deksel med magnet, en bil eller et metallbord kan dra nålen vekk",
+     "Gå bort fra metall, beveg mobilen sakte i et åttetall og prøv igjen"
+    ],
+    [
+     "Magnetisk nord er ikke sann nord",
+     "Et kompass peker mot magnetisk nord og kart bruker sann nord",
+     "I noen byer er forskjellen liten og i andre er den over ti grader",
+     "Verktøyet regner den ut for stedet ditt og retter kompasset"
+    ],
+    [
+     "Sjekk med solen",
+     [
+      "Åpne verktøyet når solen er framme og ikke for høyt",
+      "Stå med ansiktet mot solen uten å se rett på den",
+      "Snu deg så mange grader til høyre eller venstre som det står",
+      "Velg et punkt på veggen og husk det"
+     ],
+     "Det virker også på en datamaskin fordi du ikke trenger kompass"
+    ],
+    [
+     "Dager da solen viser qibla",
+     "Rundt 27. og 28. mai og 15. og 16. juli står solen nesten rett over Kaba",
+     "Det skjer klokken 12:18 i mai og 12:27 i juli etter tiden i Mekka",
+     "Ser du solen akkurat da er retningen mot den qibla"
+    ]
+   ],
+   "q": [
+    [
+     "Hvorfor beveger ikke kompasset seg på datamaskinen?",
+     "De fleste datamaskiner har ikke kompass. Bruk solen eller åpne siden på mobilen"
+    ],
+    [
+     "Hvorfor peker qibla mot nordøst i Nord-Amerika?",
+     "Jorden er rund og den korteste veien derfra til Mekka går over nord"
+    ],
+    [
+     "Lagrer du posisjonen min?",
+     "Nei. Vinkelen regnes ut på enheten din og ingenting sendes til meg"
+    ]
+   ],
+   "x": {
+    "city": "By",
+    "mine": "Bruk posisjonen min",
+    "north": "fra sann nord",
+    "far": "til Kaba",
+    "start": "Start kompasset",
+    "flat": "Hold mobilen flatt og unna metall",
+    "pic": "Lagre som bilde",
+    "hint": "Vinkelen er nøyaktig for stedet du velger. Kompasset i mobilen kan bomme med noen grader så sjekk det med solen eller moskeen din",
+    "nesw": [
+     "N",
+     "Ø",
+     "S",
+     "V"
+    ],
+    "sunR": "Se mot solen og snu deg {n}° til høyre",
+    "sunL": "Se mot solen og snu deg {n}° til venstre",
+    "sun0": "Snu deg mot solen nå. Qibla er akkurat der",
+    "dark": "Solen er nede eller for høyt akkurat nå. Kom tilbake når den står lavere",
+    "yes": "Dette er qibla",
+    "right": "Snu deg {n}° til høyre",
+    "left": "Snu deg {n}° til venstre",
+    "deny": "Tillat tilgang til bevegelse for å bruke kompasset",
+    "none": "Denne enheten har ikke kompass. Bruk solen eller åpne siden på mobilen",
+    "no": "Posisjon er av",
+    "here": "Min posisjon",
+    "title": "Qibla fra {c}"
    }
   }
  }

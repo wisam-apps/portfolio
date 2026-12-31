@@ -71,7 +71,7 @@ posts = articles.build(SITE, ['en', *D])
 today = datetime.date.today().isoformat()
 open('sitemap.xml', 'w', encoding='utf-8', newline='').write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + ''.join(f'<url><loc>{SITE}{"" if l == "en" else l + "/"}</loc><lastmod>{today}</lastmod></url>\n' for l in ['en', *D])
-    + ''.join(f'<url><loc>{u}</loc><lastmod>{articles.DATE}</lastmod></url>\n' for u in posts) + '</urlset>\n')
+    + ''.join(f'<url><loc>{u}</loc><lastmod>{articles.LAST[u]}</lastmod></url>\n' for u in posts) + '</urlset>\n')
 # the same list as plain text: Search Console would not fetch the xml one
 open('sitemap.txt', 'w', encoding='utf-8', newline='').write(''.join(u + '\n' for u in re.findall('<loc>(.*?)</loc>', open('sitemap.xml', encoding='utf-8').read())))
 print('built', 1 + len(D), 'pages and', len(posts), 'article pages')

@@ -3,7 +3,7 @@ const R=Math.PI/180,sin=d=>Math.sin(d*R),cos=d=>Math.cos(d*R),tan=d=>Math.tan(d*
 // fajr angle, isha angle or minutes after maghrib, small official offsets for sunrise dhuhr asr maghrib
 export const METHODS={mwl:[18,17,0,[0,1,0,0]],umm:[18.5,0,90,[0,0,0,0]],egypt:[19.5,17.5,0,[0,1,0,0]],karachi:[18,18,0,[0,1,0,0]],isna:[15,15,0,[0,1,0,0]],diyanet:[18,17,0,[-7,5,4,7]],dubai:[18.2,18.2,0,[-3,3,3,3]],jakim:[20,18,0,[0,1,0,0]]};
 export const METHOD_OF=tz=>/Riyadh|Aden/.test(tz)?'umm':/Cairo|Khartoum|Tripoli|Beirut|Damascus/.test(tz)?'egypt':/Karachi|Kolkata|Calcutta|Dhaka|Kabul/.test(tz)?'karachi':/^America/.test(tz)?'isna':/Istanbul/.test(tz)?'diyanet':/Dubai|Muscat/.test(tz)?'dubai':/Kuala|Singapore|Jakarta|Brunei/.test(tz)?'jakim':'mwl';
-function sun(jd){const T=(jd-2451545)/36525,L=mod(280.46646+36000.76983*T,360),M=357.52911+35999.05029*T,C=(1.914602-.004817*T)*sin(M)+.019993*sin(2*M)+.000289*sin(3*M),om=125.04-1934.136*T,lam=L+C-.00569-.00478*sin(om),e=23.439291-.0130042*T+.00256*cos(om),y=tan(e/2)**2,ec=.016708634-.000042037*T;
+export function sun(jd){const T=(jd-2451545)/36525,L=mod(280.46646+36000.76983*T,360),M=357.52911+35999.05029*T,C=(1.914602-.004817*T)*sin(M)+.019993*sin(2*M)+.000289*sin(3*M),om=125.04-1934.136*T,lam=L+C-.00569-.00478*sin(om),e=23.439291-.0130042*T+.00256*cos(om),y=tan(e/2)**2,ec=.016708634-.000042037*T;
   return{d:Math.asin(sin(e)*sin(lam))/R,eq:4/R*(y*sin(2*L)-2*ec*sin(M)+4*ec*y*sin(M)*cos(2*L)-.5*y*y*sin(4*L)-1.25*ec*ec*sin(2*M))}}
 /* y m d is the local calendar day. Returns Dates, or null for a time the sun never gives that day */
 export function times(y,m,d,lat,lon,method='mwl',shade=1,ramadan=false){

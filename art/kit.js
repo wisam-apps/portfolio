@@ -8,6 +8,17 @@ export async function copy(text,btn,done){let ok=true;try{await navigator.clipbo
 export const slug=s=>(s.trim().replace(/[\\/:*?"<>|\s]+/g,'-')||'wisam').slice(0,40);
 export async function svgToPng(svg,w,h){const i=new Image;i.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg);await i.decode();const c=document.createElement('canvas');c.width=w;c.height=h;c.getContext('2d').drawImage(i,0,0,w,h);return new Promise(r=>c.toBlob(r,'image/png'));}
 
+/* a canvas animation -> video file. Some browsers promise a format and then write nothing, so an empty file means the next format gets its turn */
+export const mimes=cv=>window.MediaRecorder&&cv.captureStream?['video/mp4;codecs=avc1.42E028','video/mp4','video/webm;codecs=vp9','video/webm'].filter(m=>MediaRecorder.isTypeSupported(m)):[];
+export async function record(cv,frame,ms,hold,name){
+  const film=mime=>new Promise(ok=>{let rec;try{rec=new MediaRecorder(cv.captureStream(30),{mimeType:mime,videoBitsPerSecond:9e6})}catch(e){return ok(null)}const ch=[];rec.ondataavailable=e=>e.data.size&&ch.push(e.data);rec.onerror=()=>ok(null);rec.onstop=()=>ok(ch.length?new Blob(ch,{type:mime.split(';')[0]}):null);frame(0);rec.start();const s=performance.now(),go=now=>{frame(Math.min(1,Math.max(0,(now-s)/ms)));if(now-s<ms+hold)requestAnimationFrame(go);else if(rec.state!=='inactive')rec.stop()};requestAnimationFrame(go)});
+  for(const m of mimes(cv)){const f=await film(m);if(f&&f.size>1500){save(f,name+(m.includes('mp4')?'.mp4':'.webm'));return true}} return false;
+}
+export const digits=s=>String(s).replace(/[٠-٩]/g,d=>d.charCodeAt(0)-1632).replace(/[۰-۹]/g,d=>d.charCodeAt(0)-1776).replace(/٫/g,'.');
+export const debounce=(f,ms=180)=>{let t;return(...a)=>{clearTimeout(t);t=setTimeout(f,ms,...a)}};
+export const radios=(name,list,on=0,k=name.replace(/\W/g,'')||'g')=>`<div class="seg" role="radiogroup" aria-label="${esc(name)}">${list.map(([v,l],i)=>`<label><input type="radio" name="${k}${list[0][0]}" value="${v}"${i===on?' checked':''}><span>${esc(l)}</span></label>`).join('')}</div>`;
+export const val=(r,first)=>$(`input[type=radio][name$="${first}"]:checked`,r)?.value;
+
 /* any text in any script -> outlines: the browser shapes the letters, marching squares follow their edge */
 const SEG={8:['L','T'],4:['T','R'],2:['R','B'],1:['B','L'],12:['L','R'],6:['T','B'],3:['R','L'],9:['B','T'],14:['L','B'],13:['B','R'],11:['R','T'],7:['T','L'],10:['L','T','R','B'],5:['T','R','B','L']};
 export function trace(text,font,size=260){
@@ -16,7 +27,7 @@ export function trace(text,font,size=260){
   x.font=f; x.fillText(text,l,up);
   return contours(x.getImageData(0,0,W,H).data,W,H);
 }
-function contours(A,W,H){
+export function contours(A,W,H,raw){
   const a=(i,j)=>A[(j*W+i)*4+3], N=W*H, next=new Map, pt=k=>{const v=k>=N,q=v?k-N:k,i=q%W,j=q/W|0,p=a(i,j),r=v?a(i,j+1):a(i+1,j),t=(127.5-p)/(r-p);return v?[i,j+t]:[i+t,j]};
   for(let j=0;j<H-1;j++)for(let i=0;i<W-1;i++){
     const s=(a(i,j)>127?8:0)|(a(i+1,j)>127?4:0)|(a(i+1,j+1)>127?2:0)|(a(i,j+1)>127?1:0),g=SEG[s]; if(!g)continue;
@@ -27,9 +38,9 @@ function contours(A,W,H){
   while(next.size){let k=next.keys().next().value;const p=[];while(next.has(k)){p.push(pt(k));const n=next.get(k);next.delete(k);k=n} if(p.length>6)loops.push(p)}
   const out=loops.map(p=>{const h=p.length>>1,q=[...rdp(p.slice(0,h+1),.16),...rdp([...p.slice(h),p[0]],.16).slice(1,-1)];
     for(const[x,y]of q){x0=Math.min(x0,x);x1=Math.max(x1,x);y0=Math.min(y0,y);y1=Math.max(y1,y)} return q});
-  if(!out.length)return{list:[],d:'',w:1,h:1};
+  if(!out.length)return{list:[],pts:[],d:'',w:1,h:1}; if(raw)x0=y0=0;
   const list=out.map(q=>'M'+q.map(([x,y])=>(x-x0).toFixed(1)+' '+(y-y0).toFixed(1)).join('L')+'Z');
-  return{list,d:list.join(''),w:x1-x0,h:y1-y0};
+  return{list,pts:out,d:list.join(''),w:x1-x0,h:y1-y0};
 }
 function rdp(p,e){ // iterative, long outlines would overflow the stack
   const keep=new Uint8Array(p.length);keep[0]=keep[p.length-1]=1;const st=[[0,p.length-1]];

@@ -11,6 +11,8 @@
   "all": "Tutti gli articoli",
   "by": "Di Wisam Asim",
   "date": "29 dicembre 2026",
+  "date2": "31 dicembre 2026",
+  "copy": "Copia",
   "dl": "Scarica",
   "copied": "Copiato",
   "fields": [
@@ -410,6 +412,420 @@
     ],
     "cal": "Orari di preghiera",
     "no": "Posizione disattivata"
+   }
+  },
+  "tash": {
+   "t": "Togliere i segni vocalici arabi (tashkeel) online",
+   "d": "Incolla un testo arabo e togli il tashkeel con un clic. Copialo, scaricalo o prendi il codice per JavaScript, Python e Google Sheets. Gratis.",
+   "h": "Togli i segni vocalici arabi e rendi il testo facile da cercare",
+   "p": "Incolla il tuo testo arabo nello strumento e vedrai cadere i segni. Copia il testo pulito o scaricalo come file. Se programmi puoi prendere la riga che fa lo stesso lavoro in JavaScript, Python o Google Sheets",
+   "b": "Pulisci il testo",
+   "th": "Togli il tashkeel",
+   "c": [
+    "Piccoli segni si posano sulla parola per mostrare il suono",
+    "Una ricerca semplice vede un'altra parola e non trova nulla",
+    "Togli i segni e le lettere restano come sono",
+    "Ora la stessa ricerca trova la parola"
+   ],
+   "s": [
+    [
+     "Perché la ricerca non vede una parola che è lì",
+     "Ogni segno è un carattere a parte messo dopo la sua lettera",
+     "Quindi una parola con i segni è più lunga della stessa senza",
+     "Una persona le legge allo stesso modo e una ricerca semplice le confronta carattere per carattere"
+    ],
+    [
+     "Fallo nel tuo sito o nella tua app",
+     [
+      "Lascia il testo originale com'è e mostralo alle persone",
+      "Crea una seconda copia senza segni solo per la ricerca",
+      "Pulisci allo stesso modo ciò che scrive il visitatore",
+      "Confronta la copia pulita con la ricerca pulita"
+     ],
+     "Così nessuno perde i segni e tutti trovano il testo"
+    ],
+    [
+     "Lettere che ognuno scrive a modo suo",
+     "Molti scrivono alif senza hamza o chiudono la parola con ha al posto di ta marbuta",
+     "Le quattro opzioni dello strumento uniscono queste forme",
+     "Usale solo per la ricerca perché cambiano l'ortografia"
+    ],
+    [
+     "Quando lasciare i segni",
+     [
+      "Il testo del Corano che le persone leggono",
+      "La poesia e le lezioni per bambini",
+      "Una parola che senza segni cambia significato"
+     ],
+     "Toglili dalla copia per la ricerca e non toccare la pagina"
+    ]
+   ],
+   "q": [
+    [
+     "Le lettere cambiano?",
+     "No. Spariscono solo i segni. Le lettere cambiano solo se scegli una delle opzioni sotto il testo"
+    ],
+    [
+     "Il mio testo viene inviato da qualche parte?",
+     "No. Tutto avviene nel tuo browser e il testo non mi arriva mai"
+    ],
+    [
+     "Posso pulire un file intero?",
+     "Sì. Apri un file TXT, CSV o SRT nello strumento e scarica la copia pulita"
+    ]
+   ],
+   "x": {
+    "in": "Il tuo testo arabo",
+    "out": "Testo pulito",
+    "gone": "segni tolti",
+    "also": "Per la ricerca puoi anche",
+    "opt": [
+     "Togliere l'allungamento ـ",
+     "Cambiare أ إ آ in ا",
+     "Cambiare ى in ي",
+     "Cambiare ة in ه"
+    ],
+    "file": "Oppure apri un file",
+    "hint": "Lascia il testo originale del Corano com'è e usa la copia pulita solo per la ricerca",
+    "code": "Prendi il codice"
+   }
+  },
+  "gpt": {
+   "t": "Come apparire su ChatGPT: file gratis per il tuo sito",
+   "d": "Controlla se il tuo robots.txt blocca la ricerca di ChatGPT. Inserisci i tuoi dati e prendi schema, robots.txt e llms.txt pronti per il tuo sito.",
+   "h": "Come apparire su ChatGPT quando cercano il tuo lavoro",
+   "p": "ChatGPT può citare solo una pagina che riesce ad aprire e capire. Fai entrare il suo robot di ricerca e scrivi con chiarezza chi sei e cosa fai. Compila lo strumento e prendi tre file pronti. Lo aiutano a capirti ma nessuno può prometterti un posto nella risposta",
+   "b": "Crea i miei file",
+   "th": "File che ti presentano all'IA",
+   "c": [
+    "Qualcuno cerca una persona che fa il tuo lavoro",
+    "Il robot arriva sul tuo sito e trova la porta chiusa",
+    "Apri la porta e lascia dietro fatti chiari",
+    "Ora la risposta può nominarti e linkare la tua pagina"
+   ],
+   "s": [
+    [
+     "Comincia dalla porta",
+     "La ricerca di ChatGPT usa un robot chiamato OAI-SearchBot",
+     "Se il tuo file robots.txt lo blocca le tue pagine non compaiono nelle risposte di ricerca",
+     "GPTBot è un altro robot che raccoglie pagine per l'addestramento. Puoi bloccarlo e restare nella ricerca",
+     "OpenAI dice che una modifica al file può richiedere circa un giorno"
+    ],
+    [
+     "Scrivi fatti che una macchina può ripetere",
+     [
+      "Di' chi sei e cosa fai nelle prime due righe",
+      "Nomina la tua città e per chi lavori",
+      "Rispondi a una domanda vera in ogni pagina",
+      "Metti le prove in testo e non solo nelle immagini",
+      "Usa ovunque lo stesso nome e lo stesso mestiere"
+     ]
+    ],
+    [
+     "Cosa fa ogni file",
+     "Il blocco schema dice ai motori che questo nome, questo lavoro e questi account sono di una sola persona",
+     "Il file robots.txt dice chi può entrare",
+     "Il file llms.txt è un breve riassunto che alcuni strumenti leggono. Google dice di non averne bisogno quindi consideralo un extra"
+    ],
+    [
+     "Fai parlare di te altri siti",
+     "La tua pagina è una voce sola",
+     "Completa il profilo LinkedIn e collegalo al sito",
+     "Chiedi a clienti e partner di citarti con un link",
+     "Ho messo gli stessi file su questo sito perché anch'io voglio farmi trovare"
+    ]
+   ],
+   "q": [
+    [
+     "Posso pagare per stare nelle risposte di ChatGPT?",
+     "Gli annunci sono separati dalle risposte. Fai entrare il robot di ricerca e scrivi pagine utili che altri citano"
+    ],
+    [
+     "Quanto tempo ci vuole?",
+     "Nessuno può darti una data. Apri prima la porta poi fai le tre domande dello strumento una volta al mese e annota cosa cambia"
+    ],
+    [
+     "Mi serve un file llms.txt?",
+     "No. È facoltativo e richiede un minuto. Contano di più le pagine chiare"
+    ]
+   ],
+   "x": {
+    "who": "Per chi è?",
+    "me": "Una persona",
+    "biz": "Un'attività",
+    "name": "Nome",
+    "job": "Cosa fai?",
+    "city": "Città",
+    "url": "Il tuo sito",
+    "about": "Una frase su di te",
+    "links": "I tuoi account, un link per riga",
+    "eg": [
+     "Sara Adam",
+     "Fotografa di matrimoni",
+     "Milano",
+     "Sara fotografa piccoli matrimoni e consegna l'album in due settimane"
+    ],
+    "hint": "Incolla il blocco schema nell'head della home e metti i due file di testo nella cartella principale. Se hai già un robots.txt aggiungi le righe e non sostituirlo",
+    "ask": "Fai queste domande a ChatGPT e guarda se ti conosce",
+    "asks": [
+     "Chi è {n} a {c}?",
+     "Mi serve questo a {c}: {j}. Chi consigli?",
+     "Per cosa è conosciuto il nome {n}? Mostrami le fonti"
+    ],
+    "test": "La tua porta è aperta?",
+    "paste": "Incolla qui il tuo robots.txt. Lo trovi su yoursite.com/robots.txt",
+    "train": "Addestramento IA",
+    "ok": "Può aprire la tua home",
+    "no": "È bloccato"
+   }
+  },
+  "draw": {
+   "t": "Animare logo gratis online: video o SVG animato",
+   "d": "Carica il tuo logo e guardalo disegnarsi linea dopo linea. Scaricalo in video o in SVG animato per il sito. Gratis, senza registrazione e senza filigrana.",
+   "h": "Anima il tuo logo e guardalo disegnarsi da solo",
+   "p": "Carica il logo nello strumento. Un punto di luce segue i bordi e poi arrivano i colori. Scaricalo in video per i tuoi post o in SVG animato per il sito. È gratis, senza filigrana e il logo non lascia il tuo dispositivo",
+   "b": "Anima il mio logo",
+   "th": "Animatore di loghi",
+   "c": [
+    "Lo strumento legge il logo e trova i bordi",
+    "Un punto di luce disegna ogni linea",
+    "I colori entrano al momento giusto",
+    "Poi gira nei video, sul sito e sul telefono"
+   ],
+   "s": [
+    [
+     "Cosa rende buona l'animazione di un logo",
+     [
+      "Resta sotto i tre o quattro secondi",
+      "Muovi una sola idea e lascia fermo il resto",
+      "Finisci sul logo intero e tienilo un secondo",
+      "Provala senza audio perché molti guardano così"
+     ]
+    ],
+    [
+     "Video o SVG animato",
+     "Usa il video per i reel e per l'inizio delle clip",
+     "Usa l'SVG sul sito perché si apre in ogni browser moderno e parte da solo",
+     "Le linee dell'SVG restano nitide e il logo finale è un'immagine trasparente"
+    ],
+    [
+     "Come avere un risultato pulito",
+     [
+      "Parti da un SVG o da un PNG grande",
+      "Scegli un file con sfondo trasparente se ce l'hai",
+      "Evita foto e ombre morbide perché non hanno un bordo chiaro",
+      "Scegli uno sfondo che faccia vedere i colori"
+     ]
+    ],
+    [
+     "Come funziona il trucco nel codice",
+     "Ogni bordo è una linea tratteggiata e il tratto è lungo quanto il bordo",
+     "Sposta il tratto e la linea sparisce. Riportalo e la linea si disegna",
+     "In CSS si chiama stroke-dasharray con stroke-dashoffset",
+     "Quando animo un marchio parto dall'idea che c'è dietro così il movimento ne racconta qualcosa"
+    ]
+   ],
+   "q": [
+    [
+     "Animare il logo è gratis?",
+     "Sì. Senza account e senza filigrana anche per lavori pagati"
+    ],
+    [
+     "Che formato ha il video?",
+     "MP4 se il tuo browser riesce a registrarlo altrimenti WebM"
+    ],
+    [
+     "Posso avere lo sfondo trasparente?",
+     "Il video ha un colore di sfondo. Per averlo trasparente apri l'SVG in un editor e cancella il primo rettangolo"
+    ]
+   ],
+   "x": {
+    "up": "Trascina qui il logo o tocca per sceglierlo",
+    "kinds": "SVG, PNG o JPG",
+    "bad": "Non trovo un logo in questo file. Prova un PNG con sfondo trasparente",
+    "prev": "Il tuo logo che si disegna",
+    "size": "Formato",
+    "bg": "Sfondo",
+    "speed": "Durata",
+    "video": "video",
+    "again": "Ripeti",
+    "wait": "Registrazione...",
+    "novid": "Il tuo browser non registra video. Prendi l'SVG",
+    "hint": "Tieni aperta questa pagina mentre il video si registra"
+   }
+  },
+  "wa": {
+   "t": "Ordini WhatsApp: crea gratis la tua pagina ordini",
+   "d": "Aggiungi prodotti e prezzi e scarica una pagina ordini pronta. Il cliente riempie il carrello e l'ordine arriva su WhatsApp in un solo messaggio.",
+   "h": "Crea una pagina per gli ordini WhatsApp del tuo negozio",
+   "p": "Aggiungi prodotti e prezzi e guarda la pagina sul telefono accanto. Il cliente sceglie e con un tocco si apre WhatsApp con tutto l'ordine scritto. Scarica la pagina in un solo file e mettila su qualsiasi hosting",
+   "b": "Crea la mia pagina",
+   "th": "Pagina ordini WhatsApp",
+   "c": [
+    "Gli ordini arrivano a pezzi e fai sempre le stesse domande",
+    "I tuoi prodotti vanno in una pagina ordinata",
+    "Il cliente riempie il carrello da solo",
+    "Tu ricevi un ordine chiaro"
+   ],
+   "s": [
+    [
+     "Perché gli ordini si perdono in chat",
+     "Il cliente chiede il prezzo poi la taglia poi la consegna",
+     "Ogni domanda è un'occasione per distrarsi e andare via",
+     "Una pagina con foto e prezzi risponde prima"
+    ],
+    [
+     "Metti online la pagina",
+     [
+      "Scarica la pagina dallo strumento",
+      "Caricala sul tuo hosting o su un servizio gratuito come GitHub Pages",
+      "Apri il link sul telefono e mandati un ordine di prova",
+      "Metti il link nella bio di Instagram e nel profilo WhatsApp",
+      "Stampalo come codice QR per il bancone"
+     ]
+    ],
+    [
+     "Piccole cose che portano più ordini",
+     [
+      "Fai tutte le foto con la stessa luce e lo stesso sfondo",
+      "Scrivi il prezzo in modo chiaro",
+      "Metti per primo il più venduto",
+      "Usa nomi brevi"
+     ],
+     "Gestisco Wamory, un negozio online per mamme e bambini. Foto chiare con prezzi chiari sono la prima cosa che controllo"
+    ],
+    [
+     "Quando serve un negozio completo",
+     "Questa pagina non ha pagamenti e non conta le scorte",
+     "Va bene per una cucina di casa, un piccolo negozio o un'idea nuova",
+     "Quando non riesci più a seguire gli ordini a mano passa a un negozio completo"
+    ]
+   ],
+   "q": [
+    [
+     "Mi serve WhatsApp Business?",
+     "No. Funziona con qualsiasi numero WhatsApp"
+    ],
+    [
+     "L'ordine arriva da solo?",
+     "Il cliente preme invia su WhatsApp. Il messaggio è già scritto"
+    ],
+    [
+     "Posso cambiare i prezzi dopo?",
+     "Il file non torna nello strumento. Conserva le foto e rifai la pagina oppure modifica il testo nel file"
+    ]
+   ],
+   "x": {
+    "shop": "Nome del negozio",
+    "demo": "Angolo Piccolo",
+    "phone": "Numero WhatsApp con prefisso del paese",
+    "cur": "Valuta",
+    "color": "Colore",
+    "items": [
+     "Torta al miele",
+     "Biscotti ai datteri",
+     "Box caffè"
+    ],
+    "add": "Aggiungi prodotto",
+    "photo": "Foto",
+    "item": "Nome del prodotto",
+    "price": "Prezzo",
+    "del": "Togli",
+    "get": "Scarica la mia pagina",
+    "qr": "Crea il suo codice QR",
+    "prev": "Anteprima della pagina",
+    "hint": "La pagina è pronta. Mandati un ordine di prova prima di condividerla",
+    "need": "Scrivi il numero WhatsApp con il prefisso del paese per scaricare la pagina",
+    "hi": "Ciao, vorrei ordinare:",
+    "tot": "Totale",
+    "note": "Il tuo nome e indirizzo",
+    "send": "Invia su WhatsApp"
+   }
+  },
+  "qibla": {
+   "t": "Bussola qibla online: trovala anche con il sole",
+   "d": "Trova la qibla dalla tua città con una bussola online e controllala con il sole. Vedi l'angolo e la distanza dalla Mecca. Gratis e senza app.",
+   "h": "Bussola qibla online e come controllarla con il sole",
+   "p": "Scegli la città o usa la tua posizione e lo strumento mostra la direzione della Kaaba. Sul telefono la bussola gira con te. Se si confonde cerca il sole e gira dei gradi che ti dice lo strumento",
+   "b": "Trova la qibla",
+   "th": "Bussola qibla",
+   "c": [
+    "La qibla è la via più corta per la Mecca sul globo",
+    "Metallo e magneti confondono la bussola del telefono",
+    "Il sole è sempre al suo posto quindi misura da lì",
+    "Gira finché la freccia incontra la Kaaba"
+   ],
+   "s": [
+    [
+     "Perché la bussola del telefono sbaglia",
+     "Il telefono sente il campo magnetico che ha intorno",
+     "Una cover magnetica, un'auto o un tavolo di metallo possono spostare l'ago",
+     "Allontanati dal metallo, muovi piano il telefono disegnando un otto e riprova"
+    ],
+    [
+     "Il nord magnetico non è il nord vero",
+     "La bussola indica il nord magnetico e le mappe usano il nord vero",
+     "In alcune città la differenza è piccola e in altre supera i dieci gradi",
+     "Lo strumento la calcola per il tuo luogo e corregge la bussola"
+    ],
+    [
+     "Controlla con il sole",
+     [
+      "Apri lo strumento quando il sole si vede e non è troppo alto",
+      "Mettiti di fronte al sole senza guardarlo direttamente",
+      "Gira a destra o a sinistra dei gradi indicati",
+      "Scegli un punto sul muro e ricordalo"
+     ],
+     "Funziona anche al computer perché non serve la bussola"
+    ],
+    [
+     "I giorni in cui il sole indica la qibla",
+     "Intorno al 27 e 28 maggio e al 15 e 16 luglio il sole è quasi a picco sulla Kaaba",
+     "Succede alle 12:18 a maggio e alle 12:27 a luglio, ora della Mecca",
+     "Se in quel momento vedi il sole la sua direzione è la qibla"
+    ]
+   ],
+   "q": [
+    [
+     "Perché la bussola non si muove sul computer?",
+     "Quasi tutti i computer non hanno una bussola. Usa il sole o apri la pagina sul telefono"
+    ],
+    [
+     "Perché in Nord America la qibla è verso nord est?",
+     "La Terra è rotonda e la via più corta da lì alla Mecca passa per il nord"
+    ],
+    [
+     "Salvi la mia posizione?",
+     "No. L'angolo si calcola sul tuo dispositivo e non mi arriva nulla"
+    ]
+   ],
+   "x": {
+    "city": "Città",
+    "mine": "Usa la mia posizione",
+    "north": "dal nord vero",
+    "far": "fino alla Kaaba",
+    "start": "Avvia la bussola",
+    "flat": "Tieni il telefono piatto e lontano dal metallo",
+    "pic": "Salva come immagine",
+    "hint": "L'angolo è preciso per il luogo scelto. La bussola del telefono può sbagliare di alcuni gradi quindi controllala con il sole o con la tua moschea",
+    "nesw": [
+     "N",
+     "E",
+     "S",
+     "O"
+    ],
+    "sunR": "Mettiti di fronte al sole e gira di {n}° a destra",
+    "sunL": "Mettiti di fronte al sole e gira di {n}° a sinistra",
+    "sun0": "Mettiti di fronte al sole adesso. La qibla è proprio lì",
+    "dark": "Ora il sole è tramontato o troppo alto. Torna quando sarà più basso",
+    "yes": "Questa è la qibla",
+    "right": "Gira di {n}° a destra",
+    "left": "Gira di {n}° a sinistra",
+    "deny": "Consenti l'accesso al movimento per usare la bussola",
+    "none": "Questo dispositivo non ha una bussola. Usa il sole o apri la pagina sul telefono",
+    "no": "Posizione disattivata",
+    "here": "La mia posizione",
+    "title": "Qibla da {c}"
    }
   }
  }
