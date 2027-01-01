@@ -25,7 +25,7 @@ function splitHeads(){
 /* statement is split into words, never letters, so Arabic stays joined */
 function splitWords(){const s=$('#stmt'); [...s.children].forEach(l=>{l.innerHTML=l.textContent.trim().split(/\s+/).map(w=>`<span class="w">${w}</span>`).join(' ');});}
 
-async function getLang(l){ if(!(l in DICT)) DICT[l]=await (l===LG&&window.LP||fetch(BASE+'i18n/'+l+'.json?w1230a').then(r=>r.json())); if(!DICT[l]&&l!=='en'){delete DICT[l]; throw 0;} return DICT[l]; }
+async function getLang(l){ if(!(l in DICT)) DICT[l]=await (l===LG&&window.LP||fetch(BASE+'i18n/'+l+'.json?w0101a').then(r=>r.json())); if(!DICT[l]&&l!=='en'){delete DICT[l]; throw 0;} return DICT[l]; }
 
 function setLang(lang,dict){
   const ar=lang==='ar'; T=dict;
@@ -49,7 +49,7 @@ function onScroll(){
   scene(); if(near($('#path')))history_(); craft();
   const c=$('#pend').getBoundingClientRect();
   const v=$('#services').getBoundingClientRect();
-  $('#fab').classList.toggle('show',scrollY>innerHeight*.8 && c.top>innerHeight*.6 && ![$('#sum').classList.contains('has')?v:{},build.getBoundingClientRect(),$('#map').getBoundingClientRect()].some(r=>r.top<innerHeight*.6&&r.bottom>innerHeight*.6));
+  $('#fab').classList.toggle('show',scrollY>innerHeight*.8 && c.top>innerHeight*.6 && ![$('#sum').classList.contains('has')?v:{},build.getBoundingClientRect()].some(r=>r.top<innerHeight*.6&&r.bottom>innerHeight*.6));
   if(!reduce){ if(!mqAnim) mqAnim=$('#mq').getAnimations()[0]; if(mqAnim){ const v=Math.abs(scrollY-lastY); mqAnim.playbackRate=Math.min(6,1+v*.08); } }
   lastY=scrollY;
 }
@@ -108,7 +108,7 @@ let studio;
   const start=()=>{ if(on&&w){cancelAnimationFrame(id); last=performance.now(); todo=2; id=requestAnimationFrame(frame);} };
   new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting; if(!on)document.body.classList.remove('in-world'); start();}).observe(pin); addEventListener('resize',()=>{if(w)fit();}); cv.addEventListener('webglcontextlost',fail);
   /* its code waits in the background once the page is open, and the studio is built two screens before it is reached */
-  let went; const lib=()=>import(new URL(BASE+'brand.js?w1230a',document.baseURI).href), begin=()=>{ if(went)return; went=1; near2.disconnect();
+  let went; const lib=()=>import(new URL(BASE+'brand.js?w0101a',document.baseURI).href), begin=()=>{ if(went)return; went=1; near2.disconnect();
     lib().then(async x=>{ m=x; await document.fonts.load('900 expanded 40px Archivo').catch(()=>{}); const b=await x.brand(cv,{phone,latin:'Archivo,sans-serif',arabic:'Alexandria,"Segoe UI",Tahoma,sans-serif'}); w=b; await again(); fit(); build.classList.add('ready'); start(); }).catch(fail); }, near2=new IntersectionObserver(e=>{ if(e.some(x=>x.isIntersecting)) begin(); },{rootMargin:'200% 0px'});
   near2.observe(build); if(!navigator.connection?.saveData) addEventListener('load',()=>setTimeout(()=>lib().catch(()=>{}),3500));
 }
@@ -380,7 +380,7 @@ langs.addEventListener('click',e=>{const a=e.target.closest('a'); if(a){e.preven
   const start=()=>{ if(on&&w){cancelAnimationFrame(id); last=performance.now(); id=requestAnimationFrame(frame);} };
   new IntersectionObserver(e=>{on=e[e.length-1].isIntersecting; if(!on)document.body.classList.remove('in-world'); start();}).observe(pin); addEventListener('resize',()=>{if(w)fit();}); cv.addEventListener('webglcontextlost',fail);
   new IntersectionObserver((e,o)=>{ if(!e.some(x=>x.isIntersecting))return; o.disconnect();
-    const src=new URL(BASE+'world.js?w1230a',document.baseURI).href;
+    const src=new URL(BASE+'world.js?w0101a',document.baseURI).href;
     import(src).then(async m=>{ const x=await m.world(cv,{phone}); fly=m.flight; w=x; fit(); w.draw({...fly(0),p:0,t:0,scale,fade:0}); /* the slow first frame, before anyone looks */ if(flat)still(); start(); const s=await fetch(src).then(r=>r.text()); $('#worldKB').textContent=Math.round(new Blob([s]).size/1024)+' KB'; idle(()=>{code.innerHTML=paint(s.slice(0,15000));}); }).catch(fail);
   },{rootMargin:'250% 0px'}).observe(sec);
 }
@@ -409,58 +409,7 @@ const lay=()=>$$('.cv').forEach(e=>e.classList.remove('cv')); /* the word Articl
   ads.forEach((b,i)=>b.addEventListener('click',()=>{ if(!reduce&&b.getAttribute('aria-pressed')==='true')drop(i,16); }));
   new ResizeObserver(size).observe(box); if(!reduce) whileSeen(box,step,draw);
 }
-/* six doors: the lime shape follows the scroll, the pointer or a finger, and opens the section it stands on */
-{ const map=$('#map'), blob=$('#blob'), svg=blob.firstElementChild, line=$('#blobP'), rows=$$('.map-l a'), gate=$('#gate'), crumb=$('#crumb'), head=$('header.nav'), spots=rows.map(a=>$(a.hash)), n=240;
-  const D=['M100 38H170Q184 38 184 52V148Q184 162 170 162H30Q16 162 16 148V52Q16 38 30 38Z','M100 14H116Q124 14 124 22V140L100 186L76 140V22Q76 14 84 14Z','M100 22H134Q140 22 140 28V100H174Q180 100 180 106V172Q180 178 174 178H26Q20 178 20 172V106Q20 100 26 100H60V28Q60 22 66 22Z','M100 16A84 84 0 0 1 100 184A84 84 0 0 1 100 16Z','M100 14H136L172 50V172Q172 186 158 186H42Q28 186 28 172V28Q28 14 42 14Z','M100 66A62 62 0 0 1 100 190A62 62 0 0 1 100 66Z'];
-  const bg=['#0b5a52','#a8330f','#4d2cf0','#7a1546','#0a4a9e','#14352b'], flood=map.querySelector('.flood'), ex=[...svg.querySelectorAll('use')], made=[];
-  /* outline to n even points, worked out once per shape when it is first needed */
-  const P=k=>made[k]??=(()=>{ const q=[], c=k===1?Math.cos(.6109):1, z=k===1?Math.sin(.6109):0; let x=0,y=0,m;
-    if(m=/^M100 (\d+)A(\d+)/.exec(D[k])) for(let i=0;i<=n;i++) q.push([100+m[2]*Math.sin(i/n*6.2832),+m[1]+ +m[2]-m[2]*Math.cos(i/n*6.2832)]);
-    else { for(const [,t,v] of D[k].matchAll(/([MHVLQ])([^MHVLQZ]*)/g)){ const p=v.trim().split(/[ ,]+/).map(Number); if(t==='Q'){ for(let i=1;i<=6;i++){const u=i/6, w=1-u; q.push([w*w*x+2*w*u*p[0]+u*u*p[2],w*w*y+2*w*u*p[1]+u*u*p[3]]);} [,,x,y]=p; } else { if(t==='H')x=p[0]; else if(t==='V')y=p[0]; else [x,y]=p; q.push([x,y]); } } q.push(q[0]); }
-    const S=[0]; for(let i=1;i<q.length;i++) S[i]=S[i-1]+Math.hypot(q[i][0]-q[i-1][0],q[i][1]-q[i-1][1]);
-    return Array.from({length:n},(_,i)=>{ const s=S.at(-1)*i/n; let e=1; while(S[e]<s)e++; const u=(s-S[e-1])/(S[e]-S[e-1]||1), X=q[e-1][0]+(q[e][0]-q[e-1][0])*u-100, Y=q[e-1][1]+(q[e][1]-q[e-1][1])*u-100; return [100+X*c-Y*z,100+X*z+Y*c]; }); })();
-  let now=null, cur=0, raf=0, held=null, still=-99, busy=false;
-  const wire=q=>'M'+q.map(p=>p[0].toFixed(1)+' '+p[1].toFixed(1)).join('L')+'Z', draw=()=>line.setAttribute('d',wire(now));
-  /* depth: nine darker copies behind the shape, leaning away from the pointer, the finger or the scroll */
-  let lean=[1.1,1.5], aim=[1.1,1.5], tid=0; const tilt=()=>{ tid=0; lean=lean.map((v,i)=>v+(aim[i]-v)*.14); ex.forEach((u,i)=>u.setAttribute('transform',`translate(${(lean[0]*(9-i)).toFixed(2)} ${(lean[1]*(9-i)).toFixed(2)})`)); if(Math.hypot(aim[0]-lean[0],aim[1]-lean[1])>.02)tid=requestAnimationFrame(tilt); };
-  const leanTo=(x,y)=>{ if(reduce)return; aim=[Math.max(-2.4,Math.min(2.4,x)),Math.max(-2.4,Math.min(2.4,y))]; if(!tid)tid=requestAnimationFrame(tilt); };
-  const wash=i=>{ if(reduce||!flood.animate){map.style.background=bg[i];return;} flood.getAnimations().forEach(a=>{a.onfinish=null;a.cancel();}); if(flood.dataset.c)map.style.background=flood.dataset.c; flood.dataset.c=flood.style.background=bg[i]; flood.style.visibility='visible';
-    const m=map.getBoundingClientRect(), b=blob.getBoundingClientRect(), x=b.left+b.width/2-m.left, y=mid(i)+blob.parentElement.getBoundingClientRect().top-m.top, R=Math.hypot(Math.max(x,m.width-x),Math.max(y,m.height-y));
-    flood.animate([{clipPath:`circle(0px at ${x}px ${y}px)`},{clipPath:`circle(${R}px at ${x}px ${y}px)`}],{duration:620,easing:'cubic-bezier(.3,0,.2,1)'}).onfinish=()=>{map.style.background=bg[i]; flood.style.visibility='';}; };
-  const burst=()=>{ if(reduce||!blob.animate||blob.classList.contains('rest'))return; for(let k=0;k<12;k++){ const e=document.createElement('i'), a=k/12*6.283+Math.random()*.5, r=blob.offsetWidth*(.62+Math.random()*.4); e.className='bit'; blob.append(e); e.animate([{transform:'scale(1)',opacity:1},{transform:`translate(${Math.cos(a)*r}px,${Math.sin(a)*r}px) rotate(${200*Math.random()}deg) scale(0)`,opacity:1}],{duration:650+Math.random()*250,easing:'cubic-bezier(.1,.7,.3,1)',fill:'both'}).onfinish=()=>e.remove(); } };
-  const mid=i=>{const r=rows[i].getBoundingClientRect(); return r.top+r.height/2-blob.parentElement.getBoundingClientRect().top;};
-  const sit=()=>{ if(!held){ blob.style.setProperty('--x','0px'); blob.style.setProperty('--y',mid(cur)+'px'); } };
-  const pick=i=>{ if(i===cur)return; cur=i; rows.forEach((a,k)=>a.classList.toggle('on',k===i)); svg.setAttribute('class','s'+i); sit(); wash(i); burst(); cancelAnimationFrame(raf);
-    if(reduce){now=P(i);draw();return;} const from=now||P(0), to=P(i), t0=performance.now();
-    const step=t=>{const q=Math.min(1,Math.max(0,(t-t0)/480)), e=1+2.2*(q-1)**3+1.2*(q-1)**2; now=q<1?to.map((p,k)=>[from[k][0]+(p[0]-from[k][0])*e,from[k][1]+(p[1]-from[k][1])*e]):to; draw(); if(q<1)raf=requestAnimationFrame(step);}; raf=requestAnimationFrame(step); };
-  const under=y=>{let b=0,m=1e9; rows.forEach((a,i)=>{const r=a.getBoundingClientRect(), d=Math.abs(r.top+r.height/2-y); if(d<m){m=d;b=i;}}); return b;};
-  const land=el=>{ lay(); if(el.id==='articles')openArts(); el.scrollIntoView({behavior:'instant'}); };
-  const go=async(el,x,y,name,k=cur)=>{ if(busy)return; const end=()=>{el.tabIndex=-1; el.style.outline='none'; el.focus({preventScroll:true});};
-    if(reduce||!gate.animate){land(el);end();return;} busy=true; const b=gate.querySelector('b'), g=gate.querySelector('svg'), R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y)), o={fill:'both',easing:'cubic-bezier(.6,0,.2,1)'}; b.textContent=name; g.firstChild.setAttribute('d',wire(P(k))); gate.style.visibility='visible';
-    try{ b.animate([{opacity:0,transform:'translateY(40px)'},{opacity:1,transform:'none'}],{duration:240,delay:120,fill:'both',easing:'ease-out'}); g.animate([{transform:'scale(.2) rotate(-35deg)',opacity:0},{transform:'none',opacity:1}],{duration:380,delay:60,fill:'both',easing:'cubic-bezier(.2,1.5,.4,1)'});
-      await gate.animate([{clipPath:`circle(30px at ${x}px ${y}px)`},{clipPath:`circle(${R}px at ${x}px ${y}px)`}],{...o,duration:380}).finished;
-      land(el); await new Promise(r=>setTimeout(r,120)); el.scrollIntoView({behavior:'instant'}); const y1=scrollY;
-      await gate.animate([{clipPath:'inset(0 0 0 0)'},{clipPath:'inset(0 0 100% 0)'}],{...o,duration:380}).finished;
-      if(scrollY===y1) el.scrollIntoView({behavior:'instant'}); /* a section above may still have settled */
-    } finally { gate.style.visibility=''; gate.getAnimations({subtree:true}).forEach(a=>a.cancel()); busy=false; end(); follow(); } };
-  const open=(i,x,y)=>go(spots[i],x,y,rows[i].firstChild.textContent);
-  const plain=e=>e.button||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey;
-  rows.forEach((a,i)=>{ a.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse'&&!held)pick(i);}); a.addEventListener('focus',()=>pick(i));
-    a.addEventListener('click',e=>{ if(plain(e))return; e.preventDefault(); pick(i); const r=blob.getBoundingClientRect(), k=e.detail>0; open(i,k?e.clientX:r.left+r.width/2,k?e.clientY:r.top+r.height/2); }); });
-  $('.map-all').addEventListener('click',e=>{ if(plain(e))return; e.preventDefault(); spots[0].scrollIntoView({behavior:reduce?'instant':'smooth'}); });
-  crumb.addEventListener('click',e=>{ if(plain(e))return; e.preventDefault(); const i=+crumb.dataset.i; go(map,e.clientX||60,e.clientY||40,$('#mapH').textContent).then(()=>{pick(i);still=scrollY;}); });
-  blob.addEventListener('pointerdown',e=>{ if(e.button||busy)return; e.preventDefault(); blob.setPointerCapture(e.pointerId); held={x:e.clientX,y:e.clientY,y0:mid(cur),far:0}; blob.classList.add('drag'); });
-  blob.addEventListener('pointermove',e=>{ if(!held)return; const x=e.clientX-held.x, y=e.clientY-held.y; held.far=Math.max(held.far,Math.hypot(x,y)); blob.style.setProperty('--x',x+'px'); blob.style.setProperty('--y',held.y0+y+'px'); leanTo((held.lx??e.clientX)*.3-e.clientX*.3,(held.ly??e.clientY)*.3-e.clientY*.3); held.lx=e.clientX; held.ly=e.clientY; pick(under(e.clientY)); });
-  const drop=e=>{ if(!held)return; const far=held.far; held=null; leanTo(1.1,1.5); blob.classList.remove('drag'); still=scrollY; const a=rows[0].getBoundingClientRect().top-30, z=rows[5].getBoundingClientRect().bottom+30;
-    if(e.type==='pointerup'&&(far<8||e.clientY>a&&e.clientY<z)) open(cur,e.clientX,e.clientY).then(sit); else sit(); };
-  blob.addEventListener('pointerup',drop); blob.addEventListener('pointercancel',drop);
-  let py=scrollY; const follow=()=>{ const v=scrollY-py; py=scrollY; const r=map.getBoundingClientRect(), h=innerHeight;
-    if(!held&&!busy&&r.top<h&&r.bottom>0&&Math.abs(scrollY-still)>40&&!(fine&&map.matches(':hover'))) pick(Math.min(5,Math.max(0,Math.floor((h*.42-r.top)/(h*.84)*6))));
-    let k=-1; if(!fine&&!held&&r.top<h&&r.bottom>0)leanTo(1.1-r.top/h*2,1.5-v*.05); spots.forEach((s,i)=>{if(s.getBoundingClientRect().top<h*.35)k=i;}); head.classList.toggle('solid',r.top<40&&r.bottom>40); const on=k>-1&&r.bottom<h*.4; crumb.classList.toggle('show',on); crumb.tabIndex=on?0:-1; if(on&&+crumb.dataset.i!==k||on&&!crumb.dataset.i){ crumb.dataset.i=k; } if(on) { const w=rows[k].firstChild.textContent; if(crumb.lastChild.textContent!==w)crumb.lastChild.textContent=w; } };
-  addEventListener('scroll',follow,{passive:true}); new ResizeObserver(sit).observe(map);
-  new IntersectionObserver(e=>blob.classList.toggle('rest',!e[e.length-1].isIntersecting)).observe(map);
-  if(fine) map.addEventListener('pointermove',e=>{const r=blob.getBoundingClientRect(); leanTo((r.left+r.width/2-e.clientX)/innerWidth*4,(r.top+r.height/2-e.clientY)/innerHeight*4+.4);});
-
-}
+/* phone menu: a pressed link closes it */
+$('#menu').addEventListener('click',e=>{ if(e.target.closest('a')&&e.currentTarget.matches(':popover-open'))e.currentTarget.hidePopover(); });
 /* second visit opens from this device, even without a connection */
 if('serviceWorker' in navigator&&location.protocol==='https:') addEventListener('load',()=>navigator.serviceWorker.register(BASE+'sw.js').catch(()=>{})); document.fonts?.addEventListener('loadingdone',fresh);
