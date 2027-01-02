@@ -35,7 +35,8 @@
   "tl": "Tools",
   "tlU": "Use it",
   "tlA": "Read the article",
-  "tlS": "I made more than 52 free tools, used now by thousands of people around the world"
+  "tlS": "I made more than 52 free tools, used now by thousands of people around the world",
+  "date3": "2 January 2027"
  },
  "a": {
   "fix": {
@@ -831,6 +832,513 @@
     "no": "Location is off",
     "here": "My location",
     "title": "Qibla from {c}"
+   }
+  },
+  "cost": {
+   "t": "Product Cost Calculator: Price and Profit per Order",
+   "d": "Enter what you pay for the product, packaging, delivery and ads. See your real profit on every order and the lowest safe price. Free with an Excel file.",
+   "h": "What does your product really cost you?",
+   "p": "You sell a lot and the money still disappears. Put your numbers in the tool below and move the price. You will see where every part of it goes and how much is left for you",
+   "b": "Calculate my profit",
+   "th": "Product cost calculator",
+   "c": [
+    "The price looks like a good profit",
+    "Small costs take a bite each",
+    "Move the price until something is left for you",
+    "Now every order adds to your pocket"
+   ],
+   "s": [
+    [
+     "Costs that people forget",
+     "The purchase price is only the first line. The rest hides in small payments you make every day",
+     [
+      "The box, the tape and the thank you card",
+      "The ad that brought the buyer",
+      "The fee of the payment company",
+      "The order that came back after you paid for delivery"
+     ]
+    ],
+    [
+     "How to read the result",
+     "The lowest price is the point where you earn nothing and lose nothing. Any discount below it comes out of your own pocket",
+     "The price for your margin is the one that leaves you the profit you chose after all the costs"
+    ],
+    [
+     "Earn more from the same order",
+     [
+      "Offer a second product that fits in the same box",
+      "Put a minimum on free delivery",
+      "Confirm the order by message before you ship it",
+      "Ask two packaging suppliers for a price every few months"
+     ],
+     "I run Wamory, an online store for mothers and babies. I look at the profit of one order before I look at the number of orders"
+    ]
+   ],
+   "q": [
+    [
+     "What is a good profit margin?",
+     "It changes from one product to another. Start from the margin that covers your fixed costs and leaves you a salary. Then compare it with the prices in your market"
+    ],
+    [
+     "Do I count my own time?",
+     "Yes. Add a monthly amount for yourself to the fixed costs. A business that only works when you are free of charge is not making a profit yet"
+    ],
+    [
+     "Do my numbers go anywhere?",
+     "No. The calculation happens inside your browser and nothing is sent"
+    ]
+   ],
+   "x": {
+    "cur": "Currency",
+    "f": [
+     "Buying price of one piece",
+     "Packaging",
+     "Delivery you pay",
+     "Ads per order",
+     "Payment fee %",
+     "Returned orders %",
+     "Fixed costs per month",
+     "Orders per month"
+    ],
+    "price": "Selling price",
+    "want": "Profit margin I want",
+    "out": [
+     "Profit per order",
+     "Lowest price without a loss",
+     "Price for your margin",
+     "Profit per month"
+    ],
+    "part": [
+     "Product",
+     "Packaging",
+     "Delivery",
+     "Ads",
+     "Payment fee",
+     "Returns",
+     "Fixed costs",
+     "Your profit"
+    ],
+    "lose": "You lose money on every order at this price",
+    "thin": "You earn a little but less than the margin you want",
+    "win": "This price reaches the margin you want",
+    "hint": "A returned order is counted with delivery both ways and the product goes back on the shelf. Taxes are not included. The Excel file keeps the formulas so you can change the numbers later"
+   }
+  },
+  "ads": {
+   "t": "Ad Clicks but No Sales? Find the Leak in Minutes",
+   "d": "People click your ad and nobody buys? Enter eight numbers from your ad account and see exactly where buyers leave, with three steps to fix it. Free tool.",
+   "h": "Your ad gets clicks and no sales. Where is the problem?",
+   "p": "The ad is not always to blame. Put your numbers in the tool below and watch people move from the ad to the order. The place where they leave turns red and you get three steps to fix it",
+   "b": "Diagnose my ads",
+   "th": "Ad doctor",
+   "c": [
+    "The clicks arrive and the cart stays empty",
+    "People leave at one place more than the others",
+    "Find that place before you change anything",
+    "Close it and the same clicks bring orders"
+   ],
+   "s": [
+    [
+     "Four places where buyers leave",
+     [
+      "At the ad. They see it and do not feel it is for them",
+      "On the way. The page is slow and they close it before it opens",
+      "On the page. The price or the photos or the trust is missing",
+      "At the payment. Delivery costs surprise them or the form is long"
+     ]
+    ],
+    [
+     "Check these before you raise the budget",
+     "A bigger budget sends more people to the same leak",
+     [
+      "Open the ad on your own phone using mobile data and count the seconds",
+      "Buy from yourself until the last step",
+      "Make sure the page repeats the promise of the ad"
+     ]
+    ],
+    [
+     "When to wait",
+     "A few dozen clicks do not prove anything. Wait for at least a hundred clicks before you judge",
+     "Change one thing at a time. If you change the ad and the page together you will not know which one worked"
+    ]
+   ],
+   "q": [
+    [
+     "How many clicks do I need for one sale?",
+     "It depends on the price and the product. If two out of a hundred visitors buy you need about fifty visits for one order. Use your own numbers as soon as you have them"
+    ],
+    [
+     "Why are there more clicks than visits?",
+     "Some people close the page before it loads and some tap by mistake. A large gap usually means a slow page or a tracking code that is not working"
+    ],
+    [
+     "Should I stop the ad?",
+     "Stop it if each order costs more than it earns you and the numbers are large enough. Fix the leak first and then run it again with a small budget"
+    ]
+   ],
+   "x": {
+    "cur": "Currency",
+    "f": [
+     "Ad spend",
+     "Times the ad was shown",
+     "Link clicks",
+     "Page visits",
+     "Added to cart",
+     "Orders",
+     "Average order value",
+     "Profit margin before ads %"
+    ],
+    "step": [
+     "Click the ad",
+     "Open the page",
+     "Add to cart",
+     "Complete the order"
+    ],
+    "each": "Cost of one order",
+    "max": "The most you can pay for an order",
+    "rx": "Prescription",
+    "pic": "Download the prescription",
+    "hint": "The limits the tool compares with are rough and differ between markets. Your own past numbers are always a better guide",
+    "r": {
+     "few": [
+      "It is too early to judge",
+      [
+       "Leave the ad running until it gets a hundred clicks",
+       "Do not change the audience or the picture now",
+       "Check that your tracking records a test order"
+      ]
+     ],
+     "ad": [
+      "The problem is in the ad itself",
+      [
+       "Show the product in use in the first second",
+       "Write one clear benefit in place of a list",
+       "Try three different pictures with the same text"
+      ]
+     ],
+     "load": [
+      "People click and the page does not open",
+      [
+       "Make the images on the page smaller",
+       "Remove popups and extra tools that slow it down",
+       "Check that the link and the tracking code work"
+      ]
+     ],
+     "page": [
+      "People visit and nothing makes them buy",
+      [
+       "Put the price and the delivery time near the top",
+       "Add real photos and reviews from real customers",
+       "Repeat the offer of the ad in the first line of the page"
+      ]
+     ],
+     "pay": [
+      "They fill the cart and leave before paying",
+      [
+       "Show the delivery cost before the last step",
+       "Ask only for the name, the phone and the address",
+       "Add the payment method your customers are used to"
+      ]
+     ],
+     "math": [
+      "The path is fine and the order costs too much",
+      [
+       "Raise the order value with a bundle or a second product",
+       "Show the ad again to people who added to cart",
+       "Review your price and your product cost"
+      ]
+     ],
+     "good": [
+      "Your ads are making a profit",
+      [
+       "Raise the budget a little every few days",
+       "Prepare a new picture before people get tired of this one",
+       "Watch the cost of an order and not only the number of clicks"
+      ]
+     ]
+    }
+   }
+  },
+  "app": {
+   "t": "Turn a Website Into an App Free: Icon and Files Ready",
+   "d": "Upload your logo and see your website as an app on a phone. Download the icons, manifest and offline page ready to use. No sign up and no code to write.",
+   "h": "Turn your website into an app on the phone",
+   "p": "Upload your logo and watch your site open from its own icon on the phone below. Then download the files and put them on your website. Your visitors can add it to their home screen without a store",
+   "b": "See my app",
+   "th": "Website to app maker",
+   "c": [
+    "Your site lives behind an address people forget",
+    "Three small files give it an icon",
+    "It opens full screen like any app",
+    "And it still answers when the internet is gone"
+   ],
+   "s": [
+    [
+     "Three roads to an app",
+     [
+      "A web app. Your site with an icon and a full screen. Free and fast and this is what the tool makes for you",
+      "A store app that opens your site. The same site inside Google Play",
+      "A native app. Built from the beginning for the phone and it costs the most time"
+     ]
+    ],
+    [
+     "Put the files on your website",
+     [
+      "Unzip the file and upload everything to the main folder of your site",
+      "Copy the lines from head.html into the head of every page",
+      "Open your site on a phone using HTTPS",
+      "Choose Add to Home Screen from the browser menu"
+     ],
+     "If your site is on a ready made platform check first that it lets you upload files to the main folder"
+    ],
+    [
+     "What Google Play asks for",
+     "A new personal developer account needs a closed test with at least 12 testers for 14 days in a row before the app can be published",
+     "Ask a few extra people to join because the count drops when someone leaves"
+    ]
+   ],
+   "q": [
+    [
+     "Does it work on iPhone?",
+     "Yes. The visitor opens the site in Safari and chooses Add to Home Screen from the share menu. Some features are fewer than on Android"
+    ],
+    [
+     "Do I get an APK file?",
+     "No. The tool makes the files of a web app. To get a store file you can pass your finished site to a free tool like Bubblewrap from Google"
+    ],
+    [
+     "Will the app update by itself?",
+     "Yes. It opens your real site so any change you publish appears in it"
+    ]
+   ],
+   "x": {
+    "name": "App name",
+    "demo": "Little Corner",
+    "logo": "Upload your logo",
+    "bad": "This picture did not open. Try a PNG or JPG file",
+    "color": "Colour",
+    "ask": "Which road suits you?",
+    "qs": [
+     "Visitors come back every week",
+     "They need it without internet",
+     "It must be in Google Play",
+     "It needs Bluetooth or location in the background"
+    ],
+    "tap": "Open the app",
+    "hint": "The offline page appears when there is no connection. To make your full pages work offline each one has to be saved in the service worker",
+    "off": [
+     "You are offline",
+     "Check your connection and try again",
+     "Try again"
+    ],
+    "how": [
+     "Upload all the files and the icons folder to the main folder of your website",
+     "Copy the lines in head.html into the head of every page",
+     "The website must use HTTPS",
+     "Open the website on your phone and choose Add to Home Screen from the browser menu",
+     "If you already have a file named sw.js do not replace it before you merge the two"
+    ],
+    "r": {
+     "site": [
+      "Your site is enough for now",
+      "Make it fast on the phone first. An icon does not help if people visit only once"
+     ],
+     "pwa": [
+      "A web app suits you",
+      "You get an icon and a full screen and an offline page without a store and without fees"
+     ],
+     "play": [
+      "Web app and then the store",
+      "Start with these files. After that wrap the site for Google Play with a tool like Bubblewrap"
+     ],
+     "native": [
+      "You need a native app",
+      "These features need an app built for the phone. Use the web app in the meantime to test the idea"
+     ]
+    }
+   }
+  },
+  "ae": {
+   "t": "10 After Effects Expressions to Copy, With Live Preview",
+   "d": "Wiggle, bounce, loop, counter and typewriter. Move the sliders, watch the motion live and copy the expression with your own numbers. Free cheat sheet.",
+   "h": "10 After Effects expressions that save you hours",
+   "p": "One line can replace a hundred keyframes. Move the sliders below and watch the motion change in front of you. When you like it copy the code with your numbers in it",
+   "b": "Try the expressions",
+   "th": "Live expression sheet",
+   "c": [
+    "Every small move needs another keyframe",
+    "One line of code takes their place",
+    "And everything starts to move",
+    "Change one number and the whole motion follows"
+   ],
+   "s": [
+    [
+     "How to add an expression",
+     [
+      "Select the layer and open the property you want to move",
+      "Hold Alt on Windows or Option on Mac and click the stopwatch",
+      "Paste the code in the box that appears",
+      "Click away from the box and press the space bar"
+     ]
+    ],
+    [
+     "If you see an error",
+     [
+      "Check that you pasted it on the property written on the card",
+      "Open the project settings and choose the JavaScript expression engine",
+      "Overshoot, loop and delay need at least two keyframes on the property"
+     ]
+    ],
+    [
+     "Where I use them",
+     "I use a light wiggle on still pictures so the scene stays alive and a counter for the numbers in every report video",
+     "Overshoot is the one I use most. It makes a logo land as if it had weight"
+    ]
+   ],
+   "q": [
+    [
+     "Do they work in Premiere Pro?",
+     "No. Expressions run in After Effects. You can build the motion there and save it as a template for Premiere Pro"
+    ],
+    [
+     "Do expressions slow the project down?",
+     "A few do not. If you have many on heavy layers then convert them to keyframes from the Animation menu when you finish"
+    ],
+    [
+     "Does the typewriter work with Arabic?",
+     "Yes. It reveals the real text letter by letter and After Effects joins the letters. Choose a text engine that supports Arabic first"
+    ]
+   ],
+   "x": {
+    "on": "Put it on",
+    "all": "Download all ten",
+    "word": "Hello world",
+    "hint": "The preview shows the same idea on a small shape. Sizes in your project depend on the size of your composition",
+    "k": [
+     "Speed",
+     "Strength",
+     "How fast it settles",
+     "Height",
+     "Final number",
+     "Seconds",
+     "Letters per second",
+     "Delay between layers",
+     "Lowest opacity"
+    ],
+    "n": [
+     [
+      "Wiggle",
+      "Shakes the layer softly without any keyframes"
+     ],
+     [
+      "Overshoot",
+      "Passes the last keyframe a little and then settles on it"
+     ],
+     [
+      "Bouncing ball",
+      "Falls and bounces lower every time"
+     ],
+     [
+      "Endless rotation",
+      "Turns forever at a fixed speed"
+     ],
+     [
+      "Back and forth loop",
+      "Repeats your keyframes forward and then backward"
+     ],
+     [
+      "Number counter",
+      "Counts from zero to your number with commas"
+     ],
+     [
+      "Typewriter",
+      "Writes the text one letter at a time"
+     ],
+     [
+      "Layers that follow",
+      "Each copy of the layer starts a little after the one before"
+     ],
+     [
+      "Pulse",
+      "Fades in and out like breathing"
+     ],
+     [
+      "Orbit",
+      "Moves the layer in a circle around its place"
+     ]
+    ]
+   }
+  },
+  "lang": {
+   "t": "Hreflang Generator and Checker for Multilingual Sites",
+   "d": "Pick your languages and get hreflang tags, a sitemap and a language switcher ready to copy. Then paste your page and the checker finds the mistakes. Free.",
+   "h": "Give every visitor your page in their language",
+   "p": "Choose your languages in the tool below and copy the tags that tell Google which page belongs to whom. Already have tags? Paste them and see what is wrong with them",
+   "b": "Make my tags",
+   "th": "Hreflang generator and checker",
+   "c": [
+    "A visitor finds your page in a language they cannot read",
+    "Give each language its own page",
+    "Let every version point to all the others",
+    "Now each visitor arrives at the right page"
+   ],
+   "s": [
+    [
+     "What hreflang does",
+     "It tells Google that these pages say the same thing in different languages. Google can then show the French page to someone who searches in French",
+     "It does not raise your ranking by itself and it does not translate anything"
+    ],
+    [
+     "Three rules that break most sites",
+     [
+      "Every page lists all the versions and itself too",
+      "If one page points to another the second has to point back",
+      "The address is complete and starts with https"
+     ]
+    ],
+    [
+     "More than tags",
+     [
+      "Translate the title and the description because they appear in the search results",
+      "Let the visitor change the language with a clear link and do not move them by force",
+      "Arabic, Persian and Urdu need a page that starts from the right"
+     ],
+     "This website runs in 15 languages on free hosting. Every page carries tags made in the same way"
+    ]
+   ],
+   "q": [
+    [
+     "Should I use en or en-US?",
+     "Use en if one English page serves everyone. Add the country only if you have a different page for it with another price or other words"
+    ],
+    [
+     "What is x-default?",
+     "It is the page for anyone whose language you do not have. Most sites use the English page or a page to choose the language"
+    ],
+    [
+     "Tags in the page or in the sitemap?",
+     "Choose one. The result is the same for Google. The sitemap is easier when you have many pages"
+    ]
+   ],
+   "x": {
+    "site": "Your website",
+    "path": "The page after the domain",
+    "pick": "Your languages",
+    "main": "Main language without a folder",
+    "see": "Your pages linked to each other in every language",
+    "hint": "Each language sits in its own folder such as /ar/ and the main language sits without a folder. Put the same tags in every version of the page",
+    "test": "Check the tags you already have",
+    "addr": "Address of the page",
+    "paste": "Paste the code of the page",
+    "e": {
+     "none": "There are no hreflang tags in this code",
+     "code": "This language code is not correct",
+     "abs": "The address has to be complete and start with https",
+     "dup": "This language appears twice with two addresses",
+     "self": "The page does not point to itself",
+     "xdef": "There is no x-default for other visitors",
+     "ok": "No mistakes in this page. Check the other versions the same way"
+    }
    }
   }
  }

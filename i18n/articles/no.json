@@ -35,7 +35,8 @@
   "tl": "Verktøy",
   "tlU": "Bruk verktøyet",
   "tlA": "Les artikkelen",
-  "tlS": "Jeg har laget over 52 gratis verktøy som brukes av tusenvis av mennesker verden over"
+  "tlS": "Jeg har laget over 52 gratis verktøy som brukes av tusenvis av mennesker verden over",
+  "date3": "2. januar 2027"
  },
  "a": {
   "fix": {
@@ -831,6 +832,513 @@
     "no": "Posisjon er av",
     "here": "Min posisjon",
     "title": "Qibla fra {c}"
+   }
+  },
+  "cost": {
+   "t": "Regn ut produktkostnad og fortjeneste per ordre gratis",
+   "d": "Legg inn innkjøp, emballasje, frakt og annonser. Se den virkelige fortjenesten per bestilling og laveste pris uten tap. Gratis med Excel-fil.",
+   "h": "Hva koster produktet ditt deg egentlig?",
+   "p": "Selger du mye, men pengene forsvinner likevel? Legg inn tallene dine og dra i prisen. Du ser hvor hver del blir av og hvor mye som er igjen til deg",
+   "b": "Regn ut fortjenesten min",
+   "th": "Kalkulator for produktkostnad",
+   "c": [
+    "Prisen ser ut som god fortjeneste",
+    "Så tar hver lille utgift en bit",
+    "Dra i prisen til det blir noe igjen til deg",
+    "Nå gir hver bestilling penger i lomma"
+   ],
+   "s": [
+    [
+     "Kostnader som ofte blir glemt",
+     "Innkjøpsprisen er bare den første linjen. Resten gjemmer seg i småbeløp du betaler hver dag",
+     [
+      "Esken, tapen og takkekortet",
+      "Annonsen som skaffet kjøperen",
+      "Gebyret til betalingstjenesten",
+      "Bestillingen som kom i retur etter at du hadde betalt frakten"
+     ]
+    ],
+    [
+     "Slik leser du resultatet",
+     "Ved den laveste prisen tjener du ingenting og taper ingenting. All rabatt under den kommer fra din egen lomme",
+     "Prisen for marginen din gir deg fortjenesten du valgte etter at alle kostnader er betalt"
+    ],
+    [
+     "Tjen mer på den samme bestillingen",
+     [
+      "Tilby et ekstra produkt som får plass i samme eske",
+      "Sett en minstesum for gratis frakt",
+      "Bekreft bestillingen med en melding før du sender den",
+      "Be to leverandører av emballasje om pris med noen måneders mellomrom"
+     ],
+     "Jeg driver Wamory, en nettbutikk for mødre og babyer. Jeg ser på fortjenesten per bestilling før jeg ser på antallet"
+    ]
+   ],
+   "q": [
+    [
+     "Hva er en god fortjenestemargin?",
+     "Det varierer fra produkt til produkt. Start med marginen som dekker de faste kostnadene og gir deg lønn. Sammenlign den så med prisene i markedet ditt"
+    ],
+    [
+     "Skal jeg regne med min egen tid?",
+     "Ja. Legg til et månedsbeløp til deg selv i de faste kostnadene. En bedrift som bare går rundt når du jobber gratis, har ikke overskudd ennå"
+    ],
+    [
+     "Blir tallene mine sendt noe sted?",
+     "Nei. Utregningen skjer i nettleseren din og ingenting blir sendt"
+    ]
+   ],
+   "x": {
+    "cur": "Valuta",
+    "f": [
+     "Innkjøpspris per stykk",
+     "Emballasje",
+     "Frakt du betaler",
+     "Annonser per bestilling",
+     "Betalingsgebyr %",
+     "Returer %",
+     "Faste kostnader per måned",
+     "Bestillinger per måned"
+    ],
+    "price": "Salgspris",
+    "want": "Marginen jeg vil ha",
+    "out": [
+     "Fortjeneste per bestilling",
+     "Laveste pris uten tap",
+     "Pris for marginen din",
+     "Fortjeneste per måned"
+    ],
+    "part": [
+     "Produkt",
+     "Emballasje",
+     "Frakt",
+     "Annonser",
+     "Betalingsgebyr",
+     "Returer",
+     "Faste kostnader",
+     "Din fortjeneste"
+    ],
+    "lose": "Med denne prisen taper du penger på hver bestilling",
+    "thin": "Du tjener litt, men mindre enn marginen du vil ha",
+    "win": "Denne prisen gir deg marginen du vil ha",
+    "hint": "En retur regnes med frakt begge veier og produktet går tilbake på lager. Skatter og avgifter er ikke med. Excel-filen beholder formlene, så du kan endre tallene senere"
+   }
+  },
+  "ads": {
+   "t": "Mange klikk, men ingen salg? Finn årsaken gratis",
+   "d": "Mange klikk og ingen kjøper? Legg inn åtte tall fra annonsekontoen og se hvor kjøperne faller fra, med tre steg som løser det. Gratis.",
+   "h": "Annonsen din får klikk, men ingen salg. Hvor ligger problemet?",
+   "p": "Det er ikke alltid annonsens feil. Legg inn tallene dine og se folk gå fra annonsen til bestillingen. Stedet der de faller fra, blir rødt, og du får tre steg som løser det",
+   "b": "Undersøk annonsene mine",
+   "th": "Annonselegen",
+   "c": [
+    "Klikkene kommer, men handlekurven er tom",
+    "Ett sted faller flere fra enn andre steder",
+    "Finn det stedet før du endrer noe",
+    "Tett det, så gir de samme klikkene bestillinger"
+   ],
+   "s": [
+    [
+     "Fire steder der kjøperen faller fra",
+     [
+      "Ved annonsen. De ser den, men føler ikke at den er for dem",
+      "På veien. Siden er treg og de lukker den før den åpner seg",
+      "På siden. Prisen, bildene eller tilliten mangler",
+      "Ved betalingen. Frakten overrasker eller skjemaet er for langt"
+     ]
+    ],
+    [
+     "Sjekk dette før du øker budsjettet",
+     "Et større budsjett sender bare flere til den samme lekkasjen",
+     [
+      "Åpne annonsen på din egen mobil med mobildata og tell sekundene",
+      "Handle hos deg selv helt til siste steg",
+      "Sørg for at siden gjentar det annonsen lover"
+     ]
+    ],
+    [
+     "Når du bør vente",
+     "Noen titalls klikk beviser ingenting. Vent på minst hundre klikk før du bestemmer deg",
+     "Endre én ting om gangen. Endrer du annonsen og siden samtidig, vet du ikke hva som virket"
+    ]
+   ],
+   "q": [
+    [
+     "Hvor mange klikk trenger jeg for ett salg?",
+     "Det kommer an på prisen og produktet. Hvis to av hundre besøkende kjøper, trenger du rundt femti besøk per bestilling. Bruk dine egne tall så snart du har dem"
+    ],
+    [
+     "Hvorfor er det flere klikk enn besøk?",
+     "Noen lukker siden før den er lastet inn og andre trykker ved et uhell. En stor forskjell betyr som regel en treg side eller en sporingskode som ikke virker"
+    ],
+    [
+     "Skal jeg stoppe annonsen?",
+     "Stopp den hvis en bestilling koster mer enn den gir deg og du har nok tall. Tett lekkasjen først og start så på nytt med et lite budsjett"
+    ]
+   ],
+   "x": {
+    "cur": "Valuta",
+    "f": [
+     "Annonsekostnad",
+     "Visninger av annonsen",
+     "Klikk på lenken",
+     "Sidebesøk",
+     "Lagt i handlekurven",
+     "Bestillinger",
+     "Snittverdi per bestilling",
+     "Margin før annonser %"
+    ],
+    "step": [
+     "Klikker på annonsen",
+     "Åpner siden",
+     "Legger i handlekurven",
+     "Fullfører bestillingen"
+    ],
+    "each": "Kostnad per bestilling",
+    "max": "Det meste en bestilling kan koste deg",
+    "rx": "Resept",
+    "pic": "Last ned resepten",
+    "hint": "Grensene verktøyet sammenligner med, er omtrentlige og varierer mellom markeder. Dine egne tidligere tall er alltid en bedre rettesnor",
+    "r": {
+     "few": [
+      "Det er for tidlig å dømme",
+      [
+       "La annonsen gå til den har fått hundre klikk",
+       "Ikke endre målgruppen eller bildet nå",
+       "Sjekk at sporingen registrerer en testbestilling"
+      ]
+     ],
+     "ad": [
+      "Problemet ligger i selve annonsen",
+      [
+       "Vis produktet i bruk allerede det første sekundet",
+       "Skriv én tydelig fordel i stedet for en lang liste",
+       "Prøv tre ulike bilder med samme tekst"
+      ]
+     ],
+     "load": [
+      "Folk klikker, men siden åpner seg ikke",
+      [
+       "Gjør bildene på siden mindre",
+       "Fjern popup-vinduer og tillegg som gjør den treg",
+       "Sjekk at lenken og sporingskoden virker"
+      ]
+     ],
+     "page": [
+      "De besøker siden, men ingenting får dem til å kjøpe",
+      [
+       "Sett prisen og leveringstiden høyt oppe",
+       "Legg til ekte bilder og omtaler fra ekte kunder",
+       "Gjenta tilbudet fra annonsen i den første linjen på siden"
+      ]
+     ],
+     "pay": [
+      "De fyller handlekurven, men går før de betaler",
+      [
+       "Vis fraktprisen før det siste steget",
+       "Spør bare om navn, telefon og adresse",
+       "Legg til betalingsmåten kundene dine er vant til"
+      ]
+     ],
+     "math": [
+      "Veien er god, men bestillingen koster for mye",
+      [
+       "Øk ordreverdien med en pakke eller et ekstra produkt",
+       "Vis annonsen igjen til dem som la noe i handlekurven",
+       "Gå gjennom prisen og produktkostnaden din"
+      ]
+     ],
+     "good": [
+      "Annonsene dine går med overskudd",
+      [
+       "Øk budsjettet litt med noen dagers mellomrom",
+       "Lag et nytt bilde før folk går lei av dette",
+       "Følg med på kostnaden per bestilling og ikke bare på klikkene"
+      ]
+     ]
+    }
+   }
+  },
+  "app": {
+   "t": "Gjør nettsiden om til en app gratis med ferdige filer",
+   "d": "Last opp logoen og se nettsiden som app på mobilen. Ikoner, manifest og frakoblet side klare til nedlasting. Gratis og uten registrering.",
+   "h": "Gjør nettsiden din til en app på mobilen",
+   "p": "Last opp logoen og se nettsiden åpne seg fra sitt eget ikon på mobilen under. Last så ned filene og legg dem på nettsiden din. De besøkende kan legge den på hjemskjermen uten noen appbutikk",
+   "b": "Se appen min",
+   "th": "Fra nettside til app",
+   "c": [
+    "Nettsiden din ligger bak en adresse folk glemmer",
+    "Tre små filer gir den et ikon",
+    "Den åpner seg i fullskjerm som alle andre apper",
+    "Og den svarer selv når nettet er borte"
+   ],
+   "s": [
+    [
+     "Tre veier til en app",
+     [
+      "En nettapp. Nettsiden din med ikon og fullskjerm. Gratis og raskt, og det er den verktøyet lager til deg",
+      "En butikkapp som åpner nettsiden din. Den samme nettsiden inne i Google Play",
+      "En egen app bygget for mobilen fra bunnen av. Den tar mest tid"
+     ]
+    ],
+    [
+     "Legg filene på nettsiden din",
+     [
+      "Pakk ut filen og last opp alt til hovedmappen på nettsiden",
+      "Kopier linjene i head.html inn i head på hver side",
+      "Åpne nettsiden på en mobil med HTTPS",
+      "Velg «Legg til på startskjermen» i menyen i nettleseren"
+     ],
+     "Ligger nettsiden på en ferdig plattform, må du først sjekke at du kan laste opp filer til hovedmappen"
+    ],
+    [
+     "Hva Google Play krever",
+     "En ny personlig utviklerkonto må kjøre en lukket test med minst 12 testere i 14 dager på rad før appen kan publiseres",
+     "Inviter noen ekstra, for antallet synker når noen faller fra"
+    ]
+   ],
+   "q": [
+    [
+     "Virker det på iPhone?",
+     "Ja. Den besøkende åpner nettsiden i Safari og velger «Legg til på Hjem-skjerm» i delingsmenyen. Noen funksjoner er mer begrenset enn på Android"
+    ],
+    [
+     "Får jeg en APK-fil?",
+     "Nei. Verktøyet lager filene til en nettapp. Trenger du en fil til butikken, kan du kjøre den ferdige nettsiden gjennom et gratis verktøy som Bubblewrap fra Google"
+    ],
+    [
+     "Oppdaterer appen seg selv?",
+     "Ja. Den åpner den ekte nettsiden din, så alle endringer du publiserer, vises der"
+    ]
+   ],
+   "x": {
+    "name": "Navn på appen",
+    "demo": "Lille Hjørnet",
+    "logo": "Last opp logoen din",
+    "bad": "Dette bildet lot seg ikke åpne. Prøv en PNG- eller JPG-fil",
+    "color": "Farge",
+    "ask": "Hvilken vei passer for deg?",
+    "qs": [
+     "De besøkende kommer tilbake hver uke",
+     "De trenger den uten internett",
+     "Den må ligge i Google Play",
+     "Den trenger Bluetooth eller posisjon i bakgrunnen"
+    ],
+    "tap": "Åpne appen",
+    "hint": "Den frakoblede siden vises når det ikke er nett. Skal hele sidene virke uten nett, må hver av dem lagres i service workeren",
+    "off": [
+     "Du er frakoblet",
+     "Sjekk nettforbindelsen og prøv igjen",
+     "Prøv igjen"
+    ],
+    "how": [
+     "Last opp alle filene og mappen icons til hovedmappen på nettsiden din",
+     "Kopier linjene i head.html inn i head på hver side",
+     "Nettsiden må bruke HTTPS",
+     "Åpne nettsiden på mobilen og velg «Legg til på startskjermen» i menyen i nettleseren",
+     "Har du allerede en fil som heter sw.js, må du slå sammen de to før du bytter den ut"
+    ],
+    "r": {
+     "site": [
+      "Nettsiden din holder foreløpig",
+      "Gjør den rask på mobilen først. Et ikon hjelper ikke hvis folk bare kommer én gang"
+     ],
+     "pwa": [
+      "En nettapp passer for deg",
+      "Du får ikon, fullskjerm og en frakoblet side uten butikk og uten gebyrer"
+     ],
+     "play": [
+      "Nettapp først og så butikken",
+      "Start med disse filene. Pakk deretter nettsiden for Google Play med et verktøy som Bubblewrap"
+     ],
+     "native": [
+      "Du trenger en egen mobilapp",
+      "Disse funksjonene krever en app som er bygget for mobilen. Test ideen med nettappen så lenge"
+     ]
+    }
+   }
+  },
+  "ae": {
+   "t": "10 After Effects-uttrykk å kopiere med forhåndsvisning",
+   "d": "Wiggle, sprett, loop, teller og skrivemaskin. Dra i glidebryterne, se bevegelsen med en gang og kopier uttrykket med dine egne verdier. Gratis.",
+   "h": "10 After Effects-uttrykk som sparer deg for timer",
+   "p": "Én linje kan erstatte hundre nøkkelbilder. Dra i glidebryterne og se bevegelsen endre seg foran deg. Når du liker den, kopierer du koden med dine verdier",
+   "b": "Prøv uttrykkene",
+   "th": "Levende ark med uttrykk",
+   "c": [
+    "Hver lille bevegelse krever et nytt nøkkelbilde",
+    "Én linje kode tar plassen deres",
+    "Og alt begynner å bevege seg",
+    "Endre ett tall, så følger hele bevegelsen med"
+   ],
+   "s": [
+    [
+     "Slik legger du til et uttrykk",
+     [
+      "Merk laget og åpne egenskapen du vil bevege",
+      "Hold inne Alt i Windows eller Option på Mac og klikk på stoppeklokken",
+      "Lim inn koden i feltet som dukker opp",
+      "Klikk utenfor feltet og trykk på mellomrom"
+     ]
+    ],
+    [
+     "Hvis du får en feil",
+     [
+      "Sjekk at du limte den inn på egenskapen som står på kortet",
+      "Åpne prosjektinnstillingene og velg JavaScript som motor for uttrykk",
+      "Oversving, loop og forsinkelse trenger minst to nøkkelbilder på egenskapen"
+     ]
+    ],
+    [
+     "Hvor jeg bruker dem",
+     "Jeg legger en lett wiggle på stillbilder så scenen holder seg levende og en teller for tallene i hver rapportvideo",
+     "Oversvinget bruker jeg mest. Det får en logo til å lande som om den hadde tyngde"
+    ]
+   ],
+   "q": [
+    [
+     "Virker de i Premiere Pro?",
+     "Nei. Uttrykk virker i After Effects. Du kan lage bevegelsen der og lagre den som mal for Premiere Pro"
+    ],
+    [
+     "Gjør uttrykk prosjektet tregt?",
+     "Noen få gjør ikke det. Har du mange på tunge lag, kan du gjøre dem om til nøkkelbilder i Animation-menyen når du er ferdig"
+    ],
+    [
+     "Virker skrivemaskinen med arabisk?",
+     "Ja. Den viser den ekte teksten bokstav for bokstav og After Effects binder bokstavene sammen. Velg først en tekstmotor som støtter arabisk"
+    ]
+   ],
+   "x": {
+    "on": "Legg det på",
+    "all": "Last ned alle ti",
+    "word": "Hei verden",
+    "hint": "Forhåndsvisningen viser den samme ideen på en liten form. Målene i prosjektet ditt avhenger av størrelsen på komposisjonen",
+    "k": [
+     "Fart",
+     "Styrke",
+     "Hvor fort det roer seg",
+     "Høyde",
+     "Sluttall",
+     "Sekunder",
+     "Bokstaver per sekund",
+     "Forsinkelse mellom lag",
+     "Laveste dekkevne"
+    ],
+    "n": [
+     [
+      "Wiggle",
+      "Rister laget mykt helt uten nøkkelbilder"
+     ],
+     [
+      "Oversving",
+      "Går litt forbi det siste nøkkelbildet og faller så til ro"
+     ],
+     [
+      "Sprettende ball",
+      "Faller og spretter lavere for hver gang"
+     ],
+     [
+      "Evig rotasjon",
+      "Snurrer hele tiden i samme fart"
+     ],
+     [
+      "Loop frem og tilbake",
+      "Spiller nøkkelbildene dine forover og så bakover"
+     ],
+     [
+      "Tallteller",
+      "Teller fra null til tallet ditt med tusenskille"
+     ],
+     [
+      "Skrivemaskin",
+      "Skriver teksten én bokstav om gangen"
+     ],
+     [
+      "Lag som følger etter",
+      "Hver kopi av laget starter litt etter den forrige"
+     ],
+     [
+      "Puls",
+      "Toner inn og ut som et åndedrag"
+     ],
+     [
+      "Bane",
+      "Beveger laget i en sirkel rundt plassen sin"
+     ]
+    ]
+   }
+  },
+  "lang": {
+   "t": "Hreflang-generator og sjekk for flerspråklige nettsider",
+   "d": "Velg språk og kopier ferdige hreflang-tagger, sitemap og språkmeny. Lim så inn siden din, og sjekken finner feilene. Gratis.",
+   "h": "Gi alle besøkende siden din på sitt eget språk",
+   "p": "Velg språkene dine under og kopier taggene som forteller Google hvilken side som er for hvem. Har du allerede tagger? Lim dem inn og se hva som er galt",
+   "b": "Lag taggene mine",
+   "th": "Hreflang-generator og sjekk",
+   "c": [
+    "En besøkende havner på en side hen ikke kan lese",
+    "Gi hvert språk sin egen side",
+    "La hver versjon peke til alle de andre",
+    "Nå kommer alle til riktig side"
+   ],
+   "s": [
+    [
+     "Hva hreflang gjør",
+     "Det forteller Google at disse sidene sier det samme på ulike språk. Da kan Google vise den franske siden til en som søker på fransk",
+     "Det gir deg ikke bedre plassering alene, og det oversetter ingenting"
+    ],
+    [
+     "Tre regler mange bryter",
+     [
+      "Hver side lister opp alle versjonene og også seg selv",
+      "Hvis en side peker til en annen, må den andre peke tilbake",
+      "Adressen er fullstendig og begynner med https"
+     ]
+    ],
+    [
+     "Mer enn tagger",
+     [
+      "Oversett tittelen og beskrivelsen, for de vises i søkeresultatene",
+      "La den besøkende bytte språk med en tydelig lenke og ikke flytt noen mot deres vilje",
+      "Arabisk, persisk og urdu trenger en side som begynner fra høyre"
+     ],
+     "Denne nettsiden finnes på 15 språk på et gratis webhotell. Hver side har tagger som er laget på samme måte"
+    ]
+   ],
+   "q": [
+    [
+     "Skal jeg bruke en eller en-US?",
+     "Bruk en hvis én engelsk side holder for alle. Legg til landet bare hvis det har en egen side med annen pris eller andre ord"
+    ],
+    [
+     "Hva er x-default?",
+     "Det er siden for alle som snakker et språk du ikke har. De fleste bruker den engelske siden eller en side der man velger språk"
+    ],
+    [
+     "Tagger på siden eller i sitemapen?",
+     "Velg én av dem. For Google blir resultatet det samme. Sitemapen er enklere når du har mange sider"
+    ]
+   ],
+   "x": {
+    "site": "Nettsiden din",
+    "path": "Siden etter domenet",
+    "pick": "Språkene dine",
+    "main": "Hovedspråk uten mappe",
+    "see": "Sidene dine knyttet sammen på alle språk",
+    "hint": "Hvert språk ligger i sin egen mappe som /ar/ og hovedspråket ligger uten mappe. Legg de samme taggene i hver versjon av siden",
+    "test": "Sjekk taggene du allerede har",
+    "addr": "Adressen til siden",
+    "paste": "Lim inn koden til siden",
+    "e": {
+     "none": "Det er ingen hreflang-tagger i denne koden",
+     "code": "Denne språkkoden er ikke riktig",
+     "abs": "Adressen må være fullstendig og begynne med https",
+     "dup": "Dette språket står to ganger med ulike adresser",
+     "self": "Siden peker ikke til seg selv",
+     "xdef": "Det mangler en x-default for andre besøkende",
+     "ok": "Ingen feil på denne siden. Sjekk de andre versjonene på samme måte"
+    }
    }
   }
  }

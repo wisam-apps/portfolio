@@ -35,7 +35,8 @@
   "tl": "Tools",
   "tlU": "Tool nutzen",
   "tlA": "Artikel lesen",
-  "tlS": "Ich habe mehr als 52 kostenlose Tools gebaut, die Tausende auf der ganzen Welt nutzen"
+  "tlS": "Ich habe mehr als 52 kostenlose Tools gebaut, die Tausende auf der ganzen Welt nutzen",
+  "date3": "2. Januar 2027"
  },
  "a": {
   "fix": {
@@ -831,6 +832,513 @@
     "no": "Standort ist aus",
     "here": "Mein Standort",
     "title": "Qibla von {c}"
+   }
+  },
+  "cost": {
+   "t": "Produktkosten berechnen: Gewinn pro Bestellung kostenlos",
+   "d": "Gib Einkauf, Verpackung, Versand und Werbung ein und sieh deinen echten Gewinn pro Bestellung und den niedrigsten sicheren Preis. Gratis mit Excel-Datei.",
+   "h": "Was kostet dich dein Produkt wirklich?",
+   "p": "Du verkaufst viel und trotzdem bleibt kein Geld übrig? Trag unten deine Zahlen ein und verschieb den Preis. Du siehst, wohin jeder Teil davon geht und wie viel für dich bleibt",
+   "b": "Meinen Gewinn berechnen",
+   "th": "Produktkosten-Rechner",
+   "c": [
+    "Der Preis sieht nach gutem Gewinn aus",
+    "Dann beißt jede kleine Ausgabe ein Stück ab",
+    "Verschieb den Preis, bis etwas für dich bleibt",
+    "Jetzt bringt dir jede Bestellung Geld"
+   ],
+   "s": [
+    [
+     "Kosten, die gern vergessen werden",
+     "Der Einkaufspreis ist nur die erste Zeile. Der Rest steckt in kleinen Beträgen, die du jeden Tag zahlst",
+     [
+      "Karton, Klebeband und Dankeskarte",
+      "Die Anzeige, die den Käufer gebracht hat",
+      "Die Gebühr des Zahlungsanbieters",
+      "Die Bestellung, die zurückkam, nachdem du den Versand bezahlt hast"
+     ]
+    ],
+    [
+     "So liest du das Ergebnis",
+     "Beim niedrigsten Preis verdienst du nichts und verlierst nichts. Jeder Rabatt darunter kommt aus deiner eigenen Tasche",
+     "Der Preis für deine Marge lässt dir nach allen Kosten genau den Gewinn, den du gewählt hast"
+    ],
+    [
+     "Mehr aus derselben Bestellung holen",
+     [
+      "Biete ein zweites Produkt an, das in denselben Karton passt",
+      "Setz einen Mindestbetrag für kostenlosen Versand",
+      "Lass dir die Bestellung vor dem Versand kurz bestätigen",
+      "Hol alle paar Monate Preise von zwei Verpackungslieferanten ein"
+     ],
+     "Ich führe Wamory, einen Onlineshop für Mütter und Babys. Ich schaue zuerst auf den Gewinn einer einzelnen Bestellung und erst danach auf die Anzahl"
+    ]
+   ],
+   "q": [
+    [
+     "Was ist eine gute Gewinnmarge?",
+     "Das hängt vom Produkt ab. Fang mit der Marge an, die deine Fixkosten deckt und dir ein Gehalt lässt. Vergleich sie dann mit den Preisen in deinem Markt"
+    ],
+    [
+     "Soll ich meine Arbeitszeit mitrechnen?",
+     "Ja. Trag für dich selbst einen Monatsbetrag bei den Fixkosten ein. Ein Geschäft, das nur läuft, wenn du umsonst arbeitest, macht noch keinen Gewinn"
+    ],
+    [
+     "Werden meine Zahlen irgendwohin geschickt?",
+     "Nein. Die Rechnung läuft in deinem Browser und nichts wird übertragen"
+    ]
+   ],
+   "x": {
+    "cur": "Währung",
+    "f": [
+     "Einkaufspreis pro Stück",
+     "Verpackung",
+     "Versand, den du zahlst",
+     "Werbung pro Bestellung",
+     "Zahlungsgebühr %",
+     "Retouren %",
+     "Fixkosten pro Monat",
+     "Bestellungen pro Monat"
+    ],
+    "price": "Verkaufspreis",
+    "want": "Gewünschte Gewinnmarge",
+    "out": [
+     "Gewinn pro Bestellung",
+     "Niedrigster Preis ohne Verlust",
+     "Preis für deine Marge",
+     "Gewinn pro Monat"
+    ],
+    "part": [
+     "Produkt",
+     "Verpackung",
+     "Versand",
+     "Werbung",
+     "Zahlungsgebühr",
+     "Retouren",
+     "Fixkosten",
+     "Dein Gewinn"
+    ],
+    "lose": "Bei diesem Preis verlierst du mit jeder Bestellung Geld",
+    "thin": "Du verdienst etwas, aber weniger als deine Wunschmarge",
+    "win": "Mit diesem Preis erreichst du deine Wunschmarge",
+    "hint": "Eine Retoure zählt mit Versand hin und zurück und das Produkt geht wieder ins Lager. Steuern sind nicht enthalten. In der Excel-Datei bleiben die Formeln, damit du die Zahlen später ändern kannst"
+   }
+  },
+  "ads": {
+   "t": "Werbung bringt Klicks, aber keine Verkäufe? Finde es heraus",
+   "d": "Viele Klicks und niemand kauft? Gib acht Zahlen aus deinem Werbekonto ein und sieh genau, wo Käufer abspringen, mit drei Schritten zur Lösung. Kostenlos.",
+   "h": "Deine Werbung bringt Klicks, aber keine Verkäufe. Woran liegt es?",
+   "p": "Nicht immer ist die Anzeige schuld. Trag unten deine Zahlen ein und sieh zu, wie Menschen von der Anzeige bis zur Bestellung kommen. Die Stelle, an der sie abspringen, wird rot und du bekommst drei Schritte dagegen",
+   "b": "Meine Werbung prüfen",
+   "th": "Der Anzeigen-Doktor",
+   "c": [
+    "Die Klicks kommen und der Warenkorb bleibt leer",
+    "An einer Stelle springen mehr Leute ab als anderswo",
+    "Finde diese Stelle, bevor du etwas änderst",
+    "Schließ sie und dieselben Klicks bringen Bestellungen"
+   ],
+   "s": [
+    [
+     "Vier Stellen, an denen Käufer abspringen",
+     [
+      "Bei der Anzeige. Sie sehen sie und fühlen sich nicht angesprochen",
+      "Auf dem Weg. Die Seite ist langsam und sie schließen sie, bevor sie offen ist",
+      "Auf der Seite. Es fehlen Preis, Fotos oder Vertrauen",
+      "An der Kasse. Die Versandkosten überraschen oder das Formular ist zu lang"
+     ]
+    ],
+    [
+     "Prüf das, bevor du das Budget erhöhst",
+     "Ein größeres Budget schickt nur mehr Leute an dieselbe undichte Stelle",
+     [
+      "Öffne die Anzeige auf deinem Handy mit mobilen Daten und zähl die Sekunden",
+      "Kauf selbst bei dir ein, bis zum letzten Schritt",
+      "Achte darauf, dass die Seite das Versprechen der Anzeige wiederholt"
+     ]
+    ],
+    [
+     "Wann du warten solltest",
+     "Ein paar Dutzend Klicks beweisen nichts. Warte mindestens hundert Klicks ab, bevor du urteilst",
+     "Ändere immer nur eine Sache. Wenn du Anzeige und Seite gleichzeitig änderst, weißt du nicht, was geholfen hat"
+    ]
+   ],
+   "q": [
+    [
+     "Wie viele Klicks brauche ich für einen Verkauf?",
+     "Das hängt von Preis und Produkt ab. Wenn zwei von hundert Besuchern kaufen, brauchst du etwa fünfzig Besuche pro Bestellung. Nimm deine eigenen Zahlen, sobald du welche hast"
+    ],
+    [
+     "Warum gibt es mehr Klicks als Besuche?",
+     "Manche schließen die Seite, bevor sie geladen ist, und manche tippen aus Versehen. Ein großer Abstand bedeutet meistens eine langsame Seite oder einen Tracking-Code, der nicht funktioniert"
+    ],
+    [
+     "Soll ich die Anzeige stoppen?",
+     "Stopp sie, wenn eine Bestellung mehr kostet, als sie einbringt, und die Zahlen groß genug sind. Behebe zuerst die undichte Stelle und starte dann mit kleinem Budget neu"
+    ]
+   ],
+   "x": {
+    "cur": "Währung",
+    "f": [
+     "Werbeausgaben",
+     "Wie oft die Anzeige gezeigt wurde",
+     "Link-Klicks",
+     "Seitenbesuche",
+     "In den Warenkorb gelegt",
+     "Bestellungen",
+     "Durchschnittlicher Bestellwert",
+     "Gewinnmarge vor Werbung %"
+    ],
+    "step": [
+     "Anzeige anklicken",
+     "Seite öffnen",
+     "In den Warenkorb",
+     "Bestellung abschließen"
+    ],
+    "each": "Kosten pro Bestellung",
+    "max": "So viel darf eine Bestellung höchstens kosten",
+    "rx": "Rezept",
+    "pic": "Rezept herunterladen",
+    "hint": "Die Vergleichswerte des Tools sind grob und je nach Markt verschieden. Deine eigenen früheren Zahlen sind immer der bessere Maßstab",
+    "r": {
+     "few": [
+      "Für ein Urteil ist es noch zu früh",
+      [
+       "Lass die Anzeige laufen, bis sie hundert Klicks hat",
+       "Ändere jetzt weder Zielgruppe noch Bild",
+       "Prüf, ob dein Tracking eine Testbestellung erfasst"
+      ]
+     ],
+     "ad": [
+      "Das Problem liegt in der Anzeige selbst",
+      [
+       "Zeig das Produkt in der ersten Sekunde im Einsatz",
+       "Nenn einen klaren Vorteil statt einer ganzen Liste",
+       "Teste drei verschiedene Bilder mit demselben Text"
+      ]
+     ],
+     "load": [
+      "Die Leute klicken, aber die Seite öffnet sich nicht",
+      [
+       "Mach die Bilder auf der Seite kleiner",
+       "Entferne Pop-ups und Zusätze, die sie bremsen",
+       "Prüf, ob Link und Tracking-Code funktionieren"
+      ]
+     ],
+     "page": [
+      "Sie besuchen die Seite, aber nichts bringt sie zum Kaufen",
+      [
+       "Setz Preis und Lieferzeit weit nach oben",
+       "Zeig echte Fotos und Bewertungen von echten Kunden",
+       "Wiederhol das Angebot der Anzeige in der ersten Zeile der Seite"
+      ]
+     ],
+     "pay": [
+      "Sie füllen den Warenkorb und gehen vor dem Bezahlen",
+      [
+       "Zeig die Versandkosten vor dem letzten Schritt",
+       "Frag nur nach Name, Telefon und Adresse",
+       "Biete die Zahlungsart an, die deine Kunden gewohnt sind"
+      ]
+     ],
+     "math": [
+      "Der Weg stimmt, aber die Bestellung kostet zu viel",
+      [
+       "Steigere den Bestellwert mit einem Set oder einem zweiten Produkt",
+       "Zeig die Anzeige noch einmal allen, die etwas in den Warenkorb gelegt haben",
+       "Überprüf deinen Preis und deine Produktkosten"
+      ]
+     ],
+     "good": [
+      "Deine Werbung macht Gewinn",
+      [
+       "Erhöhe das Budget alle paar Tage ein wenig",
+       "Bereite ein neues Bild vor, bevor sich die Leute an diesem sattsehen",
+       "Behalte die Kosten pro Bestellung im Blick und nicht nur die Klicks"
+      ]
+     ]
+    }
+   }
+  },
+  "app": {
+   "t": "Website in App umwandeln: kostenlos mit fertigen Dateien",
+   "d": "Lade dein Logo hoch und sieh deine Website als App auf dem Handy. Icons, Manifest und Offline-Seite fertig zum Herunterladen. Kostenlos, ohne Anmeldung.",
+   "h": "Mach aus deiner Website eine App fürs Handy",
+   "p": "Lade dein Logo hoch und sieh, wie sich deine Website auf dem Handy unten über ihr eigenes Icon öffnet. Danach lädst du die Dateien herunter und legst sie auf deine Website. Deine Besucher können sie ohne Store auf den Startbildschirm legen",
+   "b": "Meine App ansehen",
+   "th": "Website-zu-App-Generator",
+   "c": [
+    "Deine Website steckt hinter einer Adresse, die man vergisst",
+    "Drei kleine Dateien geben ihr ein Icon",
+    "Sie öffnet sich im Vollbild wie jede App",
+    "Und sie antwortet auch ohne Internet"
+   ],
+   "s": [
+    [
+     "Drei Wege zur App",
+     [
+      "Eine Web-App. Deine Website mit Icon und Vollbild. Kostenlos und schnell, und genau das macht dieses Tool für dich",
+      "Eine Store-App, die deine Website öffnet. Dieselbe Website in Google Play",
+      "Eine native App. Von Grund auf fürs Handy gebaut und am aufwendigsten"
+     ]
+    ],
+    [
+     "So kommen die Dateien auf deine Website",
+     [
+      "Entpack die Datei und lade alles in den Hauptordner deiner Website hoch",
+      "Kopier die Zeilen aus head.html in den head jeder Seite",
+      "Öffne deine Website auf dem Handy über HTTPS",
+      "Wähl im Browsermenü „Zum Startbildschirm hinzufügen“"
+     ],
+     "Wenn deine Website bei einem Baukasten liegt, prüf zuerst, ob du dort Dateien in den Hauptordner hochladen darfst"
+    ],
+    [
+     "Was Google Play verlangt",
+     "Ein neues privates Entwicklerkonto braucht vor der Veröffentlichung einen geschlossenen Test mit mindestens 12 Testern an 14 Tagen in Folge",
+     "Lade ein paar Leute mehr ein, denn die Zahl sinkt, sobald jemand aussteigt"
+    ]
+   ],
+   "q": [
+    [
+     "Geht das auch auf dem iPhone?",
+     "Ja. Der Besucher öffnet die Website in Safari und wählt im Teilen-Menü „Zum Home-Bildschirm“. Einige Funktionen gibt es nur auf Android"
+    ],
+    [
+     "Bekomme ich eine APK-Datei?",
+     "Nein. Das Tool erstellt die Dateien einer Web-App. Für eine Store-Datei kannst du deine fertige Website durch ein kostenloses Tool wie Bubblewrap von Google schicken"
+    ],
+    [
+     "Aktualisiert sich die App von selbst?",
+     "Ja. Sie öffnet deine echte Website, also erscheint jede Änderung auch dort"
+    ]
+   ],
+   "x": {
+    "name": "Name der App",
+    "demo": "Kleine Ecke",
+    "logo": "Logo hochladen",
+    "bad": "Dieses Bild ließ sich nicht öffnen. Versuch eine PNG- oder JPG-Datei",
+    "color": "Farbe",
+    "ask": "Welcher Weg passt zu dir?",
+    "qs": [
+     "Besucher kommen jede Woche wieder",
+     "Sie brauchen sie ohne Internet",
+     "Sie muss in Google Play sein",
+     "Sie braucht Bluetooth oder den Standort im Hintergrund"
+    ],
+    "tap": "App öffnen",
+    "hint": "Die Offline-Seite erscheint, wenn keine Verbindung besteht. Damit deine Seiten komplett offline laufen, muss jede im Service Worker gespeichert werden",
+    "off": [
+     "Du bist offline",
+     "Prüf deine Verbindung und versuch es noch einmal",
+     "Noch einmal versuchen"
+    ],
+    "how": [
+     "Lade alle Dateien und den Ordner icons in den Hauptordner deiner Website hoch",
+     "Kopier die Zeilen aus head.html in den head jeder Seite",
+     "Die Website muss über HTTPS laufen",
+     "Öffne die Website auf dem Handy und wähl im Browsermenü „Zum Startbildschirm hinzufügen“",
+     "Wenn du schon eine Datei namens sw.js hast, ersetz sie nicht, bevor du beide zusammengeführt hast"
+    ],
+    "r": {
+     "site": [
+      "Deine Website reicht im Moment",
+      "Mach sie zuerst auf dem Handy schnell. Ein Icon hilft nicht, wenn die Leute nur einmal kommen"
+     ],
+     "pwa": [
+      "Eine Web-App passt zu dir",
+      "Du bekommst Icon, Vollbild und Offline-Seite ohne Store und ohne Gebühren"
+     ],
+     "play": [
+      "Erst Web-App, dann Store",
+      "Fang mit diesen Dateien an. Danach verpackst du die Website mit einem Tool wie Bubblewrap für Google Play"
+     ],
+     "native": [
+      "Du brauchst eine native App",
+      "Diese Funktionen brauchen eine App, die fürs Handy gebaut ist. Teste deine Idee bis dahin mit der Web-App"
+     ]
+    }
+   }
+  },
+  "ae": {
+   "t": "10 After-Effects-Expressions zum Kopieren mit Live-Vorschau",
+   "d": "Wackeln, Nachfedern, Loop, Zähler und Schreibmaschine. Regler bewegen, Bewegung live sehen und die Expression mit deinen Werten kopieren. Kostenlos.",
+   "h": "10 After-Effects-Expressions, die dir Stunden sparen",
+   "p": "Eine Zeile kann hundert Keyframes ersetzen. Beweg die Regler und sieh, wie sich die Bewegung vor dir ändert. Wenn sie dir gefällt, kopierst du den Code mit deinen Werten",
+   "b": "Expressions ausprobieren",
+   "th": "Die lebendige Expression-Sammlung",
+   "c": [
+    "Jede kleine Bewegung braucht noch einen Keyframe",
+    "Eine Zeile Code ersetzt sie alle",
+    "Und alles fängt an, sich zu bewegen",
+    "Ändere eine Zahl und die ganze Bewegung folgt"
+   ],
+   "s": [
+    [
+     "So fügst du eine Expression ein",
+     [
+      "Wähl die Ebene aus und öffne die Eigenschaft, die du bewegen willst",
+      "Halt Alt unter Windows oder Option am Mac und klick auf die Stoppuhr",
+      "Füg den Code in das Feld ein, das erscheint",
+      "Klick neben das Feld und drück die Leertaste"
+     ]
+    ],
+    [
+     "Wenn ein Fehler erscheint",
+     [
+      "Prüf, ob du den Code bei der Eigenschaft eingefügt hast, die auf der Karte steht",
+      "Öffne die Projekteinstellungen und wähl die JavaScript-Engine für Expressions",
+      "Nachfedern, Loop und Verzögerung brauchen mindestens zwei Keyframes auf der Eigenschaft"
+     ]
+    ],
+    [
+     "Wo ich sie benutze",
+     "Stehenden Bildern gebe ich ein leichtes Wackeln, damit die Szene lebendig bleibt, und in jedes Reportvideo kommt ein Zähler für die Zahlen",
+     "Das Nachfedern benutze ich am häufigsten. Ein Logo landet damit, als hätte es Gewicht"
+    ]
+   ],
+   "q": [
+    [
+     "Funktionieren sie in Premiere Pro?",
+     "Nein. Expressions laufen in After Effects. Du kannst die Bewegung dort bauen und als Vorlage für Premiere Pro speichern"
+    ],
+    [
+     "Machen Expressions das Projekt langsam?",
+     "Ein paar davon nicht. Wenn viele auf schweren Ebenen liegen, wandle sie am Ende über das Menü „Animation“ in Keyframes um"
+    ],
+    [
+     "Klappt die Schreibmaschine mit Arabisch?",
+     "Ja. Sie zeigt den echten Text Buchstabe für Buchstabe und After Effects verbindet die Buchstaben. Wähl vorher eine Text-Engine, die Arabisch unterstützt"
+    ]
+   ],
+   "x": {
+    "on": "Einfügen bei",
+    "all": "Alle zehn herunterladen",
+    "word": "Hallo Welt",
+    "hint": "Die Vorschau zeigt dieselbe Idee an einer kleinen Form. Die Größen in deinem Projekt hängen von deiner Komposition ab",
+    "k": [
+     "Tempo",
+     "Stärke",
+     "Wie schnell es ruhig wird",
+     "Höhe",
+     "Endzahl",
+     "Sekunden",
+     "Buchstaben pro Sekunde",
+     "Verzögerung zwischen Ebenen",
+     "Niedrigste Deckkraft"
+    ],
+    "n": [
+     [
+      "Wackeln",
+      "Bewegt die Ebene sanft und ganz ohne Keyframes"
+     ],
+     [
+      "Nachfedern",
+      "Schießt leicht über den letzten Keyframe hinaus und pendelt sich ein"
+     ],
+     [
+      "Springender Ball",
+      "Fällt und springt jedes Mal etwas niedriger"
+     ],
+     [
+      "Endlose Drehung",
+      "Dreht sich immer weiter mit gleichem Tempo"
+     ],
+     [
+      "Loop hin und zurück",
+      "Wiederholt deine Keyframes vorwärts und dann rückwärts"
+     ],
+     [
+      "Zahlenzähler",
+      "Zählt von null bis zu deiner Zahl mit Tausendertrennung"
+     ],
+     [
+      "Schreibmaschine",
+      "Schreibt den Text Buchstabe für Buchstabe"
+     ],
+     [
+      "Ebenen, die folgen",
+      "Jede Kopie der Ebene startet kurz nach der vorigen"
+     ],
+     [
+      "Puls",
+      "Blendet ein und aus wie ein Atemzug"
+     ],
+     [
+      "Umlaufbahn",
+      "Bewegt die Ebene im Kreis um ihren Platz"
+     ]
+    ]
+   }
+  },
+  "lang": {
+   "t": "Hreflang-Generator und Checker für mehrsprachige Websites",
+   "d": "Wähl deine Sprachen und kopier fertige hreflang-Tags, Sitemap und Sprachmenü. Füg danach deine Seite ein und der Checker findet die Fehler. Kostenlos.",
+   "h": "Zeig jedem Besucher deine Seite in seiner Sprache",
+   "p": "Wähl unten deine Sprachen und kopier die Tags, die Google sagen, welche Seite für wen ist. Du hast schon Tags? Füg sie ein und sieh, was daran nicht stimmt",
+   "b": "Meine Tags erstellen",
+   "th": "Hreflang-Generator und Checker",
+   "c": [
+    "Ein Besucher landet auf einer Seite, die er nicht lesen kann",
+    "Gib jeder Sprache ihre eigene Seite",
+    "Lass jede Version auf alle anderen verweisen",
+    "Jetzt kommt jeder auf der richtigen Seite an"
+   ],
+   "s": [
+    [
+     "Was hreflang macht",
+     "Es sagt Google, dass diese Seiten dasselbe in verschiedenen Sprachen sagen. So kann Google die französische Seite zeigen, wenn jemand auf Französisch sucht",
+     "Es verbessert dein Ranking nicht von allein und es übersetzt auch nichts"
+    ],
+    [
+     "Drei Regeln, an denen die meisten scheitern",
+     [
+      "Jede Seite nennt alle Versionen und auch sich selbst",
+      "Wenn eine Seite auf eine andere verweist, muss die andere zurückverweisen",
+      "Die Adresse ist vollständig und beginnt mit https"
+     ]
+    ],
+    [
+     "Mehr als Tags",
+     [
+      "Übersetz auch Titel und Beschreibung, denn sie stehen in den Suchergebnissen",
+      "Lass den Besucher die Sprache über einen klaren Link wechseln und leite ihn nicht ungefragt um",
+      "Arabisch, Persisch und Urdu brauchen eine Seite, die rechts beginnt"
+     ],
+     "Diese Website läuft in 15 Sprachen auf kostenlosem Hosting. Jede Seite trägt Tags, die genau so entstanden sind"
+    ]
+   ],
+   "q": [
+    [
+     "Nehme ich en oder en-US?",
+     "Nimm en, wenn eine englische Seite für alle reicht. Ergänz das Land nur, wenn es dafür eine eigene Seite mit anderem Preis oder anderen Worten gibt"
+    ],
+    [
+     "Was ist x-default?",
+     "Das ist die Seite für alle, deren Sprache du nicht hast. Die meisten nehmen die englische Seite oder eine Seite zur Sprachauswahl"
+    ],
+    [
+     "Tags auf der Seite oder in der Sitemap?",
+     "Entscheide dich für eins davon. Für Google ist das Ergebnis gleich. Bei vielen Seiten ist die Sitemap einfacher"
+    ]
+   ],
+   "x": {
+    "site": "Deine Website",
+    "path": "Die Seite nach der Domain",
+    "pick": "Deine Sprachen",
+    "main": "Hauptsprache ohne Ordner",
+    "see": "Deine Seiten, in allen Sprachen miteinander verbunden",
+    "hint": "Jede Sprache liegt in ihrem eigenen Ordner wie /ar/ und die Hauptsprache bleibt ohne Ordner. Setz dieselben Tags in jede Version der Seite",
+    "test": "Prüf deine vorhandenen Tags",
+    "addr": "Adresse der Seite",
+    "paste": "Code der Seite einfügen",
+    "e": {
+     "none": "In diesem Code gibt es keine hreflang-Tags",
+     "code": "Dieser Sprachcode stimmt nicht",
+     "abs": "Die Adresse muss vollständig sein und mit https beginnen",
+     "dup": "Diese Sprache kommt zweimal mit verschiedenen Adressen vor",
+     "self": "Die Seite verweist nicht auf sich selbst",
+     "xdef": "Es fehlt ein x-default für alle anderen Besucher",
+     "ok": "Keine Fehler auf dieser Seite. Prüf die anderen Versionen genauso"
+    }
    }
   }
  }

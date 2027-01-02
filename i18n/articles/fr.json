@@ -35,7 +35,8 @@
   "tl": "Outils",
   "tlU": "Utiliser",
   "tlA": "Lire l’article",
-  "tlS": "J’ai créé plus de 52 outils gratuits, utilisés par des milliers de personnes dans le monde"
+  "tlS": "J’ai créé plus de 52 outils gratuits, utilisés par des milliers de personnes dans le monde",
+  "date3": "2 janvier 2027"
  },
  "a": {
   "fix": {
@@ -831,6 +832,513 @@
     "no": "Position désactivée",
     "here": "Ma position",
     "title": "Qibla depuis {c}"
+   }
+  },
+  "cost": {
+   "t": "Calcul du coût de revient et de la marge : outil gratuit",
+   "d": "Entrez l’achat, l’emballage, la livraison et la publicité. Voyez votre vrai bénéfice par commande et le prix minimum sans perte. Gratuit avec fichier Excel.",
+   "h": "Combien vous coûte vraiment votre produit ?",
+   "p": "Vous vendez beaucoup et l’argent disparaît quand même ? Mettez vos chiffres dans l’outil et déplacez le prix. Vous verrez où part chaque morceau et ce qu’il vous reste",
+   "b": "Calculer mon bénéfice",
+   "th": "Calculateur de coût de revient",
+   "c": [
+    "Le prix semble laisser un beau bénéfice",
+    "Puis chaque petit frais en croque un bout",
+    "Déplacez le prix jusqu’à ce qu’il vous reste quelque chose",
+    "Maintenant chaque commande vous rapporte"
+   ],
+   "s": [
+    [
+     "Les frais qu’on oublie",
+     "Le prix d’achat n’est que la première ligne. Le reste se cache dans de petits paiements de tous les jours",
+     [
+      "Le carton, le ruban adhésif et la carte de remerciement",
+      "La publicité qui a amené l’acheteur",
+      "La commission du service de paiement",
+      "La commande revenue alors que vous aviez déjà payé la livraison"
+     ]
+    ],
+    [
+     "Comment lire le résultat",
+     "Au prix minimum, vous ne gagnez rien et ne perdez rien. Toute remise en dessous sort de votre poche",
+     "Le prix pour votre marge vous laisse le bénéfice que vous avez choisi une fois tous les frais payés"
+    ],
+    [
+     "Gagner plus avec la même commande",
+     [
+      "Proposez un deuxième produit qui tient dans le même carton",
+      "Fixez un minimum pour la livraison gratuite",
+      "Confirmez la commande par message avant de l’expédier",
+      "Demandez un prix à deux fournisseurs d’emballage tous les quelques mois"
+     ],
+     "Je gère Wamory, une boutique en ligne pour les mamans et les bébés. Je regarde le bénéfice d’une commande avant de regarder leur nombre"
+    ]
+   ],
+   "q": [
+    [
+     "Quelle est une bonne marge ?",
+     "Cela change d’un produit à l’autre. Partez de la marge qui couvre vos frais fixes et vous laisse un salaire. Comparez-la ensuite aux prix de votre marché"
+    ],
+    [
+     "Faut-il compter mon temps ?",
+     "Oui. Ajoutez pour vous un montant mensuel dans les frais fixes. Une activité qui ne tient que si vous travaillez gratuitement n’est pas encore rentable"
+    ],
+    [
+     "Mes chiffres sont-ils envoyés quelque part ?",
+     "Non. Le calcul se fait dans votre navigateur et rien n’est envoyé"
+    ]
+   ],
+   "x": {
+    "cur": "Devise",
+    "f": [
+     "Prix d’achat à l’unité",
+     "Emballage",
+     "Livraison à votre charge",
+     "Publicité par commande",
+     "Commission de paiement %",
+     "Commandes retournées %",
+     "Frais fixes par mois",
+     "Commandes par mois"
+    ],
+    "price": "Prix de vente",
+    "want": "Marge souhaitée",
+    "out": [
+     "Bénéfice par commande",
+     "Prix minimum sans perte",
+     "Prix pour votre marge",
+     "Bénéfice par mois"
+    ],
+    "part": [
+     "Produit",
+     "Emballage",
+     "Livraison",
+     "Publicité",
+     "Commission de paiement",
+     "Retours",
+     "Frais fixes",
+     "Votre bénéfice"
+    ],
+    "lose": "À ce prix, vous perdez de l’argent à chaque commande",
+    "thin": "Vous gagnez un peu, mais moins que la marge souhaitée",
+    "win": "Ce prix atteint la marge souhaitée",
+    "hint": "Une commande retournée compte la livraison aller et retour et le produit revient en stock. Les taxes ne sont pas incluses. Le fichier Excel garde les formules pour que vous puissiez changer les chiffres plus tard"
+   }
+  },
+  "ads": {
+   "t": "Des clics mais pas de ventes ? Trouvez la cause gratuitement",
+   "d": "Beaucoup de clics et personne n’achète ? Entrez huit chiffres de votre compte publicitaire et voyez où partent les acheteurs, avec trois pistes. Gratuit.",
+   "h": "Votre publicité attire des clics mais aucune vente. D’où vient le problème ?",
+   "p": "La publicité n’est pas toujours en cause. Mettez vos chiffres dans l’outil et regardez les gens passer de l’annonce à la commande. L’endroit où ils partent devient rouge et vous recevez trois étapes pour y remédier",
+   "b": "Examiner mes publicités",
+   "th": "Le docteur des publicités",
+   "c": [
+    "Les clics arrivent et le panier reste vide",
+    "Les gens partent surtout à un endroit précis",
+    "Trouvez cet endroit avant de changer quoi que ce soit",
+    "Colmatez-le et les mêmes clics apportent des commandes"
+   ],
+   "s": [
+    [
+     "Quatre endroits où l’acheteur s’en va",
+     [
+      "Devant l’annonce. Il la voit et ne se sent pas concerné",
+      "En chemin. La page est lente et il la ferme avant qu’elle s’ouvre",
+      "Sur la page. Il manque le prix, les photos ou la confiance",
+      "Au paiement. Les frais de livraison le surprennent ou le formulaire est trop long"
+     ]
+    ],
+    [
+     "À vérifier avant d’augmenter le budget",
+     "Un budget plus gros envoie plus de monde vers la même fuite",
+     [
+      "Ouvrez l’annonce sur votre téléphone en données mobiles et comptez les secondes",
+      "Achetez chez vous jusqu’à la dernière étape",
+      "Vérifiez que la page reprend la promesse de l’annonce"
+     ]
+    ],
+    [
+     "Quand faut-il attendre",
+     "Quelques dizaines de clics ne prouvent rien. Attendez au moins cent clics avant de juger",
+     "Changez une seule chose à la fois. Si vous modifiez l’annonce et la page ensemble, vous ne saurez pas ce qui a marché"
+    ]
+   ],
+   "q": [
+    [
+     "Combien de clics faut-il pour une vente ?",
+     "Cela dépend du prix et du produit. Si deux visiteurs sur cent achètent, il faut environ cinquante visites par commande. Utilisez vos propres chiffres dès que vous en avez"
+    ],
+    [
+     "Pourquoi y a-t-il plus de clics que de visites ?",
+     "Certains ferment la page avant qu’elle charge et d’autres touchent l’annonce par erreur. Un grand écart signale souvent une page lente ou un code de suivi qui ne marche pas"
+    ],
+    [
+     "Faut-il arrêter la publicité ?",
+     "Arrêtez-la si une commande coûte plus qu’elle ne rapporte et que les chiffres sont suffisants. Colmatez d’abord la fuite puis relancez avec un petit budget"
+    ]
+   ],
+   "x": {
+    "cur": "Devise",
+    "f": [
+     "Dépenses publicitaires",
+     "Affichages de l’annonce",
+     "Clics sur le lien",
+     "Visites de la page",
+     "Ajouts au panier",
+     "Commandes",
+     "Panier moyen",
+     "Marge avant publicité %"
+    ],
+    "step": [
+     "Cliquer sur l’annonce",
+     "Ouvrir la page",
+     "Ajouter au panier",
+     "Finaliser la commande"
+    ],
+    "each": "Coût d’une commande",
+    "max": "Le maximum à payer pour une commande",
+    "rx": "Ordonnance",
+    "pic": "Télécharger l’ordonnance",
+    "hint": "Les seuils utilisés par l’outil sont approximatifs et varient selon les marchés. Vos anciens chiffres restent toujours un meilleur repère",
+    "r": {
+     "few": [
+      "Il est trop tôt pour juger",
+      [
+       "Laissez tourner l’annonce jusqu’à cent clics",
+       "Ne changez ni l’audience ni l’image pour l’instant",
+       "Vérifiez que votre suivi enregistre une commande test"
+      ]
+     ],
+     "ad": [
+      "Le problème vient de l’annonce",
+      [
+       "Montrez le produit en action dès la première seconde",
+       "Écrivez un seul avantage clair au lieu d’une liste",
+       "Essayez trois images différentes avec le même texte"
+      ]
+     ],
+     "load": [
+      "Les gens cliquent et la page ne s’ouvre pas",
+      [
+       "Allégez les images de la page",
+       "Retirez les pop-ups et les modules qui la ralentissent",
+       "Vérifiez que le lien et le code de suivi fonctionnent"
+      ]
+     ],
+     "page": [
+      "Ils visitent la page et rien ne les pousse à acheter",
+      [
+       "Placez le prix et le délai de livraison vers le haut",
+       "Ajoutez de vraies photos et des avis de vrais clients",
+       "Reprenez l’offre de l’annonce dès la première ligne de la page"
+      ]
+     ],
+     "pay": [
+      "Ils remplissent le panier et partent avant de payer",
+      [
+       "Affichez les frais de livraison avant la dernière étape",
+       "Demandez seulement le nom, le téléphone et l’adresse",
+       "Ajoutez le moyen de paiement habituel de vos clients"
+      ]
+     ],
+     "math": [
+      "Le parcours est bon, mais la commande coûte trop cher",
+      [
+       "Augmentez le panier moyen avec un lot ou un deuxième produit",
+       "Montrez de nouveau l’annonce à ceux qui ont rempli un panier",
+       "Revoyez votre prix et le coût de votre produit"
+      ]
+     ],
+     "good": [
+      "Vos publicités sont rentables",
+      [
+       "Augmentez un peu le budget tous les quelques jours",
+       "Préparez une nouvelle image avant que les gens se lassent de celle-ci",
+       "Surveillez le coût d’une commande et pas seulement les clics"
+      ]
+     ]
+    }
+   }
+  },
+  "app": {
+   "t": "Transformer un site web en application : gratuit et prêt",
+   "d": "Ajoutez votre logo et voyez votre site en application sur un téléphone. Téléchargez les icônes, le manifest et la page hors ligne. Gratuit, sans inscription.",
+   "h": "Transformez votre site en application mobile",
+   "p": "Ajoutez votre logo et regardez votre site s’ouvrir depuis sa propre icône sur le téléphone ci-dessous. Téléchargez ensuite les fichiers et mettez-les sur votre site. Vos visiteurs pourront l’ajouter à leur écran d’accueil sans passer par un store",
+   "b": "Voir mon application",
+   "th": "Générateur d’application à partir d’un site",
+   "c": [
+    "Votre site se cache derrière une adresse qu’on oublie",
+    "Trois petits fichiers lui donnent une icône",
+    "Il s’ouvre en plein écran comme une vraie application",
+    "Et il répond même quand internet est coupé"
+   ],
+   "s": [
+    [
+     "Trois chemins vers une application",
+     [
+      "Une application web. Votre site avec une icône et le plein écran. C’est gratuit et rapide et c’est ce que l’outil vous prépare",
+      "Une application de store qui ouvre votre site. Le même site dans Google Play",
+      "Une application native. Elle est conçue dès le départ pour le téléphone et c’est la plus longue à créer"
+     ]
+    ],
+    [
+     "Mettre les fichiers sur votre site",
+     [
+      "Décompressez le fichier et envoyez tout dans le dossier principal de votre site",
+      "Copiez les lignes de head.html dans le head de chaque page",
+      "Ouvrez votre site sur un téléphone en HTTPS",
+      "Choisissez « Ajouter à l’écran d’accueil » dans le menu du navigateur"
+     ],
+     "Si votre site est sur une plateforme toute faite, vérifiez d’abord qu’elle permet d’envoyer des fichiers dans le dossier principal"
+    ],
+    [
+     "Ce que demande Google Play",
+     "Un nouveau compte développeur personnel doit passer par un test fermé avec au moins 12 testeurs pendant 14 jours d’affilée avant de publier",
+     "Invitez quelques personnes de plus car le compte baisse dès que quelqu’un part"
+    ]
+   ],
+   "q": [
+    [
+     "Est-ce que cela marche sur iPhone ?",
+     "Oui. Le visiteur ouvre le site dans Safari et choisit « Sur l’écran d’accueil » dans le menu de partage. Certaines fonctions manquent par rapport à Android"
+    ],
+    [
+     "Est-ce que j’obtiens un fichier APK ?",
+     "Non. L’outil crée les fichiers d’une application web. Pour un fichier destiné au store, vous pouvez passer votre site terminé dans un outil gratuit comme Bubblewrap de Google"
+    ],
+    [
+     "L’application se met-elle à jour toute seule ?",
+     "Oui. Elle ouvre votre vrai site, donc chaque modification publiée y apparaît"
+    ]
+   ],
+   "x": {
+    "name": "Nom de l’application",
+    "demo": "Petit Coin",
+    "logo": "Ajoutez votre logo",
+    "bad": "Cette image ne s’est pas ouverte. Essayez un fichier PNG ou JPG",
+    "color": "Couleur",
+    "ask": "Quel chemin vous convient ?",
+    "qs": [
+     "Les visiteurs reviennent chaque semaine",
+     "Ils en ont besoin sans internet",
+     "Elle doit être dans Google Play",
+     "Elle a besoin du Bluetooth ou de la position en arrière-plan"
+    ],
+    "tap": "Ouvrir l’application",
+    "hint": "La page hors ligne apparaît quand la connexion manque. Pour que vos pages entières marchent hors ligne, chacune doit être enregistrée dans le service worker",
+    "off": [
+     "Vous êtes hors ligne",
+     "Vérifiez votre connexion et réessayez",
+     "Réessayer"
+    ],
+    "how": [
+     "Envoyez tous les fichiers et le dossier icons dans le dossier principal de votre site",
+     "Copiez les lignes de head.html dans le head de chaque page",
+     "Le site doit être en HTTPS",
+     "Ouvrez le site sur votre téléphone et choisissez « Ajouter à l’écran d’accueil » dans le menu du navigateur",
+     "Si vous avez déjà un fichier nommé sw.js, ne le remplacez pas avant d’avoir fusionné les deux"
+    ],
+    "r": {
+     "site": [
+      "Votre site suffit pour l’instant",
+      "Rendez-le d’abord rapide sur téléphone. Une icône ne sert à rien si les gens ne viennent qu’une fois"
+     ],
+     "pwa": [
+      "Une application web vous convient",
+      "Vous avez une icône, le plein écran et une page hors ligne sans store et sans frais"
+     ],
+     "play": [
+      "L’application web puis le store",
+      "Commencez par ces fichiers. Ensuite, préparez le site pour Google Play avec un outil comme Bubblewrap"
+     ],
+     "native": [
+      "Il vous faut une application native",
+      "Ces fonctions demandent une application conçue pour le téléphone. En attendant, testez l’idée avec l’application web"
+     ]
+    }
+   }
+  },
+  "ae": {
+   "t": "10 expressions After Effects à copier avec aperçu en direct",
+   "d": "Wiggle, rebond, boucle, compteur et machine à écrire. Bougez les curseurs, voyez le mouvement et copiez l’expression avec vos valeurs. Fiche gratuite.",
+   "h": "10 expressions After Effects qui font gagner des heures",
+   "p": "Une ligne peut remplacer cent images clés. Bougez les curseurs et regardez le mouvement changer sous vos yeux. Quand il vous plaît, copiez le code avec vos valeurs",
+   "b": "Essayer les expressions",
+   "th": "Fiche d’expressions animée",
+   "c": [
+    "Chaque petit geste demande une image clé de plus",
+    "Une ligne de code les remplace",
+    "Et tout se met à bouger",
+    "Changez un nombre et tout le mouvement suit"
+   ],
+   "s": [
+    [
+     "Ajouter une expression",
+     [
+      "Sélectionnez le calque et ouvrez la propriété à animer",
+      "Maintenez Alt sous Windows ou Option sur Mac et cliquez sur le chronomètre",
+      "Collez le code dans le champ qui apparaît",
+      "Cliquez en dehors du champ et appuyez sur la barre d’espace"
+     ]
+    ],
+    [
+     "En cas d’erreur",
+     [
+      "Vérifiez que vous avez collé le code sur la propriété indiquée sur la carte",
+      "Ouvrez les paramètres du projet et choisissez le moteur d’expressions JavaScript",
+      "Le dépassement, la boucle et le décalage ont besoin d’au moins deux images clés sur la propriété"
+     ]
+    ],
+    [
+     "Où je les utilise",
+     "Je mets un wiggle léger sur les images fixes pour garder la scène vivante et un compteur pour les chiffres de chaque vidéo de bilan",
+     "Le dépassement est celui que j’utilise le plus. Le logo se pose comme s’il avait du poids"
+    ]
+   ],
+   "q": [
+    [
+     "Marchent-elles dans Premiere Pro ?",
+     "Non. Les expressions fonctionnent dans After Effects. Vous pouvez y créer le mouvement puis l’enregistrer comme modèle pour Premiere Pro"
+    ],
+    [
+     "Les expressions ralentissent-elles le projet ?",
+     "Quelques-unes, non. Si vous en avez beaucoup sur des calques lourds, convertissez-les en images clés depuis le menu Animation une fois le travail fini"
+    ],
+    [
+     "La machine à écrire marche-t-elle avec l’arabe ?",
+     "Oui. Elle dévoile le vrai texte lettre par lettre et After Effects relie les lettres. Choisissez d’abord un moteur de texte qui prend en charge l’arabe"
+    ]
+   ],
+   "x": {
+    "on": "À placer sur",
+    "all": "Télécharger les dix",
+    "word": "Bonjour à tous",
+    "hint": "L’aperçu montre la même idée sur une petite forme. Les tailles dans votre projet dépendent de celle de votre composition",
+    "k": [
+     "Vitesse",
+     "Force",
+     "Vitesse de retour au calme",
+     "Hauteur",
+     "Nombre final",
+     "Secondes",
+     "Lettres par seconde",
+     "Décalage entre les calques",
+     "Opacité minimale"
+    ],
+    "n": [
+     [
+      "Wiggle",
+      "Agite doucement le calque sans aucune image clé"
+     ],
+     [
+      "Dépassement élastique",
+      "Dépasse un peu la dernière image clé puis s’y pose"
+     ],
+     [
+      "Balle qui rebondit",
+      "Tombe et rebondit moins haut à chaque fois"
+     ],
+     [
+      "Rotation sans fin",
+      "Tourne toujours à la même vitesse"
+     ],
+     [
+      "Boucle aller et retour",
+      "Rejoue vos images clés en avant puis en arrière"
+     ],
+     [
+      "Compteur de nombres",
+      "Compte de zéro jusqu’à votre nombre avec séparateur de milliers"
+     ],
+     [
+      "Machine à écrire",
+      "Écrit le texte lettre par lettre"
+     ],
+     [
+      "Calques qui se suivent",
+      "Chaque copie du calque démarre un peu après la précédente"
+     ],
+     [
+      "Pulsation",
+      "Apparaît et s’estompe comme une respiration"
+     ],
+     [
+      "Orbite",
+      "Déplace le calque en cercle autour de sa place"
+     ]
+    ]
+   }
+  },
+  "lang": {
+   "t": "Générateur et vérificateur hreflang pour site multilingue",
+   "d": "Choisissez vos langues et copiez les balises hreflang, le sitemap et le menu de langues. Collez ensuite votre page pour trouver les erreurs. Gratuit.",
+   "h": "Offrez à chaque visiteur votre page dans sa langue",
+   "p": "Choisissez vos langues dans l’outil et copiez les balises qui disent à Google quelle page est pour qui. Vous avez déjà des balises ? Collez-les et voyez ce qui cloche",
+   "b": "Créer mes balises",
+   "th": "Générateur et vérificateur hreflang",
+   "c": [
+    "Un visiteur tombe sur une page qu’il ne peut pas lire",
+    "Donnez à chaque langue sa propre page",
+    "Reliez chaque version à toutes les autres",
+    "Chaque visiteur arrive enfin sur la bonne page"
+   ],
+   "s": [
+    [
+     "À quoi sert hreflang",
+     "Il indique à Google que ces pages disent la même chose dans des langues différentes. Google peut alors montrer la page française à une personne qui cherche en français",
+     "Il n’améliore pas votre classement à lui seul et ne traduit rien"
+    ],
+    [
+     "Trois règles souvent oubliées",
+     [
+      "Chaque page cite toutes les versions et se cite elle-même",
+      "Si une page renvoie vers une autre, l’autre doit renvoyer vers elle",
+      "L’adresse est complète et commence par https"
+     ]
+    ],
+    [
+     "Plus que des balises",
+     [
+      "Traduisez le titre et la description car ils apparaissent dans les résultats de recherche",
+      "Laissez le visiteur changer de langue avec un lien clair et ne le redirigez pas de force",
+      "L’arabe, le persan et l’ourdou demandent une page qui commence à droite"
+     ],
+     "Ce site existe en 15 langues sur un hébergement gratuit. Chaque page porte des balises créées de la même façon"
+    ]
+   ],
+   "q": [
+    [
+     "Faut-il utiliser en ou en-US ?",
+     "Utilisez en si une seule page anglaise convient à tout le monde. Ajoutez le pays seulement s’il a une page différente avec un autre prix ou d’autres mots"
+    ],
+    [
+     "Qu’est-ce que x-default ?",
+     "C’est la page pour ceux dont vous n’avez pas la langue. La plupart des sites y mettent la page anglaise ou une page de choix de langue"
+    ],
+    [
+     "Des balises dans la page ou dans le sitemap ?",
+     "Choisissez l’un des deux. Pour Google, le résultat est le même. Le sitemap est plus simple quand vous avez beaucoup de pages"
+    ]
+   ],
+   "x": {
+    "site": "Votre site",
+    "path": "La page après le domaine",
+    "pick": "Vos langues",
+    "main": "Langue principale sans dossier",
+    "see": "Vos pages reliées entre elles dans toutes les langues",
+    "hint": "Chaque langue a son propre dossier comme /ar/ et la langue principale reste sans dossier. Mettez les mêmes balises dans chaque version de la page",
+    "test": "Vérifiez vos balises actuelles",
+    "addr": "Adresse de la page",
+    "paste": "Collez le code de la page",
+    "e": {
+     "none": "Il n’y a aucune balise hreflang dans ce code",
+     "code": "Ce code de langue n’est pas correct",
+     "abs": "L’adresse doit être complète et commencer par https",
+     "dup": "Cette langue apparaît deux fois avec des adresses différentes",
+     "self": "La page ne se cite pas elle-même",
+     "xdef": "Il manque un x-default pour les autres visiteurs",
+     "ok": "Aucune erreur sur cette page. Vérifiez les autres versions de la même façon"
+    }
    }
   }
  }

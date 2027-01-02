@@ -35,7 +35,8 @@
   "tl": "Alat",
   "tlU": "Guna alat",
   "tlA": "Baca artikel",
-  "tlS": "Saya telah membina lebih 52 alat percuma yang digunakan oleh ribuan orang di seluruh dunia"
+  "tlS": "Saya telah membina lebih 52 alat percuma yang digunakan oleh ribuan orang di seluruh dunia",
+  "date3": "2 Januari 2027"
  },
  "a": {
   "fix": {
@@ -831,6 +832,513 @@
     "no": "Lokasi dimatikan",
     "here": "Lokasi saya",
     "title": "Kiblat dari {c}"
+   }
+  },
+  "cost": {
+   "t": "Kalkulator Kos Produk dan Untung Setiap Pesanan Percuma",
+   "d": "Masukkan harga beli, bungkusan, penghantaran dan iklan. Lihat untung sebenar setiap pesanan dan harga jual paling rendah tanpa rugi. Percuma dengan Excel.",
+   "h": "Berapa sebenarnya kos produk anda?",
+   "p": "Jualan banyak tetapi duit tetap hilang? Masukkan angka anda dan gerakkan harga. Anda akan nampak ke mana setiap bahagian pergi dan berapa yang tinggal untuk anda",
+   "b": "Kira untung saya",
+   "th": "Kalkulator kos produk",
+   "c": [
+    "Harga itu nampak seperti untung besar",
+    "Kemudian setiap kos kecil menggigit sedikit",
+    "Gerakkan harga sehingga ada baki untuk anda",
+    "Kini setiap pesanan menambah duit anda"
+   ],
+   "s": [
+    [
+     "Kos yang selalu dilupakan",
+     "Harga beli hanyalah baris pertama. Selebihnya tersembunyi dalam bayaran kecil setiap hari",
+     [
+      "Kotak, pita pelekat dan kad terima kasih",
+      "Iklan yang membawa pembeli",
+      "Caj syarikat pembayaran",
+      "Pesanan yang dipulangkan selepas anda membayar penghantaran"
+     ]
+    ],
+    [
+     "Cara membaca hasilnya",
+     "Pada harga paling rendah anda tidak untung dan tidak rugi. Sebarang diskaun di bawahnya keluar dari poket anda sendiri",
+     "Harga untuk margin anda pula meninggalkan untung yang anda pilih selepas semua kos ditolak"
+    ],
+    [
+     "Dapatkan lebih daripada pesanan yang sama",
+     [
+      "Tawarkan produk kedua yang muat dalam kotak yang sama",
+      "Tetapkan jumlah minimum untuk penghantaran percuma",
+      "Sahkan pesanan melalui mesej sebelum menghantarnya",
+      "Minta harga daripada dua pembekal bungkusan setiap beberapa bulan"
+     ],
+     "Saya mengurus Wamory, kedai dalam talian untuk ibu dan bayi. Saya melihat untung satu pesanan dahulu sebelum melihat jumlah pesanan"
+    ]
+   ],
+   "q": [
+    [
+     "Berapakah margin untung yang baik?",
+     "Ia berbeza mengikut produk. Mulakan dengan margin yang menampung kos tetap dan memberi anda gaji. Kemudian bandingkan dengan harga di pasaran anda"
+    ],
+    [
+     "Perlukah saya mengira masa saya sendiri?",
+     "Ya. Tambah jumlah bulanan untuk diri anda dalam kos tetap. Perniagaan yang hanya berjalan apabila anda bekerja percuma belum lagi untung"
+    ],
+    [
+     "Adakah angka saya dihantar ke mana-mana?",
+     "Tidak. Pengiraan berlaku dalam pelayar anda dan tiada apa yang dihantar"
+    ]
+   ],
+   "x": {
+    "cur": "Mata wang",
+    "f": [
+     "Harga beli seunit",
+     "Bungkusan",
+     "Penghantaran yang anda bayar",
+     "Iklan bagi setiap pesanan",
+     "Caj pembayaran %",
+     "Pesanan dipulangkan %",
+     "Kos tetap sebulan",
+     "Pesanan sebulan"
+    ],
+    "price": "Harga jual",
+    "want": "Margin untung yang saya mahu",
+    "out": [
+     "Untung setiap pesanan",
+     "Harga paling rendah tanpa rugi",
+     "Harga untuk margin anda",
+     "Untung sebulan"
+    ],
+    "part": [
+     "Produk",
+     "Bungkusan",
+     "Penghantaran",
+     "Iklan",
+     "Caj pembayaran",
+     "Pemulangan",
+     "Kos tetap",
+     "Untung anda"
+    ],
+    "lose": "Pada harga ini anda rugi dalam setiap pesanan",
+    "thin": "Anda untung sedikit tetapi kurang daripada margin yang dimahukan",
+    "win": "Harga ini mencapai margin yang anda mahu",
+    "hint": "Pesanan yang dipulangkan dikira dengan penghantaran pergi dan balik dan produk kembali ke rak. Cukai tidak termasuk. Fail Excel mengekalkan formula supaya anda boleh menukar angka kemudian"
+   }
+  },
+  "ads": {
+   "t": "Iklan Ada Klik Tetapi Tiada Jualan? Cari Puncanya Percuma",
+   "d": "Banyak klik tetapi tiada yang membeli? Masukkan lapan angka daripada akaun iklan dan lihat di mana pembeli pergi, serta tiga langkah untuk membaikinya.",
+   "h": "Iklan anda dapat klik tetapi tiada jualan. Di mana masalahnya?",
+   "p": "Bukan selalu salah iklan. Masukkan angka anda dan lihat orang bergerak daripada iklan hingga ke pesanan. Tempat mereka pergi akan menjadi merah dan anda mendapat tiga langkah untuk membaikinya",
+   "b": "Periksa iklan saya",
+   "th": "Doktor iklan",
+   "c": [
+    "Klik masuk tetapi troli tetap kosong",
+    "Ramai yang keluar di satu tempat",
+    "Cari tempat itu sebelum menukar apa-apa",
+    "Tutup kebocoran itu dan klik yang sama membawa pesanan"
+   ],
+   "s": [
+    [
+     "Empat tempat pembeli pergi",
+     [
+      "Pada iklan. Mereka melihatnya tetapi tidak rasa ia untuk mereka",
+      "Dalam perjalanan. Halaman lambat dan mereka menutupnya sebelum terbuka",
+      "Di halaman. Harga, gambar atau kepercayaan tidak mencukupi",
+      "Semasa membayar. Kos penghantaran mengejutkan atau borang terlalu panjang"
+     ]
+    ],
+    [
+     "Semak ini sebelum menaikkan bajet",
+     "Bajet lebih besar hanya menghantar lebih ramai orang ke kebocoran yang sama",
+     [
+      "Buka iklan pada telefon anda dengan data mudah alih dan kira saatnya",
+      "Beli daripada kedai anda sendiri hingga langkah terakhir",
+      "Pastikan halaman mengulang janji dalam iklan"
+     ]
+    ],
+    [
+     "Bila perlu menunggu",
+     "Beberapa puluh klik tidak membuktikan apa-apa. Tunggu sekurang-kurangnya seratus klik sebelum membuat keputusan",
+     "Tukar satu perkara pada satu masa. Jika iklan dan halaman ditukar serentak, anda tidak akan tahu yang mana berkesan"
+    ]
+   ],
+   "q": [
+    [
+     "Berapa klik diperlukan untuk satu jualan?",
+     "Bergantung pada harga dan produk. Jika dua daripada seratus pelawat membeli, anda perlukan kira-kira lima puluh lawatan bagi setiap pesanan. Gunakan angka anda sendiri sebaik sahaja ada"
+    ],
+    [
+     "Mengapa klik lebih banyak daripada lawatan?",
+     "Ada yang menutup halaman sebelum ia dimuatkan dan ada yang tertekan. Beza yang besar biasanya bermaksud halaman lambat atau kod penjejakan tidak berfungsi"
+    ],
+    [
+     "Patutkah saya hentikan iklan?",
+     "Hentikan jika satu pesanan lebih mahal daripada pulangannya dan angkanya sudah mencukupi. Tutup kebocoran dahulu dan mulakan semula dengan bajet kecil"
+    ]
+   ],
+   "x": {
+    "cur": "Mata wang",
+    "f": [
+     "Belanja iklan",
+     "Kali iklan dipaparkan",
+     "Klik pautan",
+     "Lawatan halaman",
+     "Dimasukkan ke troli",
+     "Pesanan",
+     "Nilai purata pesanan",
+     "Margin untung sebelum iklan %"
+    ],
+    "step": [
+     "Klik iklan",
+     "Buka halaman",
+     "Masukkan ke troli",
+     "Lengkapkan pesanan"
+    ],
+    "each": "Kos satu pesanan",
+    "max": "Jumlah tertinggi yang boleh dibayar bagi satu pesanan",
+    "rx": "Preskripsi",
+    "pic": "Muat turun preskripsi",
+    "hint": "Had yang dibandingkan hanyalah anggaran dan berbeza mengikut pasaran. Angka anda yang lepas sentiasa panduan yang lebih baik",
+    "r": {
+     "few": [
+      "Masih terlalu awal untuk menilai",
+      [
+       "Biarkan iklan berjalan sehingga mendapat seratus klik",
+       "Jangan tukar sasaran atau gambar sekarang",
+       "Pastikan penjejakan merekod pesanan percubaan"
+      ]
+     ],
+     "ad": [
+      "Masalahnya pada iklan itu sendiri",
+      [
+       "Tunjukkan produk sedang digunakan pada saat pertama",
+       "Tulis satu manfaat yang jelas dan bukan senarai panjang",
+       "Cuba tiga gambar berbeza dengan teks yang sama"
+      ]
+     ],
+     "load": [
+      "Orang klik tetapi halaman tidak terbuka",
+      [
+       "Kecilkan saiz gambar pada halaman",
+       "Buang tetingkap timbul dan tambahan yang melambatkannya",
+       "Pastikan pautan dan kod penjejakan berfungsi"
+      ]
+     ],
+     "page": [
+      "Mereka melawat tetapi tiada yang mendorong mereka membeli",
+      [
+       "Letakkan harga dan tempoh penghantaran di bahagian atas",
+       "Tambah gambar sebenar dan ulasan pelanggan sebenar",
+       "Ulang tawaran iklan pada baris pertama halaman"
+      ]
+     ],
+     "pay": [
+      "Mereka mengisi troli dan pergi sebelum membayar",
+      [
+       "Tunjukkan kos penghantaran sebelum langkah terakhir",
+       "Minta nama, telefon dan alamat sahaja",
+       "Tambah cara bayaran yang biasa digunakan pelanggan anda"
+      ]
+     ],
+     "math": [
+      "Laluannya baik tetapi kos pesanan terlalu tinggi",
+      [
+       "Naikkan nilai pesanan dengan pakej atau produk kedua",
+       "Tunjukkan semula iklan kepada orang yang mengisi troli",
+       "Semak semula harga dan kos produk anda"
+      ]
+     ],
+     "good": [
+      "Iklan anda sudah untung",
+      [
+       "Naikkan bajet sedikit demi sedikit setiap beberapa hari",
+       "Sediakan gambar baharu sebelum orang jemu dengan yang ini",
+       "Pantau kos setiap pesanan dan bukan hanya jumlah klik"
+      ]
+     ]
+    }
+   }
+  },
+  "app": {
+   "t": "Tukar Laman Web Jadi Aplikasi Percuma dengan Fail Siap",
+   "d": "Muat naik logo dan lihat laman web anda sebagai aplikasi di telefon. Muat turun ikon, manifest dan halaman luar talian. Percuma tanpa pendaftaran.",
+   "h": "Tukar laman web anda menjadi aplikasi di telefon",
+   "p": "Muat naik logo dan lihat laman web anda terbuka daripada ikonnya sendiri pada telefon di bawah. Kemudian muat turun fail dan letakkan di laman web anda. Pelawat boleh menambahnya ke skrin utama tanpa gedung aplikasi",
+   "b": "Lihat aplikasi saya",
+   "th": "Penukar laman web kepada aplikasi",
+   "c": [
+    "Laman web anda berada di sebalik alamat yang orang lupa",
+    "Tiga fail kecil memberinya ikon",
+    "Ia terbuka skrin penuh seperti aplikasi lain",
+    "Dan ia tetap menjawab walaupun internet terputus"
+   ],
+   "s": [
+    [
+     "Tiga jalan ke arah aplikasi",
+     [
+      "Aplikasi web. Laman web anda dengan ikon dan skrin penuh. Percuma dan cepat dan inilah yang alat ini sediakan",
+      "Aplikasi gedung yang membuka laman web anda. Laman web yang sama dalam Google Play",
+      "Aplikasi natif. Dibina khas untuk telefon dari awal dan memakan masa paling lama"
+     ]
+    ],
+    [
+     "Letakkan fail di laman web anda",
+     [
+      "Nyahzip fail dan muat naik semuanya ke folder utama laman web",
+      "Salin baris dalam head.html ke bahagian head setiap halaman",
+      "Buka laman web pada telefon menggunakan HTTPS",
+      "Pilih “Tambah pada skrin utama” daripada menu pelayar"
+     ],
+     "Jika laman web anda menggunakan platform sedia ada, semak dahulu sama ada ia membenarkan fail dimuat naik ke folder utama"
+    ],
+    [
+     "Apa yang Google Play minta",
+     "Akaun pembangun peribadi yang baharu perlu menjalankan ujian tertutup dengan sekurang-kurangnya 12 penguji selama 14 hari berturut-turut sebelum aplikasi boleh diterbitkan",
+     "Jemput beberapa orang tambahan kerana jumlahnya berkurang apabila ada yang keluar"
+    ]
+   ],
+   "q": [
+    [
+     "Adakah ia berfungsi pada iPhone?",
+     "Ya. Pelawat membuka laman web dalam Safari dan memilih “Tambah pada Skrin Utama” daripada menu kongsi. Sesetengah ciri lebih terhad berbanding Android"
+    ],
+    [
+     "Adakah saya mendapat fail APK?",
+     "Tidak. Alat ini menghasilkan fail aplikasi web. Untuk fail gedung, anda boleh memproses laman web yang siap dengan alat percuma seperti Bubblewrap daripada Google"
+    ],
+    [
+     "Adakah aplikasi dikemas kini sendiri?",
+     "Ya. Ia membuka laman web sebenar anda jadi setiap perubahan yang diterbitkan akan muncul di situ"
+    ]
+   ],
+   "x": {
+    "name": "Nama aplikasi",
+    "demo": "Sudut Kecil",
+    "logo": "Muat naik logo anda",
+    "bad": "Gambar ini tidak dapat dibuka. Cuba fail PNG atau JPG",
+    "color": "Warna",
+    "ask": "Jalan mana yang sesuai untuk anda?",
+    "qs": [
+     "Pelawat kembali setiap minggu",
+     "Mereka memerlukannya tanpa internet",
+     "Ia mesti ada dalam Google Play",
+     "Ia memerlukan Bluetooth atau lokasi di latar belakang"
+    ],
+    "tap": "Buka aplikasi",
+    "hint": "Halaman luar talian muncul apabila tiada sambungan. Supaya halaman penuh berfungsi tanpa internet, setiap satunya perlu disimpan dalam service worker",
+    "off": [
+     "Anda di luar talian",
+     "Semak sambungan anda dan cuba lagi",
+     "Cuba lagi"
+    ],
+    "how": [
+     "Muat naik semua fail dan folder icons ke folder utama laman web anda",
+     "Salin baris dalam head.html ke bahagian head setiap halaman",
+     "Laman web mesti menggunakan HTTPS",
+     "Buka laman web pada telefon dan pilih “Tambah pada skrin utama” daripada menu pelayar",
+     "Jika anda sudah ada fail bernama sw.js, jangan gantikannya sebelum menggabungkan kedua-duanya"
+    ],
+    "r": {
+     "site": [
+      "Laman web anda sudah memadai buat masa ini",
+      "Jadikan ia pantas di telefon dahulu. Ikon tidak membantu jika orang hanya datang sekali"
+     ],
+     "pwa": [
+      "Aplikasi web sesuai untuk anda",
+      "Anda mendapat ikon, skrin penuh dan halaman luar talian tanpa gedung dan tanpa yuran"
+     ],
+     "play": [
+      "Aplikasi web dahulu kemudian gedung",
+      "Mulakan dengan fail ini. Selepas itu bungkus laman web untuk Google Play dengan alat seperti Bubblewrap"
+     ],
+     "native": [
+      "Anda memerlukan aplikasi natif",
+      "Ciri ini memerlukan aplikasi yang dibina untuk telefon. Buat masa ini gunakan aplikasi web untuk menguji idea anda"
+     ]
+    }
+   }
+  },
+  "ae": {
+   "t": "10 Ekspresi After Effects untuk Disalin dengan Pratonton",
+   "d": "Wiggle, lantunan, gelung, pembilang dan mesin taip. Gerakkan peluncur, lihat pergerakan secara langsung dan salin ekspresi dengan nilai anda. Percuma.",
+   "h": "10 ekspresi After Effects yang menjimatkan masa anda",
+   "p": "Satu baris boleh menggantikan seratus keyframe. Gerakkan peluncur dan lihat pergerakan berubah di depan mata. Apabila anda suka, salin kod bersama nilai anda",
+   "b": "Cuba ekspresi",
+   "th": "Helaian ekspresi hidup",
+   "c": [
+    "Setiap gerakan kecil memerlukan satu lagi keyframe",
+    "Satu baris kod mengambil tempatnya",
+    "Dan semuanya mula bergerak",
+    "Tukar satu angka dan seluruh gerakan mengikutnya"
+   ],
+   "s": [
+    [
+     "Cara menambah ekspresi",
+     [
+      "Pilih lapisan dan buka sifat yang mahu digerakkan",
+      "Tekan dan tahan Alt pada Windows atau Option pada Mac dan klik ikon jam randik",
+      "Tampal kod dalam kotak yang muncul",
+      "Klik di luar kotak dan tekan bar ruang"
+     ]
+    ],
+    [
+     "Jika muncul ralat",
+     [
+      "Pastikan anda menampalnya pada sifat yang tertulis pada kad",
+      "Buka tetapan projek dan pilih enjin ekspresi JavaScript",
+      "Lajak, gelung dan kelewatan memerlukan sekurang-kurangnya dua keyframe pada sifat itu"
+     ]
+    ],
+    [
+     "Di mana saya menggunakannya",
+     "Saya letak wiggle yang ringan pada gambar pegun supaya babak kekal hidup dan pembilang untuk angka dalam setiap video laporan",
+     "Lajak paling kerap saya gunakan. Logo mendarat seolah-olah mempunyai berat"
+    ]
+   ],
+   "q": [
+    [
+     "Adakah ia berfungsi dalam Premiere Pro?",
+     "Tidak. Ekspresi berfungsi dalam After Effects. Anda boleh bina gerakan di sana dan simpan sebagai templat untuk Premiere Pro"
+    ],
+    [
+     "Adakah ekspresi melambatkan projek?",
+     "Sedikit tidak mengapa. Jika ada banyak pada lapisan yang berat, tukarkannya kepada keyframe melalui menu Animation apabila selesai"
+    ],
+    [
+     "Adakah mesin taip berfungsi dengan bahasa Arab?",
+     "Ya. Ia memaparkan teks sebenar huruf demi huruf dan After Effects menyambungkan hurufnya. Pilih dahulu enjin teks yang menyokong bahasa Arab"
+    ]
+   ],
+   "x": {
+    "on": "Letak pada",
+    "all": "Muat turun kesemuanya",
+    "word": "Helo dunia",
+    "hint": "Pratonton menunjukkan idea yang sama pada bentuk kecil. Ukuran dalam projek anda bergantung pada saiz komposisi",
+    "k": [
+     "Kelajuan",
+     "Kekuatan",
+     "Kepantasan reda",
+     "Ketinggian",
+     "Angka akhir",
+     "Saat",
+     "Huruf sesaat",
+     "Kelewatan antara lapisan",
+     "Kelegapan paling rendah"
+    ],
+    "n": [
+     [
+      "Wiggle",
+      "Menggoyangkan lapisan dengan lembut tanpa sebarang keyframe"
+     ],
+     [
+      "Lajak dan reda",
+      "Terlajak sedikit melepasi keyframe terakhir dan kemudian menetap"
+     ],
+     [
+      "Bola melantun",
+      "Jatuh dan melantun lebih rendah setiap kali"
+     ],
+     [
+      "Putaran tanpa henti",
+      "Berputar selama-lamanya pada kelajuan yang sama"
+     ],
+     [
+      "Gelung pergi dan balik",
+      "Mengulang keyframe anda ke depan dan kemudian ke belakang"
+     ],
+     [
+      "Pembilang nombor",
+      "Mengira dari sifar hingga angka anda dengan pemisah ribu"
+     ],
+     [
+      "Mesin taip",
+      "Menulis teks satu huruf demi satu huruf"
+     ],
+     [
+      "Lapisan berturutan",
+      "Setiap salinan lapisan bermula sedikit lewat daripada yang sebelumnya"
+     ],
+     [
+      "Denyutan",
+      "Timbul dan pudar seperti nafas"
+     ],
+     [
+      "Orbit",
+      "Menggerakkan lapisan dalam bulatan di sekeliling tempatnya"
+     ]
+    ]
+   }
+  },
+  "lang": {
+   "t": "Penjana dan Penyemak Hreflang untuk Laman Berbilang Bahasa",
+   "d": "Pilih bahasa dan salin tag hreflang, peta laman dan menu bahasa. Kemudian tampal halaman anda dan penyemak akan mencari kesilapannya. Percuma.",
+   "h": "Beri setiap pelawat halaman anda dalam bahasa mereka",
+   "p": "Pilih bahasa anda di bawah dan salin tag yang memberitahu Google halaman mana untuk siapa. Sudah ada tag? Tampal dan lihat apa yang salah",
+   "b": "Hasilkan tag saya",
+   "th": "Penjana dan penyemak hreflang",
+   "c": [
+    "Pelawat sampai ke halaman yang tidak dapat dibacanya",
+    "Beri setiap bahasa halamannya sendiri",
+    "Biar setiap versi menunjuk kepada semua yang lain",
+    "Kini setiap pelawat tiba di halaman yang betul"
+   ],
+   "s": [
+    [
+     "Apa fungsi hreflang",
+     "Ia memberitahu Google bahawa halaman ini menyampaikan perkara yang sama dalam bahasa berbeza. Google kemudian boleh menunjukkan halaman Perancis kepada orang yang mencari dalam bahasa Perancis",
+     "Ia tidak menaikkan kedudukan anda dengan sendirinya dan tidak menterjemah apa-apa"
+    ],
+    [
+     "Tiga peraturan yang selalu dilanggar",
+     [
+      "Setiap halaman menyenaraikan semua versi termasuk dirinya sendiri",
+      "Jika satu halaman menunjuk kepada halaman lain, halaman itu mesti menunjuk kembali",
+      "Alamat mesti lengkap dan bermula dengan https"
+     ]
+    ],
+    [
+     "Lebih daripada tag",
+     [
+      "Terjemah tajuk dan keterangan kerana ia muncul dalam hasil carian",
+      "Biar pelawat menukar bahasa melalui pautan yang jelas dan jangan alihkan mereka secara paksa",
+      "Bahasa Arab, Parsi dan Urdu memerlukan halaman yang bermula dari kanan"
+     ],
+     "Laman web ini berjalan dalam 15 bahasa dengan hosting percuma. Setiap halaman membawa tag yang dibuat dengan cara yang sama"
+    ]
+   ],
+   "q": [
+    [
+     "Patutkah saya guna en atau en-US?",
+     "Guna en jika satu halaman Inggeris memadai untuk semua. Tambah negara hanya jika ada halaman berbeza untuknya dengan harga atau perkataan lain"
+    ],
+    [
+     "Apakah x-default?",
+     "Ia halaman untuk sesiapa yang bahasanya tiada di laman anda. Kebanyakan laman menggunakan halaman Inggeris atau halaman untuk memilih bahasa"
+    ],
+    [
+     "Tag dalam halaman atau dalam peta laman?",
+     "Pilih salah satu. Hasilnya sama bagi Google. Peta laman lebih mudah apabila halaman anda banyak"
+    ]
+   ],
+   "x": {
+    "site": "Laman web anda",
+    "path": "Halaman selepas domain",
+    "pick": "Bahasa anda",
+    "main": "Bahasa utama tanpa folder",
+    "see": "Halaman anda yang saling berpaut dalam semua bahasa",
+    "hint": "Setiap bahasa berada dalam foldernya sendiri seperti /ar/ dan bahasa utama kekal tanpa folder. Letakkan tag yang sama dalam setiap versi halaman",
+    "test": "Semak tag yang sudah ada",
+    "addr": "Alamat halaman",
+    "paste": "Tampal kod halaman",
+    "e": {
+     "none": "Tiada tag hreflang dalam kod ini",
+     "code": "Kod bahasa ini tidak betul",
+     "abs": "Alamat mesti lengkap dan bermula dengan https",
+     "dup": "Bahasa ini muncul dua kali dengan alamat berbeza",
+     "self": "Halaman ini tidak menunjuk kepada dirinya sendiri",
+     "xdef": "Tiada x-default untuk pelawat lain",
+     "ok": "Tiada kesilapan pada halaman ini. Semak versi lain dengan cara yang sama"
+    }
    }
   }
  }

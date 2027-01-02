@@ -1,9 +1,11 @@
 """Articles: i18n/articles/<lang>.json -> articles/<slug>/index.html for every language. Called by build.py."""
 import datetime, glob, hashlib, html, json, os, re
 KEYS = {'fix': 'arabic-text-fixer', 'name': 'brand-name-generator', 'logo': 'free-logo-maker', 'qr': 'qr-code-with-logo', 'adhan': 'prayer-times-calendar',
-        'tash': 'remove-arabic-diacritics', 'gpt': 'show-up-in-chatgpt', 'draw': 'animate-logo', 'wa': 'whatsapp-order-page', 'qibla': 'qibla-compass-online'}
+        'tash': 'remove-arabic-diacritics', 'gpt': 'show-up-in-chatgpt', 'draw': 'animate-logo', 'wa': 'whatsapp-order-page', 'qibla': 'qibla-compass-online',
+        'cost': 'product-cost-calculator', 'ads': 'ad-clicks-but-no-sales', 'app': 'turn-website-into-app', 'ae': 'after-effects-expressions', 'lang': 'hreflang-generator'}
 NEW = ('tash', 'gpt', 'draw', 'wa', 'qibla')
-DATES = {k: '2026-12-31' if k in NEW else '2026-12-29' for k in KEYS}
+NEW3 = ('cost', 'ads', 'app', 'ae', 'lang')
+DATES = {k: '2027-01-02' if k in NEW3 else '2026-12-31' if k in NEW else '2026-12-29' for k in KEYS}
 DATE = max(DATES.values())
 SRC = {
  'fix': [('Adobe Community: Using Arabic in After Effects', 'https://community.adobe.com/t5/after-effects-discussions/using-arabic-in-after-effects-2021/m-p/11948859'), ('Adobe Community: the text engine preference and where it went', 'https://community.adobe.com/questions-529/text-engine-missing-from-my-after-effects-type-preferences-42782')],
@@ -15,7 +17,12 @@ SRC = {
  'gpt': [('OpenAI: overview of OpenAI crawlers', 'https://developers.openai.com/api/docs/bots'), ('Google Search Central: AI optimization guide', 'https://developers.google.com/search/docs/fundamentals/ai-optimization-guide'), ('Schema.org: Person', 'https://schema.org/Person')],
  'draw': [('MDN: stroke-dashoffset', 'https://developer.mozilla.org/en-US/docs/Web/SVG/Reference/Attribute/stroke-dashoffset'), ('MDN: prefers-reduced-motion', 'https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion')],
  'wa': [('WhatsApp Help Center: how to use click to chat', 'https://faq.whatsapp.com/5913398998672934')],
- 'qibla': [('NOAA: magnetic declination', 'https://www.ncei.noaa.gov/products/magnetic-declination'), ('IAGA: International Geomagnetic Reference Field', 'https://www.ncei.noaa.gov/products/international-geomagnetic-reference-field'), ('NOAA: solar calculator', 'https://gml.noaa.gov/grad/solcalc/')]}
+ 'qibla': [('NOAA: magnetic declination', 'https://www.ncei.noaa.gov/products/magnetic-declination'), ('IAGA: International Geomagnetic Reference Field', 'https://www.ncei.noaa.gov/products/international-geomagnetic-reference-field'), ('NOAA: solar calculator', 'https://gml.noaa.gov/grad/solcalc/')],
+ 'cost': [('U.S. Small Business Administration: break-even point', 'https://www.sba.gov/counseling/plan-your-business/#breakeven-point')],
+ 'ads': [('Meta Business Help Center: landing page view optimisation', 'https://www.facebook.com/business/help/203012060587398'), ('Meta Business Help Center: clicks and link clicks', 'https://www.facebook.com/business/help/674769555983979')],
+ 'app': [('MDN: making PWAs installable', 'https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Guides/Making_PWAs_installable'), ('web.dev: adding a web app to Google Play', 'https://web.dev/codelabs/pwa-in-play'), ('Play Console Help: testing requirements for new personal accounts', 'https://support.google.com/googleplay/android-developer/answer/14151465')],
+ 'ae': [('Adobe: expression language reference', 'https://helpx.adobe.com/after-effects/using/expression-language-reference.html'), ('Adobe: expression examples', 'https://helpx.adobe.com/after-effects/using/expression-examples.html')],
+ 'lang': [('Google Search Central: localized versions of your pages', 'https://developers.google.com/search/docs/specialty/international/localized-versions'), ('Google Search Central: x-default', 'https://developers.google.com/search/blog/2023/05/x-default')]}
 NAMES = dict(en='English', ar='العربية', de='Deutsch', es='Español', fr='Français', it='Italiano', ja='日本語', ms='Bahasa Melayu', nl='Nederlands', no='Norsk', pt='Português', ru='Русский', sv='Svenska', tr='Türkçe', zh='中文')
 esc = lambda s: html.escape(s, quote=True)
 load = lambda: {os.path.basename(f)[:-5]: json.load(open(f, encoding='utf-8')) for f in glob.glob('i18n/articles/*.json')}
@@ -33,7 +40,12 @@ ART = {
     'adhan': '<svg viewBox="0 0 120 80"><path d="M8 66a52 52 0 0 1 104 0M2 66h116" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="1 7" stroke-linecap="round"/><g class="tl-sun"><circle cx="60" cy="14" r="10"/></g></svg>',
     'qibla': '<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="2 9"/><path class="tl-nd" d="M50 14l11 36H39z"/><circle cx="50" cy="50" r="7"/></svg>',
     'tash': '<p dir="rtl" lang="ar" class="tl-ts"><span>سلام</span><i>َ</i><i>َ</i><i>ٌ</i></p>',
-    'gpt': '<p class="tl-ch"><span>Wisam Asim?</span><em><i></i><i></i><i></i></em></p>',
+    'cost': '<p class="tl-co"><i></i><i></i><i></i><i></i></p>',
+    'ads': '<svg viewBox="0 0 100 100" class="tl-fu"><path d="M6 8h88L62 52v40H38V52z"/><circle cx="44" cy="0" r="6"/><circle cx="56" cy="0" r="6"/><circle cx="50" cy="0" r="6"/></svg>',
+    'app': '<svg viewBox="0 0 100 100" class="tl-ap"><rect x="22" y="0" width="56" height="100" rx="11"/><rect x="27" y="6" width="46" height="88" rx="7" fill="#d4ff3f"/></svg>',
+    'ae': '<svg viewBox="0 0 90 90" class="tl-ex"><path pathLength="1" d="M4 20Q12 20 18 74Q32 2 46 74Q60 42 78 74"/><circle r="8"/></svg>',
+    'lang': '<p class="tl-la"><span>Hello<br>مرحباً<br>你好<br>Hello</span></p>',
+    'gpt': '<p class="tl-ch"><span dir="ltr">Wisam Asim?</span><em><i></i><i></i><i></i></em></p>',
 }
 
 def ver():
@@ -62,7 +74,7 @@ def build(site, langs):
         g = [me, {'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': i + 1, 'name': n, 'item': x} for i, (n, x) in enumerate(crumbs)]}]
         if a:
             g += [{'@type': 'BlogPosting', '@id': url + '#post', 'mainEntityOfPage': url, 'headline': a['h'], 'description': desc, 'image': img, 'inLanguage': l, 'datePublished': DATES[key], 'dateModified': DATES[key], 'author': {'@id': site + '#wisam'}, 'publisher': {'@id': site + '#wisam'}, 'isPartOf': {'@id': site + '#site'}, 'citation': [x for _, x in SRC[key]]},
-                  {'@type': 'WebApplication', 'name': a['th'], 'url': url + '#tool', 'applicationCategory': 'UtilitiesApplication' if key in ('fix', 'adhan', 'tash', 'gpt', 'qibla') else 'BusinessApplication' if key == 'wa' else 'DesignApplication', 'operatingSystem': 'Any', 'browserRequirements': 'JavaScript', 'inLanguage': l, 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'author': {'@id': site + '#wisam'}},
+                  {'@type': 'WebApplication', 'name': a['th'], 'url': url + '#tool', 'applicationCategory': 'UtilitiesApplication' if key in ('fix', 'adhan', 'tash', 'gpt', 'qibla') else 'DeveloperApplication' if key in ('app', 'lang') else 'BusinessApplication' if key in ('wa', 'cost', 'ads') else 'DesignApplication', 'operatingSystem': 'Any', 'browserRequirements': 'JavaScript', 'inLanguage': l, 'isAccessibleForFree': True, 'offers': {'@type': 'Offer', 'price': '0', 'priceCurrency': 'USD'}, 'author': {'@id': site + '#wisam'}},
                   {'@type': 'FAQPage', '@id': url + '#faq', 'inLanguage': l, 'mainEntity': [{'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': r}} for q, r in a['q']]}]
         else: g += [{'@type': 'CollectionPage', '@id': url, 'url': url, 'name': title, 'description': desc, 'inLanguage': l, 'isPartOf': {'@id': site + '#site'}, 'hasPart': [{'@id': url + s + '/#post'} for s in KEYS.values()]}]
         og = {'type': 'article' if a else 'website', 'site_name': 'Wisam Asim', 'title': title, 'description': desc, 'url': url, 'image': img, 'image:width': '1200', 'image:height': '630'}
@@ -85,7 +97,7 @@ def build(site, langs):
 <main id="main">'''
         card = lambda k, s, h, canvas: f'<a href="{home}articles/{s}/">' + (f'<figure data-film="{k}" data-loop="1"><canvas aria-hidden="true"></canvas></figure>' if canvas else f'<img src="{up}art/og-{k}-s.webp" width="640" height="336" loading="lazy" alt="">') + f'<{h}>{esc(d["a"][k]["h"])}</{h}><p>{esc(d["a"][k]["d"])}</p></a>'
         ask = f'<div class="wrap"><section class="ask"><p>{esc(u["ask"])}</p><a class="btn" href="{home}">{esc(u["go"])}</a></section></div>'
-        foot = f'</main>\n<footer class="dk"><div class="wrap"><span>© 2026 Wisam Asim</span><span>{u["ga"]}</span></div></footer>\n</body></html>\n'
+        foot = f'</main>\n<footer class="dk"><div class="wrap"><span>© 2027 Wisam Asim</span><span>{u["ga"]}</span></div></footer>\n</body></html>\n'
         if not a:
             return url, head + f'<div class="wrap hero"><h1>{esc(u["idxH"])}</h1><p class="lead">{esc(u["idxL"])}</p></div><div class="wrap"><section class="tools-h" id="tools"><h2>{esc(u["tl"])}</h2><p>{esc(u["tlS"])}</p></section><div class="kit">' + ''.join(f'<article class="t-{k}"><a class="tl-a" href="{home}articles/{KEYS[k]}/#tool" tabindex="-1" aria-hidden="true">{x}</a><h3>{esc(d["a"][k]["th"])}</h3><div><a class="tl-u" href="{home}articles/{KEYS[k]}/#tool">{esc(u["tlU"])}</a><a class="tl-r" href="{home}articles/{KEYS[k]}/">{esc(u["tlA"])}</a></div></article>' for k, x in ART.items()) + '</div></div><div class="wrap list idx">' + ''.join(card(k, s, 'h2', True) for k, s in KEYS.items()) + '</div>' + ask + foot
         secs = ''
@@ -93,7 +105,7 @@ def build(site, langs):
             secs += f'<section><h2>{esc(h2)}</h2>' + ''.join('<ol>' + ''.join(f'<li><span>{esc(x)}</span></li>' for x in p) + '</ol>' if isinstance(p, list) else f'<p>{esc(p)}</p>' for p in ps) + '</section>'
         S = json.dumps({'S': a['x'], 'U': {'dl': u['dl'], 'dlf': u['dlf'], 'copy': u['copy'], 'copied': u['copied'], 'fields': u['fields']}}, ensure_ascii=False).replace('</', '<\\/')
         return url, head + f'''<article>
-<div class="wrap hero"><h1>{esc(a['h'])}</h1><p class="lead">{esc(a['p'])}</p><a class="btn lime" href="#tool">{esc(a['b'])}</a><p class="by"><a href="{home}">{esc(u['by'])}</a> <time datetime="{DATES[key]}">{esc(u['date2' if key in NEW else 'date'])}</time></p></div>
+<div class="wrap hero"><h1>{esc(a['h'])}</h1><p class="lead">{esc(a['p'])}</p><a class="btn lime" href="#tool">{esc(a['b'])}</a><p class="by"><a href="{home}">{esc(u['by'])}</a> <time datetime="{DATES[key]}">{esc(u['date3' if key in NEW3 else 'date2' if key in NEW else 'date'])}</time></p></div>
 <div class="wrap"><figure class="film dk" data-film="{key}"><canvas role="img" aria-label="{esc(' '.join(a['c']))}"></canvas><ol>{''.join(f'<li><button type="button">{esc(c)}</button></li>' for c in a['c'])}</ol></figure></div>
 <div id="tool-s"><div class="wrap"><h2>{esc(a['th'])}</h2><div id="tool" data-tool="{key}"><noscript>JavaScript</noscript></div><script type="application/json" id="S">{S}</script></div></div>
 <div class="wrap txt">{secs}

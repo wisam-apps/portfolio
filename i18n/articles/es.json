@@ -35,7 +35,8 @@
   "tl": "Herramientas",
   "tlU": "Usar",
   "tlA": "Leer el artículo",
-  "tlS": "He creado más de 52 herramientas gratis que usan miles de personas en todo el mundo"
+  "tlS": "He creado más de 52 herramientas gratis que usan miles de personas en todo el mundo",
+  "date3": "2 de enero de 2027"
  },
  "a": {
   "fix": {
@@ -831,6 +832,513 @@
     "no": "Ubicación desactivada",
     "here": "Mi ubicación",
     "title": "Qibla desde {c}"
+   }
+  },
+  "cost": {
+   "t": "Calculadora de coste de producto y margen de ganancia gratis",
+   "d": "Pon lo que pagas por el producto, el embalaje, el envío y los anuncios. Mira tu ganancia real por pedido y el precio mínimo sin perder. Gratis y con Excel.",
+   "h": "¿Cuánto te cuesta tu producto de verdad?",
+   "p": "Vendes mucho y el dinero no aparece. Pon tus números en la herramienta y mueve el precio. Verás adónde va cada parte y cuánto queda para ti",
+   "b": "Calcular mi ganancia",
+   "th": "Calculadora de coste de producto",
+   "c": [
+    "El precio parece una buena ganancia",
+    "Cada gasto pequeño le da un mordisco",
+    "Mueve el precio hasta que quede algo para ti",
+    "Ahora cada pedido suma a tu bolsillo"
+   ],
+   "s": [
+    [
+     "Gastos que se olvidan",
+     "El precio de compra es solo la primera línea. Lo demás se esconde en pagos pequeños que haces cada día",
+     [
+      "La caja, la cinta y la tarjeta de agradecimiento",
+      "El anuncio que trajo al comprador",
+      "La comisión de la empresa de pagos",
+      "El pedido que volvió cuando ya habías pagado el envío"
+     ]
+    ],
+    [
+     "Cómo leer el resultado",
+     "El precio mínimo es el punto en el que no ganas ni pierdes. Cualquier descuento por debajo sale de tu bolsillo",
+     "El precio para tu margen es el que te deja la ganancia que elegiste después de todos los gastos"
+    ],
+    [
+     "Gana más con el mismo pedido",
+     [
+      "Ofrece un segundo producto que quepa en la misma caja",
+      "Pon un mínimo para el envío gratis",
+      "Confirma el pedido por mensaje antes de enviarlo",
+      "Pide precio a dos proveedores de embalaje cada pocos meses"
+     ],
+     "Llevo Wamory, una tienda en línea para mamás y bebés. Miro la ganancia de un pedido antes de mirar cuántos pedidos hay"
+    ]
+   ],
+   "q": [
+    [
+     "¿Cuál es un buen margen de ganancia?",
+     "Cambia de un producto a otro. Empieza por el margen que cubre tus gastos fijos y te deja un sueldo. Después compáralo con los precios de tu mercado"
+    ],
+    [
+     "¿Cuento también mi tiempo?",
+     "Sí. Suma una cantidad mensual para ti en los gastos fijos. Un negocio que solo funciona si trabajas gratis todavía no gana dinero"
+    ],
+    [
+     "¿Mis números se envían a algún sitio?",
+     "No. El cálculo se hace dentro de tu navegador y no se envía nada"
+    ]
+   ],
+   "x": {
+    "cur": "Moneda",
+    "f": [
+     "Precio de compra por unidad",
+     "Embalaje",
+     "Envío que pagas tú",
+     "Anuncios por pedido",
+     "Comisión de pago %",
+     "Pedidos devueltos %",
+     "Gastos fijos al mes",
+     "Pedidos al mes"
+    ],
+    "price": "Precio de venta",
+    "want": "Margen de ganancia que quiero",
+    "out": [
+     "Ganancia por pedido",
+     "Precio mínimo sin perder",
+     "Precio para tu margen",
+     "Ganancia al mes"
+    ],
+    "part": [
+     "Producto",
+     "Embalaje",
+     "Envío",
+     "Anuncios",
+     "Comisión de pago",
+     "Devoluciones",
+     "Gastos fijos",
+     "Tu ganancia"
+    ],
+    "lose": "Con este precio pierdes dinero en cada pedido",
+    "thin": "Ganas un poco, pero menos del margen que quieres",
+    "win": "Este precio alcanza el margen que quieres",
+    "hint": "Un pedido devuelto cuenta el envío de ida y de vuelta y el producto regresa al estante. Los impuestos no están incluidos. El archivo de Excel conserva las fórmulas para que cambies los números después"
+   }
+  },
+  "ads": {
+   "t": "¿Clics en tus anuncios pero sin ventas? Descubre por qué",
+   "d": "¿Muchos clics y nadie compra? Pon ocho números de tu cuenta publicitaria y mira dónde se van los compradores, con tres pasos para arreglarlo. Gratis.",
+   "h": "Tu anuncio recibe clics y no vende. ¿Dónde está el problema?",
+   "p": "La culpa no siempre es del anuncio. Pon tus números en la herramienta y mira cómo pasa la gente del anuncio al pedido. El punto donde se va se pone rojo y recibes tres pasos para arreglarlo",
+   "b": "Revisar mis anuncios",
+   "th": "El doctor de anuncios",
+   "c": [
+    "Llegan los clics y el carrito sigue vacío",
+    "La gente se va más por un punto que por los demás",
+    "Encuentra ese punto antes de cambiar nada",
+    "Ciérralo y los mismos clics traen pedidos"
+   ],
+   "s": [
+    [
+     "Cuatro puntos donde se van los compradores",
+     [
+      "En el anuncio. Lo ven y no sienten que sea para ellos",
+      "En el camino. La página es lenta y la cierran antes de que abra",
+      "En la página. Falta el precio, las fotos o la confianza",
+      "En el pago. El coste del envío los sorprende o el formulario es largo"
+     ]
+    ],
+    [
+     "Revisa esto antes de subir el presupuesto",
+     "Un presupuesto mayor manda más gente a la misma fuga",
+     [
+      "Abre el anuncio en tu móvil con datos móviles y cuenta los segundos",
+      "Cómprate a ti mismo hasta el último paso",
+      "Asegúrate de que la página repita la promesa del anuncio"
+     ]
+    ],
+    [
+     "Cuándo esperar",
+     "Unas decenas de clics no demuestran nada. Espera al menos cien clics antes de juzgar",
+     "Cambia una sola cosa cada vez. Si cambias el anuncio y la página juntos no sabrás cuál funcionó"
+    ]
+   ],
+   "q": [
+    [
+     "¿Cuántos clics necesito para una venta?",
+     "Depende del precio y del producto. Si compran dos de cada cien visitantes necesitas unas cincuenta visitas por pedido. Usa tus propios números en cuanto los tengas"
+    ],
+    [
+     "¿Por qué hay más clics que visitas?",
+     "Algunas personas cierran la página antes de que cargue y otras tocan sin querer. Una diferencia grande suele indicar una página lenta o un código de seguimiento que no funciona"
+    ],
+    [
+     "¿Debo parar el anuncio?",
+     "Páralo si cada pedido cuesta más de lo que te deja y los números ya son suficientes. Arregla primero la fuga y vuelve a activarlo con un presupuesto pequeño"
+    ]
+   ],
+   "x": {
+    "cur": "Moneda",
+    "f": [
+     "Gasto en anuncios",
+     "Veces que se mostró el anuncio",
+     "Clics en el enlace",
+     "Visitas a la página",
+     "Añadidos al carrito",
+     "Pedidos",
+     "Valor medio del pedido",
+     "Margen antes de anuncios %"
+    ],
+    "step": [
+     "Hacen clic",
+     "Abren la página",
+     "Añaden al carrito",
+     "Terminan el pedido"
+    ],
+    "each": "Coste de un pedido",
+    "max": "Lo máximo que puedes pagar por un pedido",
+    "rx": "Receta",
+    "pic": "Descargar la receta",
+    "hint": "Los límites con los que compara la herramienta son aproximados y cambian según el mercado. Tus números anteriores siempre son mejor guía",
+    "r": {
+     "few": [
+      "Es pronto para juzgar",
+      [
+       "Deja el anuncio activo hasta llegar a cien clics",
+       "No cambies ahora el público ni la imagen",
+       "Comprueba que el seguimiento registre un pedido de prueba"
+      ]
+     ],
+     "ad": [
+      "El problema está en el anuncio",
+      [
+       "Muestra el producto en uso en el primer segundo",
+       "Escribe un beneficio claro en vez de una lista",
+       "Prueba tres imágenes distintas con el mismo texto"
+      ]
+     ],
+     "load": [
+      "La gente hace clic y la página no se abre",
+      [
+       "Reduce el peso de las imágenes de la página",
+       "Quita las ventanas emergentes y los extras que la frenan",
+       "Comprueba que funcionen el enlace y el código de seguimiento"
+      ]
+     ],
+     "page": [
+      "Visitan la página y nada los anima a comprar",
+      [
+       "Pon el precio y el plazo de entrega cerca del inicio",
+       "Añade fotos reales y opiniones de clientes reales",
+       "Repite la oferta del anuncio en la primera línea de la página"
+      ]
+     ],
+     "pay": [
+      "Llenan el carrito y se van antes de pagar",
+      [
+       "Muestra el coste del envío antes del último paso",
+       "Pide solo el nombre, el teléfono y la dirección",
+       "Añade la forma de pago que tus clientes suelen usar"
+      ]
+     ],
+     "math": [
+      "El camino está bien, pero el pedido cuesta demasiado",
+      [
+       "Sube el valor del pedido con un paquete o un segundo producto",
+       "Vuelve a mostrar el anuncio a quien añadió al carrito",
+       "Revisa tu precio y el coste de tu producto"
+      ]
+     ],
+     "good": [
+      "Tus anuncios dan ganancia",
+      [
+       "Sube el presupuesto un poco cada pocos días",
+       "Prepara una imagen nueva antes de que la gente se canse de esta",
+       "Vigila el coste por pedido y no solo los clics"
+      ]
+     ]
+    }
+   }
+  },
+  "app": {
+   "t": "Convertir una página web en app gratis con iconos y archivos",
+   "d": "Sube tu logo y mira tu web como una app en el móvil. Descarga los iconos, el manifest y la página sin conexión listos para usar. Gratis y sin registro.",
+   "h": "Convierte tu página web en una app para el móvil",
+   "p": "Sube tu logo y mira cómo se abre tu web desde su propio icono en el móvil de abajo. Después descarga los archivos y ponlos en tu web. Tus visitantes podrán añadirla a la pantalla de inicio sin pasar por una tienda",
+   "b": "Ver mi app",
+   "th": "Conversor de web a app",
+   "c": [
+    "Tu web vive detrás de una dirección que se olvida",
+    "Tres archivos pequeños le dan un icono",
+    "Se abre a pantalla completa como cualquier app",
+    "Y responde aunque se vaya internet"
+   ],
+   "s": [
+    [
+     "Tres caminos hacia una app",
+     [
+      "Una app web. Tu web con icono y pantalla completa. Es gratis y rápida y es lo que te prepara la herramienta",
+      "Una app de tienda que abre tu web. La misma web dentro de Google Play",
+      "Una app nativa. Se construye desde cero para el móvil y es la que más tiempo lleva"
+     ]
+    ],
+    [
+     "Pon los archivos en tu web",
+     [
+      "Descomprime el archivo y sube todo a la carpeta principal de tu web",
+      "Copia las líneas de head.html en el head de cada página",
+      "Abre tu web en el móvil con HTTPS",
+      "Elige «Añadir a pantalla de inicio» en el menú del navegador"
+     ],
+     "Si tu web está en una plataforma prefabricada comprueba primero que te deje subir archivos a la carpeta principal"
+    ],
+    [
+     "Qué pide Google Play",
+     "Una cuenta personal de desarrollador nueva necesita una prueba cerrada con al menos 12 testers durante 14 días seguidos antes de publicar la app",
+     "Invita a algunas personas más porque la cuenta baja cuando alguien se sale"
+    ]
+   ],
+   "q": [
+    [
+     "¿Funciona en iPhone?",
+     "Sí. El visitante abre la web en Safari y elige «Añadir a pantalla de inicio» en el menú de compartir. Tiene algunas funciones menos que en Android"
+    ],
+    [
+     "¿Me da un archivo APK?",
+     "No. La herramienta crea los archivos de una app web. Para obtener un archivo de tienda puedes pasar tu web terminada por una herramienta gratuita como Bubblewrap de Google"
+    ],
+    [
+     "¿La app se actualiza sola?",
+     "Sí. Abre tu web real, así que cualquier cambio que publiques aparece en ella"
+    ]
+   ],
+   "x": {
+    "name": "Nombre de la app",
+    "demo": "Rincón Pequeño",
+    "logo": "Sube tu logo",
+    "bad": "Esta imagen no se abrió. Prueba con un archivo PNG o JPG",
+    "color": "Color",
+    "ask": "¿Qué camino te conviene?",
+    "qs": [
+     "Los visitantes vuelven cada semana",
+     "La necesitan sin internet",
+     "Tiene que estar en Google Play",
+     "Necesita Bluetooth o ubicación en segundo plano"
+    ],
+    "tap": "Abrir la app",
+    "hint": "La página sin conexión aparece cuando no hay internet. Para que tus páginas completas funcionen sin conexión hay que guardar cada una en el service worker",
+    "off": [
+     "Estás sin conexión",
+     "Revisa tu conexión y vuelve a intentarlo",
+     "Intentar de nuevo"
+    ],
+    "how": [
+     "Sube todos los archivos y la carpeta icons a la carpeta principal de tu web",
+     "Copia las líneas de head.html en el head de cada página",
+     "La web tiene que usar HTTPS",
+     "Abre la web en tu móvil y elige «Añadir a pantalla de inicio» en el menú del navegador",
+     "Si ya tienes un archivo llamado sw.js no lo reemplaces antes de unir los dos"
+    ],
+    "r": {
+     "site": [
+      "Por ahora te basta con tu web",
+      "Primero haz que sea rápida en el móvil. Un icono no ayuda si la gente entra una sola vez"
+     ],
+     "pwa": [
+      "Te conviene una app web",
+      "Tienes icono, pantalla completa y página sin conexión, sin tienda y sin cuotas"
+     ],
+     "play": [
+      "App web y después la tienda",
+      "Empieza con estos archivos. Luego empaqueta la web para Google Play con una herramienta como Bubblewrap"
+     ],
+     "native": [
+      "Necesitas una app nativa",
+      "Estas funciones piden una app hecha para el móvil. Mientras tanto usa la app web para probar la idea"
+     ]
+    }
+   }
+  },
+  "ae": {
+   "t": "10 expresiones de After Effects para copiar con vista previa",
+   "d": "Wiggle, rebote, bucle, contador y máquina de escribir. Mueve los controles, mira la animación en vivo y copia la expresión con tus números. Gratis.",
+   "h": "10 expresiones de After Effects que te ahorran horas",
+   "p": "Una línea puede reemplazar cien fotogramas clave. Mueve los controles y mira cómo cambia el movimiento. Cuando te guste copia el código con tus números",
+   "b": "Probar las expresiones",
+   "th": "Hoja viva de expresiones",
+   "c": [
+    "Cada pequeño movimiento pide otro fotograma clave",
+    "Una línea de código los reemplaza",
+    "Y todo empieza a moverse",
+    "Cambia un número y todo el movimiento lo sigue"
+   ],
+   "s": [
+    [
+     "Cómo añadir una expresión",
+     [
+      "Selecciona la capa y abre la propiedad que quieres mover",
+      "Mantén pulsado Alt en Windows u Option en Mac y haz clic en el cronómetro",
+      "Pega el código en el cuadro que aparece",
+      "Haz clic fuera del cuadro y pulsa la barra espaciadora"
+     ]
+    ],
+    [
+     "Si te sale un error",
+     [
+      "Comprueba que lo pegaste en la propiedad que indica la tarjeta",
+      "Abre los ajustes del proyecto y elige el motor de expresiones JavaScript",
+      "El rebase, el bucle y el retraso necesitan al menos dos fotogramas clave en la propiedad"
+     ]
+    ],
+    [
+     "Dónde las uso",
+     "Pongo un wiggle suave en las fotos fijas para que la escena siga viva y un contador para las cifras de cada vídeo de resultados",
+     "El rebase es el que más uso. Hace que un logo aterrice como si tuviera peso"
+    ]
+   ],
+   "q": [
+    [
+     "¿Funcionan en Premiere Pro?",
+     "No. Las expresiones funcionan en After Effects. Puedes crear allí el movimiento y guardarlo como plantilla para Premiere Pro"
+    ],
+    [
+     "¿Las expresiones hacen lento el proyecto?",
+     "Unas pocas no. Si tienes muchas en capas pesadas conviértelas en fotogramas clave desde el menú Animación cuando termines"
+    ],
+    [
+     "¿La máquina de escribir funciona con el árabe?",
+     "Sí. Muestra el texto real letra por letra y After Effects une las letras. Elige antes un motor de texto compatible con el árabe"
+    ]
+   ],
+   "x": {
+    "on": "Ponla en",
+    "all": "Descargar las diez",
+    "word": "Hola mundo",
+    "hint": "La vista previa muestra la misma idea en una forma pequeña. Las medidas de tu proyecto dependen del tamaño de tu composición",
+    "k": [
+     "Velocidad",
+     "Fuerza",
+     "Rapidez con que se calma",
+     "Altura",
+     "Número final",
+     "Segundos",
+     "Letras por segundo",
+     "Retraso entre capas",
+     "Opacidad mínima"
+    ],
+    "n": [
+     [
+      "Wiggle",
+      "Agita la capa con suavidad y sin fotogramas clave"
+     ],
+     [
+      "Rebase elástico",
+      "Se pasa un poco del último fotograma clave y luego se asienta"
+     ],
+     [
+      "Pelota que rebota",
+      "Cae y cada vez rebota menos"
+     ],
+     [
+      "Giro sin fin",
+      "Gira siempre a la misma velocidad"
+     ],
+     [
+      "Bucle de ida y vuelta",
+      "Repite tus fotogramas clave hacia delante y luego hacia atrás"
+     ],
+     [
+      "Contador de números",
+      "Cuenta desde cero hasta tu número con separador de miles"
+     ],
+     [
+      "Máquina de escribir",
+      "Escribe el texto letra por letra"
+     ],
+     [
+      "Capas que se siguen",
+      "Cada copia de la capa empieza un poco después de la anterior"
+     ],
+     [
+      "Pulso",
+      "Aparece y se atenúa como una respiración"
+     ],
+     [
+      "Órbita",
+      "Mueve la capa en círculo alrededor de su lugar"
+     ]
+    ]
+   }
+  },
+  "lang": {
+   "t": "Generador y verificador de hreflang para webs multilingües",
+   "d": "Elige tus idiomas y copia las etiquetas hreflang, el sitemap y el menú de idiomas. Después pega tu página y el verificador encuentra los errores. Gratis.",
+   "h": "Dale a cada visitante tu página en su idioma",
+   "p": "Elige tus idiomas en la herramienta y copia las etiquetas que le dicen a Google qué página es para quién. ¿Ya tienes etiquetas? Pégalas y mira qué falla",
+   "b": "Crear mis etiquetas",
+   "th": "Generador y verificador de hreflang",
+   "c": [
+    "Un visitante encuentra tu página en un idioma que no lee",
+    "Dale a cada idioma su propia página",
+    "Haz que cada versión apunte a todas las demás",
+    "Ahora cada visitante llega a la página correcta"
+   ],
+   "s": [
+    [
+     "Qué hace hreflang",
+     "Le dice a Google que estas páginas cuentan lo mismo en distintos idiomas. Así Google puede mostrar la página en francés a quien busca en francés",
+     "No mejora tu posición por sí solo y tampoco traduce nada"
+    ],
+    [
+     "Tres reglas que casi todos incumplen",
+     [
+      "Cada página menciona todas las versiones y también a sí misma",
+      "Si una página apunta a otra la segunda tiene que apuntar a la primera",
+      "La dirección va completa y empieza por https"
+     ]
+    ],
+    [
+     "Más que etiquetas",
+     [
+      "Traduce el título y la descripción porque aparecen en los resultados de búsqueda",
+      "Deja que el visitante cambie de idioma con un enlace claro y no lo muevas a la fuerza",
+      "El árabe, el persa y el urdu necesitan una página que empiece por la derecha"
+     ],
+     "Esta web funciona en 15 idiomas con alojamiento gratuito. Cada página lleva etiquetas hechas de la misma forma"
+    ]
+   ],
+   "q": [
+    [
+     "¿Uso en o en-US?",
+     "Usa en si una sola página en inglés sirve para todos. Añade el país solo si tienes una página distinta para él con otro precio u otras palabras"
+    ],
+    [
+     "¿Qué es x-default?",
+     "Es la página para quien habla un idioma que no tienes. Casi todas las webs ponen la página en inglés o una para elegir idioma"
+    ],
+    [
+     "¿Etiquetas en la página o en el sitemap?",
+     "Elige una de las dos. Para Google el resultado es el mismo. El sitemap es más cómodo cuando tienes muchas páginas"
+    ]
+   ],
+   "x": {
+    "site": "Tu web",
+    "path": "La página después del dominio",
+    "pick": "Tus idiomas",
+    "main": "Idioma principal sin carpeta",
+    "see": "Tus páginas unidas entre sí en todos los idiomas",
+    "hint": "Cada idioma va en su propia carpeta como /ar/ y el idioma principal va sin carpeta. Pon las mismas etiquetas en todas las versiones de la página",
+    "test": "Revisa las etiquetas que ya tienes",
+    "addr": "Dirección de la página",
+    "paste": "Pega el código de la página",
+    "e": {
+     "none": "No hay etiquetas hreflang en este código",
+     "code": "Este código de idioma no es correcto",
+     "abs": "La dirección tiene que estar completa y empezar por https",
+     "dup": "Este idioma aparece dos veces con direcciones distintas",
+     "self": "La página no apunta a sí misma",
+     "xdef": "Falta un x-default para los demás visitantes",
+     "ok": "No hay errores en esta página. Revisa las otras versiones de la misma forma"
+    }
    }
   }
  }

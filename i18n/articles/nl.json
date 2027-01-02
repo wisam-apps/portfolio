@@ -35,7 +35,8 @@
   "tl": "Tools",
   "tlU": "Gebruik de tool",
   "tlA": "Lees het artikel",
-  "tlS": "Ik maakte meer dan 52 gratis tools, die duizenden mensen wereldwijd gebruiken"
+  "tlS": "Ik maakte meer dan 52 gratis tools, die duizenden mensen wereldwijd gebruiken",
+  "date3": "2 januari 2027"
  },
  "a": {
   "fix": {
@@ -187,7 +188,7 @@
    "h": "Maak gratis een logo dat zichzelf voor je ogen tekent",
    "p": "Typ hieronder je naam en kies het logo dat je mooi vindt. Download het als SVG, als transparante PNG of als bewegend logo dat zichzelf tekent. Het is gratis, zonder account en zonder watermerk",
    "b": "Maak mijn logo",
-   "th": "Logo maker",
+   "th": "Logomaker",
    "c": [
     "Elk logo begint op een raster",
     "De vorm vult zich en de kleur komt als laatste",
@@ -831,6 +832,513 @@
     "no": "Locatie staat uit",
     "here": "Mijn locatie",
     "title": "Qibla vanuit {c}"
+   }
+  },
+  "cost": {
+   "t": "Kostprijs berekenen: gratis calculator met winst per order",
+   "d": "Vul inkoop, verpakking, verzending en advertenties in. Zie je echte winst per bestelling en de laagste prijs zonder verlies. Gratis met Excel-bestand.",
+   "h": "Wat kost je product je echt?",
+   "p": "Verkoop je veel en is het geld toch weg? Vul je cijfers in en schuif met de prijs. Je ziet waar elk deel naartoe gaat en hoeveel er voor jou overblijft",
+   "b": "Bereken mijn winst",
+   "th": "Kostprijscalculator",
+   "c": [
+    "De prijs lijkt een mooie winst",
+    "Dan neemt elke kleine kostenpost een hap",
+    "Schuif met de prijs tot er iets voor jou overblijft",
+    "Nu levert elke bestelling je geld op"
+   ],
+   "s": [
+    [
+     "Kosten die vaak vergeten worden",
+     "De inkoopprijs is alleen de eerste regel. De rest zit in kleine bedragen die je elke dag betaalt",
+     [
+      "De doos, de tape en het bedankkaartje",
+      "De advertentie die de koper bracht",
+      "De kosten van de betaaldienst",
+      "De bestelling die terugkwam nadat jij de verzending al had betaald"
+     ]
+    ],
+    [
+     "Zo lees je het resultaat",
+     "Bij de laagste prijs verdien je niets en verlies je niets. Elke korting daaronder komt uit je eigen zak",
+     "De prijs voor jouw marge laat na alle kosten precies de winst over die je hebt gekozen"
+    ],
+    [
+     "Verdien meer aan dezelfde bestelling",
+     [
+      "Bied een tweede product aan dat in dezelfde doos past",
+      "Stel een minimum in voor gratis verzending",
+      "Laat de bestelling met een berichtje bevestigen voordat je verzendt",
+      "Vraag om de paar maanden een prijs bij twee verpakkingsleveranciers"
+     ],
+     "Ik run Wamory, een webshop voor moeders en baby’s. Ik kijk eerst naar de winst op één bestelling en daarna pas naar het aantal"
+    ]
+   ],
+   "q": [
+    [
+     "Wat is een goede winstmarge?",
+     "Dat verschilt per product. Begin met de marge die je vaste kosten dekt en een salaris voor je overlaat. Vergelijk die daarna met de prijzen in jouw markt"
+    ],
+    [
+     "Moet ik mijn eigen tijd meerekenen?",
+     "Ja. Zet voor jezelf een maandbedrag bij de vaste kosten. Een bedrijf dat alleen draait als jij gratis werkt, maakt nog geen winst"
+    ],
+    [
+     "Worden mijn cijfers ergens naartoe gestuurd?",
+     "Nee. De berekening gebeurt in je browser en er wordt niets verstuurd"
+    ]
+   ],
+   "x": {
+    "cur": "Valuta",
+    "f": [
+     "Inkoopprijs per stuk",
+     "Verpakking",
+     "Verzending die jij betaalt",
+     "Advertenties per bestelling",
+     "Betaalkosten %",
+     "Retouren %",
+     "Vaste kosten per maand",
+     "Bestellingen per maand"
+    ],
+    "price": "Verkoopprijs",
+    "want": "Winstmarge die ik wil",
+    "out": [
+     "Winst per bestelling",
+     "Laagste prijs zonder verlies",
+     "Prijs voor jouw marge",
+     "Winst per maand"
+    ],
+    "part": [
+     "Product",
+     "Verpakking",
+     "Verzending",
+     "Advertenties",
+     "Betaalkosten",
+     "Retouren",
+     "Vaste kosten",
+     "Jouw winst"
+    ],
+    "lose": "Met deze prijs verlies je geld op elke bestelling",
+    "thin": "Je verdient iets, maar minder dan de marge die je wilt",
+    "win": "Met deze prijs haal je de marge die je wilt",
+    "hint": "Een retour telt met verzending heen en terug en het product gaat weer op voorraad. Belastingen zijn niet meegerekend. In het Excel-bestand blijven de formules staan, zodat je de cijfers later kunt aanpassen"
+   }
+  },
+  "ads": {
+   "t": "Wel klikken maar geen verkoop? Vind gratis de oorzaak",
+   "d": "Veel klikken en niemand koopt? Vul acht cijfers uit je advertentieaccount in en zie waar kopers afhaken, met drie stappen om het op te lossen. Gratis.",
+   "h": "Je advertentie krijgt klikken maar geen verkoop. Waar zit het probleem?",
+   "p": "Het ligt niet altijd aan de advertentie. Vul je cijfers in en zie mensen van de advertentie naar de bestelling gaan. De plek waar ze afhaken wordt rood en je krijgt drie stappen om het op te lossen",
+   "b": "Onderzoek mijn advertenties",
+   "th": "De advertentiedokter",
+   "c": [
+    "De klikken komen binnen en het mandje blijft leeg",
+    "Op één plek haken meer mensen af dan ergens anders",
+    "Zoek die plek voordat je iets verandert",
+    "Dicht het lek en dezelfde klikken brengen bestellingen"
+   ],
+   "s": [
+    [
+     "Vier plekken waar kopers afhaken",
+     [
+      "Bij de advertentie. Ze zien hem en voelen zich niet aangesproken",
+      "Onderweg. De pagina is traag en ze sluiten hem voordat hij open is",
+      "Op de pagina. De prijs, de foto’s of het vertrouwen ontbreekt",
+      "Bij het betalen. De verzendkosten vallen tegen of het formulier is te lang"
+     ]
+    ],
+    [
+     "Check dit voordat je het budget verhoogt",
+     "Een groter budget stuurt alleen meer mensen naar hetzelfde lek",
+     [
+      "Open de advertentie op je eigen telefoon met mobiele data en tel de seconden",
+      "Koop bij jezelf tot en met de laatste stap",
+      "Zorg dat de pagina de belofte van de advertentie herhaalt"
+     ]
+    ],
+    [
+     "Wanneer je beter wacht",
+     "Een paar tientallen klikken bewijzen niets. Wacht op minstens honderd klikken voordat je oordeelt",
+     "Verander één ding tegelijk. Als je de advertentie en de pagina samen aanpast, weet je niet wat heeft gewerkt"
+    ]
+   ],
+   "q": [
+    [
+     "Hoeveel klikken heb ik nodig voor één verkoop?",
+     "Dat hangt af van de prijs en het product. Als twee op de honderd bezoekers kopen, heb je ongeveer vijftig bezoeken per bestelling nodig. Gebruik je eigen cijfers zodra je die hebt"
+    ],
+    [
+     "Waarom zijn er meer klikken dan bezoeken?",
+     "Sommige mensen sluiten de pagina voordat hij geladen is en anderen tikken per ongeluk. Een groot verschil betekent meestal een trage pagina of een trackingcode die niet werkt"
+    ],
+    [
+     "Moet ik de advertentie stoppen?",
+     "Stop hem als een bestelling meer kost dan hij oplevert en je genoeg cijfers hebt. Dicht eerst het lek en begin dan opnieuw met een klein budget"
+    ]
+   ],
+   "x": {
+    "cur": "Valuta",
+    "f": [
+     "Advertentiekosten",
+     "Aantal keer getoond",
+     "Klikken op de link",
+     "Paginabezoeken",
+     "In het mandje gelegd",
+     "Bestellingen",
+     "Gemiddelde bestelwaarde",
+     "Marge vóór advertenties %"
+    ],
+    "step": [
+     "Advertentie aanklikken",
+     "Pagina openen",
+     "In het mandje leggen",
+     "Bestelling afronden"
+    ],
+    "each": "Kosten per bestelling",
+    "max": "Het meeste dat een bestelling mag kosten",
+    "rx": "Recept",
+    "pic": "Download het recept",
+    "hint": "De grenzen waarmee de tool vergelijkt zijn grof en verschillen per markt. Je eigen eerdere cijfers zijn altijd een betere maatstaf",
+    "r": {
+     "few": [
+      "Het is nog te vroeg om te oordelen",
+      [
+       "Laat de advertentie lopen tot honderd klikken",
+       "Verander de doelgroep en het beeld nu nog niet",
+       "Controleer of je tracking een testbestelling registreert"
+      ]
+     ],
+     "ad": [
+      "Het probleem zit in de advertentie zelf",
+      [
+       "Laat het product meteen in de eerste seconde in gebruik zien",
+       "Noem één duidelijk voordeel in plaats van een hele lijst",
+       "Test drie verschillende beelden met dezelfde tekst"
+      ]
+     ],
+     "load": [
+      "Mensen klikken maar de pagina gaat niet open",
+      [
+       "Maak de afbeeldingen op de pagina lichter",
+       "Haal pop-ups en extra’s weg die de pagina vertragen",
+       "Controleer of de link en de trackingcode werken"
+      ]
+     ],
+     "page": [
+      "Ze bezoeken de pagina maar niets haalt ze over",
+      [
+       "Zet de prijs en de levertijd bovenaan",
+       "Voeg echte foto’s en reviews van echte klanten toe",
+       "Herhaal het aanbod van de advertentie in de eerste regel van de pagina"
+      ]
+     ],
+     "pay": [
+      "Ze vullen het mandje en vertrekken voor het betalen",
+      [
+       "Laat de verzendkosten zien vóór de laatste stap",
+       "Vraag alleen naam, telefoon en adres",
+       "Voeg de betaalmethode toe die je klanten gewend zijn"
+      ]
+     ],
+     "math": [
+      "De route klopt maar de bestelling kost te veel",
+      [
+       "Verhoog de bestelwaarde met een bundel of een tweede product",
+       "Laat de advertentie nog eens zien aan wie iets in het mandje legde",
+       "Bekijk je prijs en je kostprijs opnieuw"
+      ]
+     ],
+     "good": [
+      "Je advertenties maken winst",
+      [
+       "Verhoog het budget om de paar dagen een beetje",
+       "Maak een nieuw beeld klaar voordat mensen dit beu zijn",
+       "Let op de kosten per bestelling en niet alleen op de klikken"
+      ]
+     ]
+    }
+   }
+  },
+  "app": {
+   "t": "Website omzetten naar app: gratis met iconen en bestanden",
+   "d": "Upload je logo en zie je website als app op een telefoon. Download de iconen, het manifest en de offlinepagina, klaar voor gebruik. Gratis, zonder account.",
+   "h": "Maak van je website een app op de telefoon",
+   "p": "Upload je logo en zie je website openen vanaf zijn eigen icoon op de telefoon hieronder. Download daarna de bestanden en zet ze op je website. Bezoekers kunnen hem op hun beginscherm zetten zonder appwinkel",
+   "b": "Bekijk mijn app",
+   "th": "Van website naar app",
+   "c": [
+    "Je website zit achter een adres dat mensen vergeten",
+    "Drie kleine bestanden geven hem een icoon",
+    "Hij opent op het hele scherm zoals elke app",
+    "En hij antwoordt zelfs zonder internet"
+   ],
+   "s": [
+    [
+     "Drie wegen naar een app",
+     [
+      "Een webapp. Je website met een icoon en het hele scherm. Gratis en snel, en dit is wat de tool voor je maakt",
+      "Een winkelapp die je website opent. Dezelfde website in Google Play",
+      "Een native app. Helemaal voor de telefoon gebouwd en het meeste werk"
+     ]
+    ],
+    [
+     "Zet de bestanden op je website",
+     [
+      "Pak het bestand uit en upload alles naar de hoofdmap van je website",
+      "Kopieer de regels uit head.html naar de head van elke pagina",
+      "Open je website op een telefoon via HTTPS",
+      "Kies ‘Toevoegen aan startscherm’ in het browsermenu"
+     ],
+     "Staat je website op een kant-en-klaar platform? Kijk dan eerst of je bestanden in de hoofdmap mag zetten"
+    ],
+    [
+     "Wat Google Play vraagt",
+     "Een nieuw persoonlijk ontwikkelaarsaccount moet eerst een gesloten test doen met minstens 12 testers, 14 dagen achter elkaar, voordat de app gepubliceerd mag worden",
+     "Nodig een paar mensen extra uit, want het aantal daalt als iemand stopt"
+    ]
+   ],
+   "q": [
+    [
+     "Werkt het op de iPhone?",
+     "Ja. De bezoeker opent de website in Safari en kiest ‘Zet op beginscherm’ in het deelmenu. Sommige functies zijn beperkter dan op Android"
+    ],
+    [
+     "Krijg ik een APK-bestand?",
+     "Nee. De tool maakt de bestanden van een webapp. Voor een winkelbestand kun je je website daarna door een gratis tool als Bubblewrap van Google halen"
+    ],
+    [
+     "Werkt de app zichzelf bij?",
+     "Ja. Hij opent je echte website, dus elke wijziging die je publiceert is meteen te zien"
+    ]
+   ],
+   "x": {
+    "name": "Naam van de app",
+    "demo": "Klein Hoekje",
+    "logo": "Upload je logo",
+    "bad": "Deze afbeelding ging niet open. Probeer een PNG- of JPG-bestand",
+    "color": "Kleur",
+    "ask": "Welke weg past bij jou?",
+    "qs": [
+     "Bezoekers komen elke week terug",
+     "Ze hebben hem nodig zonder internet",
+     "Hij moet in Google Play staan",
+     "Hij heeft bluetooth of locatie op de achtergrond nodig"
+    ],
+    "tap": "Open de app",
+    "hint": "De offlinepagina verschijnt als er geen verbinding is. Om je volledige pagina’s offline te laten werken, moet elke pagina in de service worker worden opgeslagen",
+    "off": [
+     "Je bent offline",
+     "Controleer je verbinding en probeer het opnieuw",
+     "Opnieuw proberen"
+    ],
+    "how": [
+     "Upload alle bestanden en de map icons naar de hoofdmap van je website",
+     "Kopieer de regels uit head.html naar de head van elke pagina",
+     "De website moet HTTPS gebruiken",
+     "Open de website op je telefoon en kies ‘Toevoegen aan startscherm’ in het browsermenu",
+     "Heb je al een bestand met de naam sw.js? Vervang het dan niet voordat je de twee hebt samengevoegd"
+    ],
+    "r": {
+     "site": [
+      "Je website is voorlopig genoeg",
+      "Maak hem eerst snel op de telefoon. Een icoon helpt niet als mensen maar één keer langskomen"
+     ],
+     "pwa": [
+      "Een webapp past bij jou",
+      "Je krijgt een icoon, het hele scherm en een offlinepagina, zonder winkel en zonder kosten"
+     ],
+     "play": [
+      "Eerst de webapp en dan de winkel",
+      "Begin met deze bestanden. Verpak de website daarna voor Google Play met een tool als Bubblewrap"
+     ],
+     "native": [
+      "Je hebt een native app nodig",
+      "Deze functies vragen om een app die voor de telefoon is gebouwd. Test je idee ondertussen met de webapp"
+     ]
+    }
+   }
+  },
+  "ae": {
+   "t": "10 After Effects-expressies om te kopiëren met livevoorbeeld",
+   "d": "Wiggle, stuiteren, loop, teller en typemachine. Schuif met de waarden, zie de beweging live en kopieer de expressie met jouw getallen. Gratis.",
+   "h": "10 After Effects-expressies die je uren besparen",
+   "p": "Eén regel kan honderd keyframes vervangen. Schuif met de waarden en zie de beweging voor je veranderen. Bevalt het? Kopieer dan de code met jouw getallen erin",
+   "b": "Probeer de expressies",
+   "th": "Het levende expressieblad",
+   "c": [
+    "Elke kleine beweging vraagt om nog een keyframe",
+    "Eén regel code neemt hun plaats in",
+    "En alles komt in beweging",
+    "Verander één getal en de hele beweging volgt"
+   ],
+   "s": [
+    [
+     "Zo voeg je een expressie toe",
+     [
+      "Selecteer de laag en open de eigenschap die je wilt bewegen",
+      "Houd Alt ingedrukt in Windows of Option op de Mac en klik op de stopwatch",
+      "Plak de code in het vak dat verschijnt",
+      "Klik buiten het vak en druk op de spatiebalk"
+     ]
+    ],
+    [
+     "Als je een fout ziet",
+     [
+      "Controleer of je hem hebt geplakt bij de eigenschap die op de kaart staat",
+      "Open de projectinstellingen en kies de JavaScript-engine voor expressies",
+      "Doorschieten, loop en vertraging hebben minstens twee keyframes op de eigenschap nodig"
+     ]
+    ],
+    [
+     "Waar ik ze gebruik",
+     "Ik zet een lichte wiggle op stilstaande foto’s zodat de scène blijft leven en een teller bij de cijfers in elke rapportvideo",
+     "Doorschieten gebruik ik het meest. Een logo landt dan alsof het gewicht heeft"
+    ]
+   ],
+   "q": [
+    [
+     "Werken ze in Premiere Pro?",
+     "Nee. Expressies werken in After Effects. Je kunt de beweging daar maken en als sjabloon opslaan voor Premiere Pro"
+    ],
+    [
+     "Maken expressies het project traag?",
+     "Een paar niet. Heb je er veel op zware lagen staan, zet ze dan na afloop via het menu Animation om in keyframes"
+    ],
+    [
+     "Werkt de typemachine met Arabisch?",
+     "Ja. Hij toont de echte tekst letter voor letter en After Effects verbindt de letters. Kies eerst een tekstengine die Arabisch ondersteunt"
+    ]
+   ],
+   "x": {
+    "on": "Zet hem op",
+    "all": "Download ze alle tien",
+    "word": "Hallo wereld",
+    "hint": "Het voorbeeld toont hetzelfde idee op een kleine vorm. De maten in jouw project hangen af van de grootte van je compositie",
+    "k": [
+     "Snelheid",
+     "Kracht",
+     "Hoe snel het tot rust komt",
+     "Hoogte",
+     "Eindgetal",
+     "Seconden",
+     "Letters per seconde",
+     "Vertraging tussen lagen",
+     "Laagste dekking"
+    ],
+    "n": [
+     [
+      "Wiggle",
+      "Schudt de laag zachtjes zonder één keyframe"
+     ],
+     [
+      "Doorschieten en landen",
+      "Schiet iets voorbij de laatste keyframe en komt dan tot rust"
+     ],
+     [
+      "Stuiterende bal",
+      "Valt en stuitert elke keer iets lager"
+     ],
+     [
+      "Eindeloos draaien",
+      "Draait altijd door met dezelfde snelheid"
+     ],
+     [
+      "Loop heen en terug",
+      "Herhaalt je keyframes vooruit en dan achteruit"
+     ],
+     [
+      "Getallenteller",
+      "Telt van nul tot jouw getal met scheiding per duizendtal"
+     ],
+     [
+      "Typemachine",
+      "Schrijft de tekst letter voor letter"
+     ],
+     [
+      "Lagen die elkaar volgen",
+      "Elke kopie van de laag begint iets na de vorige"
+     ],
+     [
+      "Hartslag",
+      "Verschijnt en vervaagt als een ademhaling"
+     ],
+     [
+      "Baan",
+      "Beweegt de laag in een cirkel rond zijn plek"
+     ]
+    ]
+   }
+  },
+  "lang": {
+   "t": "Hreflang-generator en checker voor meertalige websites",
+   "d": "Kies je talen en kopieer de hreflang-tags, de sitemap en het taalmenu. Plak daarna je pagina en de checker vindt de fouten. Gratis.",
+   "h": "Geef elke bezoeker je pagina in zijn eigen taal",
+   "p": "Kies hieronder je talen en kopieer de tags die Google vertellen welke pagina voor wie is. Heb je al tags? Plak ze en zie wat er niet klopt",
+   "b": "Maak mijn tags",
+   "th": "Hreflang-generator en checker",
+   "c": [
+    "Een bezoeker belandt op een pagina die hij niet kan lezen",
+    "Geef elke taal een eigen pagina",
+    "Laat elke versie naar alle andere verwijzen",
+    "Nu komt elke bezoeker op de juiste pagina"
+   ],
+   "s": [
+    [
+     "Wat hreflang doet",
+     "Het vertelt Google dat deze pagina’s hetzelfde zeggen in verschillende talen. Zo kan Google de Franse pagina tonen aan iemand die in het Frans zoekt",
+     "Het verbetert je positie niet vanzelf en het vertaalt ook niets"
+    ],
+    [
+     "Drie regels die vaak misgaan",
+     [
+      "Elke pagina noemt alle versies en ook zichzelf",
+      "Als de ene pagina naar de andere verwijst, moet die andere terugverwijzen",
+      "Het adres is volledig en begint met https"
+     ]
+    ],
+    [
+     "Meer dan tags",
+     [
+      "Vertaal ook de titel en de beschrijving, want die staan in de zoekresultaten",
+      "Laat de bezoeker zelf van taal wisselen met een duidelijke link en stuur hem niet ongevraagd door",
+      "Arabisch, Perzisch en Urdu hebben een pagina nodig die rechts begint"
+     ],
+     "Deze website draait in 15 talen op gratis hosting. Elke pagina heeft tags die op dezelfde manier zijn gemaakt"
+    ]
+   ],
+   "q": [
+    [
+     "Gebruik ik en of en-US?",
+     "Gebruik en als één Engelse pagina voor iedereen volstaat. Voeg het land alleen toe als dat een eigen pagina heeft met een andere prijs of andere woorden"
+    ],
+    [
+     "Wat is x-default?",
+     "Dat is de pagina voor iedereen van wie je de taal niet hebt. De meeste websites nemen de Engelse pagina of een pagina om een taal te kiezen"
+    ],
+    [
+     "Tags op de pagina of in de sitemap?",
+     "Kies er één. Voor Google is het resultaat hetzelfde. De sitemap is handiger als je veel pagina’s hebt"
+    ]
+   ],
+   "x": {
+    "site": "Je website",
+    "path": "De pagina na het domein",
+    "pick": "Je talen",
+    "main": "Hoofdtaal zonder map",
+    "see": "Je pagina’s in alle talen met elkaar verbonden",
+    "hint": "Elke taal staat in een eigen map zoals /ar/ en de hoofdtaal staat zonder map. Zet dezelfde tags in elke versie van de pagina",
+    "test": "Controleer de tags die je al hebt",
+    "addr": "Adres van de pagina",
+    "paste": "Plak de code van de pagina",
+    "e": {
+     "none": "Er staan geen hreflang-tags in deze code",
+     "code": "Deze taalcode klopt niet",
+     "abs": "Het adres moet volledig zijn en met https beginnen",
+     "dup": "Deze taal staat er twee keer met verschillende adressen",
+     "self": "De pagina verwijst niet naar zichzelf",
+     "xdef": "Er is geen x-default voor andere bezoekers",
+     "ok": "Geen fouten op deze pagina. Controleer de andere versies op dezelfde manier"
+    }
    }
   }
  }

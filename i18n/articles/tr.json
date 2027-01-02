@@ -35,7 +35,8 @@
   "tl": "Araçlar",
   "tlU": "Aracı kullan",
   "tlA": "Yazıyı oku",
-  "tlS": "Dünyanın dört bir yanında binlerce kişinin kullandığı 52’den fazla ücretsiz araç yaptım"
+  "tlS": "Dünyanın dört bir yanında binlerce kişinin kullandığı 52’den fazla ücretsiz araç yaptım",
+  "date3": "2 Ocak 2027"
  },
  "a": {
   "fix": {
@@ -831,6 +832,513 @@
     "no": "Konum kapalı",
     "here": "Konumum",
     "title": "{c}: kıble yönü"
+   }
+  },
+  "cost": {
+   "t": "Ürün Maliyeti ve Kâr Hesaplama: Ücretsiz Excel Dosyasıyla",
+   "d": "Alış, paket, kargo ve reklam giderini yaz. Her siparişten kalan gerçek kârını ve zarar etmeden satabileceğin en düşük fiyatı gör. Ücretsiz.",
+   "h": "Ürünün sana gerçekte kaça mal oluyor?",
+   "p": "Çok satıyorsun ama para ortada yok mu? Rakamlarını gir ve fiyatı kaydır. Her parçanın nereye gittiğini ve sana ne kaldığını göreceksin",
+   "b": "Kârımı hesapla",
+   "th": "Ürün maliyeti hesaplayıcı",
+   "c": [
+    "Fiyat iyi kâr bırakıyor gibi görünür",
+    "Sonra her küçük gider bir ısırık alır",
+    "Sana bir şey kalana kadar fiyatı kaydır",
+    "Artık her sipariş cebine para koyuyor"
+   ],
+   "s": [
+    [
+     "Çoğu kişinin unuttuğu giderler",
+     "Alış fiyatı yalnızca ilk satır. Gerisi her gün yaptığın küçük ödemelerde saklanır",
+     [
+      "Kutu, bant ve teşekkür kartı",
+      "Müşteriyi getiren reklam",
+      "Ödeme şirketinin komisyonu",
+      "Kargosunu ödediğin halde geri dönen sipariş"
+     ]
+    ],
+    [
+     "Sonucu nasıl okursun",
+     "En düşük fiyatta ne kazanırsın ne kaybedersin. Bunun altındaki her indirim senin cebinden çıkar",
+     "Kâr marjına uygun fiyat ise bütün giderlerden sonra sana seçtiğin kârı bırakır"
+    ],
+    [
+     "Aynı siparişten daha çok kazan",
+     [
+      "Aynı kutuya sığan ikinci bir ürün öner",
+      "Ücretsiz kargo için bir alt sınır koy",
+      "Siparişi göndermeden önce mesajla onaylat",
+      "Birkaç ayda bir iki paket tedarikçisinden fiyat iste"
+     ],
+     "Anneler ve bebekler için Wamory adlı bir internet mağazası yürütüyorum. Sipariş sayısından önce tek siparişin kârına bakarım"
+    ]
+   ],
+   "q": [
+    [
+     "İyi bir kâr marjı ne kadardır?",
+     "Üründen ürüne değişir. Sabit giderlerini karşılayan ve sana maaş bırakan marjla başla. Sonra bunu pazarındaki fiyatlarla karşılaştır"
+    ],
+    [
+     "Kendi zamanımı da hesaplamalı mıyım?",
+     "Evet. Sabit giderlere kendin için aylık bir tutar ekle. Sadece sen bedava çalışınca ayakta kalan bir iş henüz kâr etmiyordur"
+    ],
+    [
+     "Rakamlarım bir yere gönderiliyor mu?",
+     "Hayır. Hesap tarayıcında yapılır ve hiçbir şey gönderilmez"
+    ]
+   ],
+   "x": {
+    "cur": "Para birimi",
+    "f": [
+     "Ürünün alış fiyatı",
+     "Paketleme",
+     "Senin ödediğin kargo",
+     "Sipariş başına reklam",
+     "Ödeme komisyonu %",
+     "İade edilen siparişler %",
+     "Aylık sabit giderler",
+     "Aylık sipariş sayısı"
+    ],
+    "price": "Satış fiyatı",
+    "want": "İstediğim kâr marjı",
+    "out": [
+     "Sipariş başına kâr",
+     "Zararsız en düşük fiyat",
+     "Kâr marjına uygun fiyat",
+     "Aylık kâr"
+    ],
+    "part": [
+     "Ürün",
+     "Paketleme",
+     "Kargo",
+     "Reklam",
+     "Ödeme komisyonu",
+     "İadeler",
+     "Sabit giderler",
+     "Senin kârın"
+    ],
+    "lose": "Bu fiyatla her siparişte para kaybediyorsun",
+    "thin": "Biraz kazanıyorsun ama istediğin marjın altında",
+    "win": "Bu fiyat istediğin marja ulaşıyor",
+    "hint": "İade edilen siparişte gidiş ve dönüş kargosu sayılır ve ürün rafa geri döner. Vergiler dahil değildir. Excel dosyasında formüller durur, rakamları sonra da değiştirebilirsin"
+   }
+  },
+  "ads": {
+   "t": "Reklam Tıklanıyor Ama Satış Yok mu? Nedenini Ücretsiz Bul",
+   "d": "Çok tıklama var ama alan yok mu? Reklam hesabından sekiz rakam gir, müşterinin nerede vazgeçtiğini ve çözüm için üç adımı gör. Ücretsiz.",
+   "h": "Reklamın tıklanıyor ama satış getirmiyor. Sorun nerede?",
+   "p": "Suç her zaman reklamda değildir. Rakamlarını gir ve insanların reklamdan siparişe gidişini izle. Vazgeçtikleri yer kırmızıya döner ve sana çözüm için üç adım verilir",
+   "b": "Reklamımı incele",
+   "th": "Reklam doktoru",
+   "c": [
+    "Tıklamalar geliyor ama sepet boş kalıyor",
+    "İnsanlar en çok tek bir noktadan çıkıyor",
+    "Bir şeyi değiştirmeden önce o noktayı bul",
+    "Orayı kapat, aynı tıklamalar sipariş getirsin"
+   ],
+   "s": [
+    [
+     "Müşterinin vazgeçtiği dört nokta",
+     [
+      "Reklamda. Görür ama kendisine hitap ettiğini hissetmez",
+      "Yolda. Sayfa yavaştır ve açılmadan kapatır",
+      "Sayfada. Fiyat, fotoğraf ya da güven eksiktir",
+      "Ödemede. Kargo ücreti şaşırtır ya da form çok uzundur"
+     ]
+    ],
+    [
+     "Bütçeyi artırmadan önce bunlara bak",
+     "Daha büyük bütçe aynı kaçağa daha çok insan gönderir",
+     [
+      "Reklamı kendi telefonunda mobil veriyle aç ve saniyeleri say",
+      "Kendi mağazandan son adıma kadar alışveriş yap",
+      "Sayfanın reklamdaki sözü tekrar ettiğinden emin ol"
+     ]
+    ],
+    [
+     "Ne zaman beklemelisin",
+     "Birkaç düzine tıklama hiçbir şeyi kanıtlamaz. Karar vermek için en az yüz tıklamayı bekle",
+     "Her seferinde tek bir şeyi değiştir. Reklamı ve sayfayı birlikte değiştirirsen hangisinin işe yaradığını bilemezsin"
+    ]
+   ],
+   "q": [
+    [
+     "Bir satış için kaç tıklama gerekir?",
+     "Fiyata ve ürüne bağlı. Yüz ziyaretçiden ikisi alıyorsa sipariş başına yaklaşık elli ziyaret gerekir. Kendi rakamların olur olmaz onları kullan"
+    ],
+    [
+     "Tıklamalar neden ziyaretlerden fazla?",
+     "Kimi sayfa yüklenmeden kapatır, kimi yanlışlıkla dokunur. Fark büyükse sayfa genelde yavaştır ya da takip kodu çalışmıyordur"
+    ],
+    [
+     "Reklamı durdurmalı mıyım?",
+     "Bir sipariş sana kazandırdığından pahalıya geliyorsa ve elinde yeterince rakam varsa durdur. Önce kaçağı kapat, sonra küçük bir bütçeyle yeniden başlat"
+    ]
+   ],
+   "x": {
+    "cur": "Para birimi",
+    "f": [
+     "Reklam harcaması",
+     "Reklamın gösterim sayısı",
+     "Bağlantı tıklamaları",
+     "Sayfa ziyaretleri",
+     "Sepete ekleme",
+     "Siparişler",
+     "Ortalama sipariş tutarı",
+     "Reklam öncesi kâr marjı %"
+    ],
+    "step": [
+     "Reklama tıklar",
+     "Sayfayı açar",
+     "Sepete ekler",
+     "Siparişi tamamlar"
+    ],
+    "each": "Bir siparişin maliyeti",
+    "max": "Bir sipariş için ödeyebileceğin en yüksek tutar",
+    "rx": "Reçete",
+    "pic": "Reçeteyi indir",
+    "hint": "Aracın karşılaştırdığı sınırlar yaklaşıktır ve pazara göre değişir. Kendi geçmiş rakamların her zaman daha iyi bir ölçüdür",
+    "r": {
+     "few": [
+      "Karar vermek için henüz erken",
+      [
+       "Reklam yüz tıklamaya ulaşana kadar yayında kalsın",
+       "Şimdilik hedef kitleyi de görseli de değiştirme",
+       "Takibin deneme siparişini kaydettiğini kontrol et"
+      ]
+     ],
+     "ad": [
+      "Sorun reklamın kendisinde",
+      [
+       "Ürünü daha ilk saniyede kullanılırken göster",
+       "Uzun bir liste yerine tek ve net bir fayda yaz",
+       "Aynı metinle üç farklı görsel dene"
+      ]
+     ],
+     "load": [
+      "İnsanlar tıklıyor ama sayfa açılmıyor",
+      [
+       "Sayfadaki görsellerin boyutunu küçült",
+       "Sayfayı yavaşlatan açılır pencereleri ve eklentileri kaldır",
+       "Bağlantının ve takip kodunun çalıştığını kontrol et"
+      ]
+     ],
+     "page": [
+      "Sayfaya geliyorlar ama satın almaya ikna olmuyorlar",
+      [
+       "Fiyatı ve teslimat süresini sayfanın üst kısmına koy",
+       "Gerçek fotoğraflar ve gerçek müşteri yorumları ekle",
+       "Reklamdaki teklifi sayfanın ilk satırında tekrar et"
+      ]
+     ],
+     "pay": [
+      "Sepeti dolduruyor ve ödemeden çıkıyorlar",
+      [
+       "Kargo ücretini son adımdan önce göster",
+       "Yalnızca ad, telefon ve adres iste",
+       "Müşterilerinin alışık olduğu ödeme yöntemini ekle"
+      ]
+     ],
+     "math": [
+      "Yol sorunsuz ama sipariş çok pahalıya geliyor",
+      [
+       "Paketle ya da ikinci bir ürünle sipariş tutarını yükselt",
+       "Reklamı sepete ekleyenlere yeniden göster",
+       "Fiyatını ve ürün maliyetini gözden geçir"
+      ]
+     ],
+     "good": [
+      "Reklamların kâr ediyor",
+      [
+       "Birkaç günde bir bütçeyi biraz artır",
+       "İnsanlar bu görselden bıkmadan yenisini hazırla",
+       "Yalnızca tıklamalara değil sipariş maliyetine de bak"
+      ]
+     ]
+    }
+   }
+  },
+  "app": {
+   "t": "Web Sitesini Uygulamaya Çevirme: Ücretsiz ve Hazır Dosyalar",
+   "d": "Logonu yükle ve siteni telefonda uygulama olarak gör. Simgeleri, manifest dosyasını ve çevrimdışı sayfayı hazır indir. Ücretsiz ve üyeliksiz.",
+   "h": "Web siteni telefonda uygulamaya dönüştür",
+   "p": "Logonu yükle ve sitenin aşağıdaki telefonda kendi simgesinden açılışını izle. Sonra dosyaları indir ve sitene koy. Ziyaretçilerin mağazaya girmeden onu ana ekranına ekleyebilir",
+   "b": "Uygulamamı göster",
+   "th": "Siteden uygulama yapma aracı",
+   "c": [
+    "Siten insanların unuttuğu bir adresin arkasında",
+    "Üç küçük dosya ona bir simge verir",
+    "Her uygulama gibi tam ekran açılır",
+    "İnternet kesilse bile cevap verir"
+   ],
+   "s": [
+    [
+     "Uygulamaya giden üç yol",
+     [
+      "Web uygulaması. Simgesi olan ve tam ekran açılan siten. Ücretsiz ve hızlıdır, bu araç da sana bunu hazırlar",
+      "Siteni açan mağaza uygulaması. Aynı site Google Play içinde",
+      "Yerel uygulama. Baştan telefon için yazılır ve en çok zaman isteyen yoldur"
+     ]
+    ],
+    [
+     "Dosyaları sitene koy",
+     [
+      "Dosyayı arşivden çıkar ve hepsini sitenin ana klasörüne yükle",
+      "head.html içindeki satırları her sayfanın head bölümüne kopyala",
+      "Siteni telefonda HTTPS ile aç",
+      "Tarayıcı menüsünden “Ana ekrana ekle” seçeneğine dokun"
+     ],
+     "Siten hazır bir platformdaysa önce ana klasöre dosya yüklemeye izin verip vermediğine bak"
+    ],
+    [
+     "Google Play ne istiyor",
+     "Yeni bir kişisel geliştirici hesabı uygulamayı yayınlamadan önce en az 12 test kullanıcısıyla kesintisiz 14 gün kapalı test yapmak zorunda",
+     "Birkaç kişiyi fazladan davet et çünkü biri ayrılınca sayı düşer"
+    ]
+   ],
+   "q": [
+    [
+     "iPhone’da çalışır mı?",
+     "Evet. Ziyaretçi siteyi Safari’de açar ve paylaşma menüsünden “Ana Ekrana Ekle” seçeneğini seçer. Bazı özellikler Android’e göre daha sınırlıdır"
+    ],
+    [
+     "APK dosyası alır mıyım?",
+     "Hayır. Araç bir web uygulamasının dosyalarını hazırlar. Mağaza dosyası için biten siteni Google’ın Bubblewrap aracı gibi ücretsiz bir araçtan geçirebilirsin"
+    ],
+    [
+     "Uygulama kendi kendine güncellenir mi?",
+     "Evet. Gerçek siteni açtığı için yayınladığın her değişiklik orada da görünür"
+    ]
+   ],
+   "x": {
+    "name": "Uygulama adı",
+    "demo": "Küçük Köşe",
+    "logo": "Logonu yükle",
+    "bad": "Bu görsel açılmadı. PNG ya da JPG dosyası dene",
+    "color": "Renk",
+    "ask": "Sana hangi yol uyuyor?",
+    "qs": [
+     "Ziyaretçiler her hafta geri geliyor",
+     "İnternetsiz kullanmaları gerekiyor",
+     "Google Play’de olmak zorunda",
+     "Bluetooth ya da arka planda konum gerekiyor"
+    ],
+    "tap": "Uygulamayı aç",
+    "hint": "Çevrimdışı sayfa bağlantı yokken görünür. Sayfalarının tamamının internetsiz çalışması için her birinin service worker içinde kaydedilmesi gerekir",
+    "off": [
+     "Çevrimdışısın",
+     "Bağlantını kontrol et ve yeniden dene",
+     "Yeniden dene"
+    ],
+    "how": [
+     "Bütün dosyaları ve icons klasörünü sitenin ana klasörüne yükle",
+     "head.html içindeki satırları her sayfanın head bölümüne kopyala",
+     "Site HTTPS kullanmalı",
+     "Siteyi telefonunda aç ve tarayıcı menüsünden “Ana ekrana ekle” seçeneğine dokun",
+     "sw.js adında bir dosyan zaten varsa ikisini birleştirmeden onu değiştirme"
+    ],
+    "r": {
+     "site": [
+      "Şimdilik siten yeterli",
+      "Önce onu telefonda hızlı hale getir. İnsanlar bir kez giriyorsa simge işe yaramaz"
+     ],
+     "pwa": [
+      "Sana web uygulaması uyuyor",
+      "Mağaza ve ücret olmadan simgen, tam ekranın ve çevrimdışı sayfan olur"
+     ],
+     "play": [
+      "Önce web uygulaması sonra mağaza",
+      "Bu dosyalarla başla. Ardından siteyi Bubblewrap gibi bir araçla Google Play için paketle"
+     ],
+     "native": [
+      "Sana yerel uygulama gerekiyor",
+      "Bu özellikler telefon için yazılmış bir uygulama ister. Bu arada fikrini web uygulamasıyla dene"
+     ]
+    }
+   }
+  },
+  "ae": {
+   "t": "Kopyalanacak 10 After Effects İfadesi ve Canlı Önizleme",
+   "d": "Wiggle, zıplama, döngü, sayaç ve daktilo. Ayarları kaydır, hareketi canlı izle ve ifadeyi kendi değerlerinle kopyala. Ücretsiz kopya kâğıdı.",
+   "h": "Sana saatler kazandıran 10 After Effects ifadesi",
+   "p": "Tek satır yüz anahtar karenin yerini tutabilir. Ayarları kaydır ve hareketin önünde değişmesini izle. Beğenince kodu kendi değerlerinle kopyala",
+   "b": "İfadeleri dene",
+   "th": "Canlı ifade sayfası",
+   "c": [
+    "Her küçük hareket bir anahtar kare daha ister",
+    "Tek satır kod hepsinin yerini alır",
+    "Ve her şey hareket etmeye başlar",
+    "Bir sayıyı değiştir, bütün hareket ona uysun"
+   ],
+   "s": [
+    [
+     "İfade nasıl eklenir",
+     [
+      "Katmanı seç ve hareket ettirmek istediğin özelliği aç",
+      "Windows’ta Alt, Mac’te Option tuşunu basılı tutup kronometreye tıkla",
+      "Kodu açılan kutuya yapıştır",
+      "Kutunun dışına tıkla ve boşluk tuşuna bas"
+     ]
+    ],
+    [
+     "Hata görürsen",
+     [
+      "Kodu kartta yazan özelliğe yapıştırdığını kontrol et",
+      "Proje ayarlarını aç ve ifade motoru olarak JavaScript’i seç",
+      "Hedefi aşma, döngü ve gecikme için özellikte en az iki anahtar kare gerekir"
+     ]
+    ],
+    [
+     "Ben nerede kullanıyorum",
+     "Sahne canlı kalsın diye sabit fotoğraflara hafif bir wiggle, her rapor videosundaki rakamlara da sayaç koyarım",
+     "En çok hedefi aşma ifadesini kullanırım. Logo sanki ağırlığı varmış gibi yerine oturur"
+    ]
+   ],
+   "q": [
+    [
+     "Premiere Pro’da çalışır mı?",
+     "Hayır. İfadeler After Effects’te çalışır. Hareketi orada yapıp Premiere Pro için şablon olarak kaydedebilirsin"
+    ],
+    [
+     "İfadeler projeyi yavaşlatır mı?",
+     "Birkaç tanesi yavaşlatmaz. Ağır katmanlarda çok sayıda varsa işin bitince Animation menüsünden anahtar karelere dönüştür"
+    ],
+    [
+     "Daktilo Arapçada çalışır mı?",
+     "Evet. Gerçek metni harf harf gösterir, harfleri de After Effects birleştirir. Önce Arapçayı destekleyen bir metin motoru seç"
+    ]
+   ],
+   "x": {
+    "on": "Şuraya ekle",
+    "all": "Onunu da indir",
+    "word": "Merhaba dünya",
+    "hint": "Önizleme aynı fikri küçük bir şekil üzerinde gösterir. Projendeki ölçüler kompozisyonunun boyutuna bağlıdır",
+    "k": [
+     "Hız",
+     "Güç",
+     "Durulma hızı",
+     "Yükseklik",
+     "Son sayı",
+     "Saniye",
+     "Saniyedeki harf",
+     "Katmanlar arası gecikme",
+     "En düşük opaklık"
+    ],
+    "n": [
+     [
+      "Wiggle",
+      "Katmanı hiç anahtar kare olmadan hafifçe sallar"
+     ],
+     [
+      "Hedefi aşıp oturma",
+      "Son anahtar kareyi biraz geçer ve sonra yerine oturur"
+     ],
+     [
+      "Zıplayan top",
+      "Düşer ve her seferinde daha az zıplar"
+     ],
+     [
+      "Sonsuz dönüş",
+      "Hep aynı hızda döner"
+     ],
+     [
+      "İleri geri döngü",
+      "Anahtar karelerini önce ileri sonra geri oynatır"
+     ],
+     [
+      "Sayı sayacı",
+      "Sıfırdan senin sayına kadar binlik ayırıcıyla sayar"
+     ],
+     [
+      "Daktilo",
+      "Metni harf harf yazar"
+     ],
+     [
+      "Birbirini izleyen katmanlar",
+      "Katmanın her kopyası bir öncekinden biraz sonra başlar"
+     ],
+     [
+      "Nabız",
+      "Nefes alır gibi belirir ve solar"
+     ],
+     [
+      "Yörünge",
+      "Katmanı yerinin çevresinde daire çizerek döndürür"
+     ]
+    ]
+   }
+  },
+  "lang": {
+   "t": "Çok Dilli Siteler İçin Hreflang Oluşturucu ve Denetleyici",
+   "d": "Dillerini seç, hreflang etiketlerini, site haritasını ve dil menüsünü kopyala. Sonra sayfanı yapıştır, denetleyici hataları bulsun. Ücretsiz.",
+   "h": "Her ziyaretçiye sayfanı kendi dilinde göster",
+   "p": "Aşağıdan dillerini seç ve Google’a hangi sayfanın kime ait olduğunu söyleyen etiketleri kopyala. Etiketlerin zaten var mı? Yapıştır ve neyin yanlış olduğunu gör",
+   "b": "Etiketlerimi oluştur",
+   "th": "Hreflang oluşturucu ve denetleyici",
+   "c": [
+    "Bir ziyaretçi okuyamadığı bir sayfaya düşer",
+    "Her dile kendi sayfasını ver",
+    "Her sürüm diğerlerinin hepsini göstersin",
+    "Artık her ziyaretçi doğru sayfaya ulaşır"
+   ],
+   "s": [
+    [
+     "Hreflang ne yapar",
+     "Google’a bu sayfaların farklı dillerde aynı şeyi anlattığını söyler. Böylece Google Fransızca arayan birine Fransızca sayfayı gösterebilir",
+     "Tek başına sıralamanı yükseltmez ve hiçbir şeyi çevirmez"
+    ],
+    [
+     "Çoğu sitenin bozduğu üç kural",
+     [
+      "Her sayfa bütün sürümleri ve kendisini de listeler",
+      "Bir sayfa diğerini gösteriyorsa diğeri de onu göstermelidir",
+      "Adres eksiksizdir ve https ile başlar"
+     ]
+    ],
+    [
+     "Etiketten fazlası",
+     [
+      "Başlığı ve açıklamayı da çevir çünkü arama sonuçlarında onlar görünür",
+      "Ziyaretçi dili açık bir bağlantıyla değiştirsin, onu zorla başka sayfaya gönderme",
+      "Arapça, Farsça ve Urduca sağdan başlayan bir sayfa ister"
+     ],
+     "Bu site ücretsiz barındırmayla 15 dilde çalışıyor. Her sayfasında aynı yöntemle yapılmış etiketler var"
+    ]
+   ],
+   "q": [
+    [
+     "en mi yoksa en-US mi kullanmalıyım?",
+     "Tek bir İngilizce sayfa herkese yetiyorsa en kullan. Ülkeyi yalnızca o ülke için farklı fiyatlı ya da farklı metinli bir sayfan varsa ekle"
+    ],
+    [
+     "x-default nedir?",
+     "Dili sende olmayan ziyaretçiler için ayrılan sayfadır. Çoğu site İngilizce sayfayı ya da dil seçme sayfasını kullanır"
+    ],
+    [
+     "Etiketler sayfada mı site haritasında mı olmalı?",
+     "Birini seç. Google için sonuç aynıdır. Sayfan çoksa site haritası daha kolaydır"
+    ]
+   ],
+   "x": {
+    "site": "Web siten",
+    "path": "Alan adından sonraki sayfa",
+    "pick": "Dillerin",
+    "main": "Klasörsüz kalan ana dil",
+    "see": "Bütün dillerde birbirine bağlı sayfaların",
+    "hint": "Her dil /ar/ gibi kendi klasöründe durur, ana dil klasörsüz kalır. Aynı etiketleri sayfanın bütün sürümlerine koy",
+    "test": "Elindeki etiketleri denetle",
+    "addr": "Sayfanın adresi",
+    "paste": "Sayfanın kodunu yapıştır",
+    "e": {
+     "none": "Bu kodda hreflang etiketi yok",
+     "code": "Bu dil kodu doğru değil",
+     "abs": "Adres eksiksiz olmalı ve https ile başlamalı",
+     "dup": "Bu dil iki farklı adresle iki kez geçiyor",
+     "self": "Sayfa kendisini göstermiyor",
+     "xdef": "Diğer ziyaretçiler için x-default yok",
+     "ok": "Bu sayfada hata yok. Diğer sürümleri de aynı şekilde denetle"
+    }
    }
   }
  }
