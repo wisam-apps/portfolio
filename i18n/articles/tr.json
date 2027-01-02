@@ -31,7 +31,11 @@
   "more": "Sıradaki yazılar",
   "ask": "Başka soruların mı var ya da benimle konuşmak mı istiyorsun?",
   "go": "Sitemi aç",
-  "ga": "Ziyaretler <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a> ile sayılır"
+  "ga": "Ziyaretler <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a> ile sayılır",
+  "tl": "Araçlar",
+  "tlU": "Aracı kullan",
+  "tlA": "Yazıyı oku",
+  "tlS": "Dünyanın dört bir yanında binlerce kişinin kullandığı 52’den fazla ücretsiz araç yaptım"
  },
  "a": {
   "fix": {

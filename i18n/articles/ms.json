@@ -31,7 +31,11 @@
   "more": "Baca seterusnya",
   "ask": "Ada soalan lagi atau mahu berbual dengan saya?",
   "go": "Buka laman saya",
-  "ga": "Lawatan dikira dengan <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>"
+  "ga": "Lawatan dikira dengan <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>",
+  "tl": "Alat",
+  "tlU": "Guna alat",
+  "tlA": "Baca artikel",
+  "tlS": "Saya telah membina lebih 52 alat percuma yang digunakan oleh ribuan orang di seluruh dunia"
  },
  "a": {
   "fix": {

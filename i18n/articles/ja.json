@@ -31,7 +31,11 @@
   "more": "次に読む",
   "ask": "ほかにも質問があれば、お気軽にご連絡ください。",
   "go": "サイトを開く",
-  "ga": "訪問数は<a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>で計測しています"
+  "ga": "訪問数は<a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>で計測しています",
+  "tl": "ツール",
+  "tlU": "使ってみる",
+  "tlA": "記事を読む",
+  "tlS": "無料ツールを52個以上作りました。世界中で何千人もの人が使っています"
  },
  "a": {
   "fix": {

@@ -31,7 +31,11 @@
   "more": "Leggi anche",
   "ask": "Hai altre domande o vuoi parlare con me?",
   "go": "Apri il mio sito",
-  "ga": "Le visite sono contate con <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>"
+  "ga": "Le visite sono contate con <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>",
+  "tl": "Strumenti",
+  "tlU": "Usalo",
+  "tlA": "Leggi l’articolo",
+  "tlS": "Ho creato più di 52 strumenti gratuiti, usati da migliaia di persone in tutto il mondo"
  },
  "a": {
   "fix": {

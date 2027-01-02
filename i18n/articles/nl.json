@@ -31,7 +31,11 @@
   "more": "Lees verder",
   "ask": "Nog vragen of wil je met mij praten?",
   "go": "Open mijn website",
-  "ga": "Bezoeken worden geteld met <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>"
+  "ga": "Bezoeken worden geteld met <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>",
+  "tl": "Tools",
+  "tlU": "Gebruik de tool",
+  "tlA": "Lees het artikel",
+  "tlS": "Ik maakte meer dan 52 gratis tools, die duizenden mensen wereldwijd gebruiken"
  },
  "a": {
   "fix": {

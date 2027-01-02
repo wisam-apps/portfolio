@@ -57,7 +57,7 @@ def bake(lang):
     page = page.replace('<html lang="en" dir="ltr">', f'<html lang="{lang}" dir="{"rtl" if lang == "ar" else "ltr"}">', 1)
     page = page.replace(f'<meta name="description" content="{EN["desc"]}">', f'<meta name="description" content="{esc(W["desc"])}">', 1)
     page = re.sub(r'(alt|aria-label)="[^"]*"([^>]*? data-i18n-(alt|aria)="(\w+)")', lambda m: f'{m[1]}="{esc(text(W[m[4]]))}"{m[2]}' if m[4] in W else m[0], page)
-    page = re.sub(r'((?:src|href|data-full)=")(?!https?:|#|mailto:|data:|\?|articles/)', r'\1../', page)
+    page = re.sub(r'((?:src|href|data-full|poster)=")(?!https?:|#|mailto:|data:|\?|articles/)', r'\1../', page)
     return page.replace('url(font/', 'url(../font/')
 
 assert all(EN[k] == v for k, v in articles.home_strings('en', A).items()), 'index.html and i18n/articles/en.json say different things'

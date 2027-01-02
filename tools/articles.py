@@ -22,6 +22,20 @@ load = lambda: {os.path.basename(f)[:-5]: json.load(open(f, encoding='utf-8')) f
 
 LAST = {}
 
+# the moving picture on each tool card, in the order the cards stand
+ART = {
+    'logo': '<svg viewBox="0 0 100 100"><circle class="a" cx="36" cy="50" r="22"/><rect class="b" x="44" y="28" width="44" height="44" rx="6"/></svg>',
+    'fix': '<p dir="ltr" lang="ar"><s>م ا س و</s><em>وسام</em></p>',
+    'name': '<p class="tl-sl"><span>Nora<br>Luma<br>Zest<br>Nora</span></p>',
+    'qr': '<svg viewBox="0 0 90 90"><rect x="1" y="1" width="9" height="9" style="--d:0"/><rect x="11" y="1" width="9" height="9" style="--d:7"/><rect x="21" y="1" width="9" height="9" style="--d:5"/><rect x="41" y="1" width="9" height="9" style="--d:1"/><rect x="61" y="1" width="9" height="9" style="--d:6"/><rect x="71" y="1" width="9" height="9" style="--d:4"/><rect x="81" y="1" width="9" height="9" style="--d:2"/><rect x="1" y="11" width="9" height="9" style="--d:5"/><rect x="21" y="11" width="9" height="9" style="--d:1"/><rect x="61" y="11" width="9" height="9" style="--d:2"/><rect x="81" y="11" width="9" height="9" style="--d:7"/><rect x="1" y="21" width="9" height="9" style="--d:1"/><rect x="11" y="21" width="9" height="9" style="--d:8"/><rect x="21" y="21" width="9" height="9" style="--d:6"/><rect x="61" y="21" width="9" height="9" style="--d:7"/><rect x="71" y="21" width="9" height="9" style="--d:5"/><rect x="81" y="21" width="9" height="9" style="--d:3"/><rect x="41" y="31" width="9" height="9" style="--d:7"/><rect x="21" y="41" width="9" height="9" style="--d:7"/><rect x="51" y="41" width="9" height="9" style="--d:1"/><rect x="81" y="41" width="9" height="9" style="--d:4"/><rect x="1" y="61" width="9" height="9" style="--d:3"/><rect x="11" y="61" width="9" height="9" style="--d:1"/><rect x="21" y="61" width="9" height="9" style="--d:8"/><rect x="41" y="61" width="9" height="9" style="--d:4"/><rect x="71" y="61" width="9" height="9" style="--d:7"/><rect x="1" y="71" width="9" height="9" style="--d:8"/><rect x="21" y="71" width="9" height="9" style="--d:4"/><rect x="51" y="71" width="9" height="9" style="--d:7"/><rect x="81" y="71" width="9" height="9" style="--d:1"/><rect x="1" y="81" width="9" height="9" style="--d:4"/><rect x="11" y="81" width="9" height="9" style="--d:2"/><rect x="21" y="81" width="9" height="9" style="--d:0"/></svg>',
+    'wa': '<p class="tl-od"><span>☕ × 2</span><span>🍰 × 1</span><em>✓✓</em></p>',
+    'draw': '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="5" stroke-linejoin="round" class="tl-dr"><path pathLength="1" d="M50 12l11 25 27 3-20 18 6 27-24-14-24 14 6-27-20-18 27-3z"/></svg>',
+    'adhan': '<svg viewBox="0 0 120 80"><path d="M8 66a52 52 0 0 1 104 0M2 66h116" fill="none" stroke="currentColor" stroke-width="3" stroke-dasharray="1 7" stroke-linecap="round"/><g class="tl-sun"><circle cx="60" cy="14" r="10"/></g></svg>',
+    'qibla': '<svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="42" fill="none" stroke="currentColor" stroke-width="4" stroke-dasharray="2 9"/><path class="tl-nd" d="M50 14l11 36H39z"/><circle cx="50" cy="50" r="7"/></svg>',
+    'tash': '<p dir="rtl" lang="ar" class="tl-ts"><span>سلام</span><i>َ</i><i>َ</i><i>ٌ</i></p>',
+    'gpt': '<p class="tl-ch"><span>Wisam Asim?</span><em><i></i><i></i><i></i></em></p>',
+}
+
 def ver():
     h = hashlib.md5()
     for f in sorted(glob.glob('art/*.js') + glob.glob('art/*.css')): h.update(open(f, 'rb').read())
@@ -73,7 +87,7 @@ def build(site, langs):
         ask = f'<div class="wrap"><section class="ask"><p>{esc(u["ask"])}</p><a class="btn" href="{home}">{esc(u["go"])}</a></section></div>'
         foot = f'</main>\n<footer class="dk"><div class="wrap"><span>© 2026 Wisam Asim</span><span>{u["ga"]}</span></div></footer>\n</body></html>\n'
         if not a:
-            return url, head + f'<div class="wrap hero"><h1>{esc(u["idxH"])}</h1><p class="lead">{esc(u["idxL"])}</p></div><div class="wrap list idx">' + ''.join(card(k, s, 'h2', True) for k, s in KEYS.items()) + '</div>' + ask + foot
+            return url, head + f'<div class="wrap hero"><h1>{esc(u["idxH"])}</h1><p class="lead">{esc(u["idxL"])}</p></div><div class="wrap"><section class="tools-h" id="tools"><h2>{esc(u["tl"])}</h2><p>{esc(u["tlS"])}</p></section><div class="kit">' + ''.join(f'<article class="t-{k}"><a class="tl-a" href="{home}articles/{KEYS[k]}/#tool" tabindex="-1" aria-hidden="true">{x}</a><h3>{esc(d["a"][k]["th"])}</h3><div><a class="tl-u" href="{home}articles/{KEYS[k]}/#tool">{esc(u["tlU"])}</a><a class="tl-r" href="{home}articles/{KEYS[k]}/">{esc(u["tlA"])}</a></div></article>' for k, x in ART.items()) + '</div></div><div class="wrap list idx">' + ''.join(card(k, s, 'h2', True) for k, s in KEYS.items()) + '</div>' + ask + foot
         secs = ''
         for h2, *ps in a['s']:
             secs += f'<section><h2>{esc(h2)}</h2>' + ''.join('<ol>' + ''.join(f'<li><span>{esc(x)}</span></li>' for x in p) + '</ol>' if isinstance(p, list) else f'<p>{esc(p)}</p>' for p in ps) + '</section>'
@@ -96,4 +110,4 @@ def build(site, langs):
 
 def home_strings(l, A):
     """what the home page's articles section says in this language"""
-    u = A[l]['ui']; return {'arN': u['arts'], 'arL': u['idxL'], 'arGo': u['all'], **{f'ar{i}': A[l]['a'][k]['h'] for i, k in enumerate(KEYS)}}
+    u = A[l]['ui']; return {'m6': u['tl'], 'tlS': u['tlS'], 'arN': u['arts'], 'arL': u['idxL'], 'arGo': u['all'], **{f'ar{i}': A[l]['a'][k]['h'] for i, k in enumerate(KEYS)}}

@@ -31,7 +31,11 @@
   "more": "接着读",
   "ask": "还有问题，或者想和我聊聊？",
   "go": "打开我的网站",
-  "ga": "访问量由<a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>统计"
+  "ga": "访问量由<a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>统计",
+  "tl": "工具",
+  "tlU": "使用工具",
+  "tlA": "阅读文章",
+  "tlS": "我制作了超过52个免费工具，全球数千人正在使用"
  },
  "a": {
   "fix": {

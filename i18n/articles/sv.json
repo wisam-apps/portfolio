@@ -31,7 +31,11 @@
   "more": "Läs mer",
   "ask": "Har du fler frågor eller vill du prata med mig?",
   "go": "Öppna min webbplats",
-  "ga": "Besök räknas med <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>"
+  "ga": "Besök räknas med <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>",
+  "tl": "Verktyg",
+  "tlU": "Använd",
+  "tlA": "Läs artikeln",
+  "tlS": "Jag har gjort över 52 gratis verktyg som används av tusentals människor världen över"
  },
  "a": {
   "fix": {

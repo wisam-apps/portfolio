@@ -31,7 +31,11 @@
   "more": "Читайте дальше",
   "ask": "Остались вопросы или хотите поговорить со мной?",
   "go": "Открыть мой сайт",
-  "ga": "Посещения считает <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>"
+  "ga": "Посещения считает <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>",
+  "tl": "Инструменты",
+  "tlU": "Открыть",
+  "tlA": "Читать статью",
+  "tlS": "Я сделал больше 52 бесплатных инструментов, которыми пользуются тысячи людей по всему миру"
  },
  "a": {
   "fix": {

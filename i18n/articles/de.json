@@ -31,7 +31,11 @@
   "more": "Weiterlesen",
   "ask": "Noch Fragen oder Lust, mit mir zu reden?",
   "go": "Zu meiner Website",
-  "ga": "Besuche werden mit <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a> gezählt"
+  "ga": "Besuche werden mit <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a> gezählt",
+  "tl": "Tools",
+  "tlU": "Tool nutzen",
+  "tlA": "Artikel lesen",
+  "tlS": "Ich habe mehr als 52 kostenlose Tools gebaut, die Tausende auf der ganzen Welt nutzen"
  },
  "a": {
   "fix": {

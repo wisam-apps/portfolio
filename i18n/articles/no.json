@@ -31,7 +31,11 @@
   "more": "Les også",
   "ask": "Har du flere spørsmål eller vil du snakke med meg?",
   "go": "Åpne nettsiden min",
-  "ga": "Besøk telles med <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>"
+  "ga": "Besøk telles med <a href=\"https://policies.google.com/technologies/partner-sites\">Google Analytics</a>",
+  "tl": "Verktøy",
+  "tlU": "Bruk verktøyet",
+  "tlA": "Les artikkelen",
+  "tlS": "Jeg har laget over 52 gratis verktøy som brukes av tusenvis av mennesker verden over"
  },
  "a": {
   "fix": {
